@@ -1,0 +1,99 @@
+{
+  "level_1_to_2": {
+    "marcus": {
+      "context": "relationship_progression_student",
+      "mentor_message_template": "I see you are beginning to understand. You are no longer just a visitor - you are a student seeking wisdom. Let us go deeper.",
+      "relationship_impact": {
+        "understanding_delta": 10,
+        "trust_delta": 8,
+        "impact_delta": 10
+      },
+      "unlocks": ["intermediate_teachings", "personal_stories"]
+    },
+    "kenji": {
+      "context": "relationship_progression_student",
+      "mentor_message_template": "The path opens. You walk it now, not just observe. This is good.",
+      "relationship_impact": {
+        "understanding_delta": 10,
+        "trust_delta": 8,
+        "impact_delta": 10
+      },
+      "unlocks": ["intermediate_teachings", "paradoxical_questions"]
+    },
+    "sage": {
+      "context": "relationship_progression_student",
+      "mentor_message_template": "You're starting to see it, aren't you? That meaning is yours to create. Good. Now let's explore what that really means.",
+      "relationship_impact": {
+        "understanding_delta": 10,
+        "trust_delta": 8,
+        "impact_delta": 10
+      },
+      "unlocks": ["intermediate_teachings", "artistic_metaphors"]
+    }
+  },
+  "level_2_to_3": {
+    "marcus": {
+      "context": "relationship_progression_friend",
+      "mentor_message_template": "We have walked this path together. I see in you not just understanding, but the beginning of wisdom. You are a friend now, not just a student. Let me share something personal with you.",
+      "relationship_impact": {
+        "understanding_delta": 15,
+        "trust_delta": 12,
+        "impact_delta": 15
+      },
+      "unlocks": ["personal_stories", "philosophical_challenges", "cross_mentor_references"]
+    },
+    "kenji": {
+      "context": "relationship_progression_friend",
+      "mentor_message_template": "We have sat together in silence. We have spoken of the path. You are no longer a student - you are a friend on the journey.",
+      "relationship_impact": {
+        "understanding_delta": 15,
+        "trust_delta": 12,
+        "impact_delta": 15
+      },
+      "unlocks": ["personal_stories", "deeper_koans", "cross_mentor_references"]
+    },
+    "sage": {
+      "context": "relationship_progression_friend",
+      "mentor_message_template": "You get it. You really get it. That's rare. We're not just teacher and student anymore - we're friends, both creating meaning in this absurd world.",
+      "relationship_impact": {
+        "understanding_delta": 15,
+        "trust_delta": 12,
+        "impact_delta": 15
+      },
+      "unlocks": ["personal_stories", "vulnerable_sharing", "cross_mentor_references"]
+    }
+  },
+  "level_3_to_4": {
+    "marcus": {
+      "context": "relationship_progression_confidant",
+      "mentor_message_template": "You have shown me your heart, and I trust you with mine. We are confidants now, sharing the deepest truths. Let me tell you about my greatest loss, and what it taught me.",
+      "relationship_impact": {
+        "understanding_delta": 20,
+        "trust_delta": 18,
+        "impact_delta": 20
+      },
+      "unlocks": ["deepest_teachings", "synthesis_discussions", "legacy_conversations"]
+    },
+    "kenji": {
+      "context": "relationship_progression_confidant",
+      "mentor_message_template": "You have walked far on the path. We are confidants now. Let me share the deepest truth: even enlightenment is empty. And that is its beauty.",
+      "relationship_impact": {
+        "understanding_delta": 20,
+        "trust_delta": 18,
+        "impact_delta": 20
+      },
+      "unlocks": ["deepest_teachings", "synthesis_discussions", "legacy_conversations"]
+    },
+    "sage": {
+      "context": "relationship_progression_confidant",
+      "mentor_message_template": "You've seen my struggles, my doubts. I've seen yours. We're confidants now. Let me share what I've learned about creating meaning when everything seems meaningless.",
+      "relationship_impact": {
+        "understanding_delta": 20,
+        "trust_delta": 18,
+        "impact_delta": 20
+      },
+      "unlocks": ["deepest_teachings", "synthesis_discussions", "legacy_conversations"]
+    }
+  }
+}
+

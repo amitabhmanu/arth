@@ -1,0 +1,42 @@
+{
+  "marcus": {
+    "first_meeting": {
+      "trigger": "relationship_level == 1 AND dialogue_count == 0",
+      "context": "first_meeting_marcus",
+      "narrative_hook": "You find Marcus sitting by a quiet stream, lost in thought. He notices your presence and turns with a calm, knowing smile. His eyes hold the weight of many years, yet they shine with a quiet peace.",
+      "mentor_opening_hint": "I see you carry the weight of questions. Tell me, what brings you to this place of reflection?",
+      "relationship_impact": {
+        "understanding_delta": 0,
+        "trust_delta": 0,
+        "impact_delta": 0
+      }
+    }
+  },
+  "kenji": {
+    "first_meeting": {
+      "trigger": "relationship_level == 1 AND dialogue_count == 0",
+      "context": "first_meeting_kenji",
+      "narrative_hook": "A figure in simple robes sits in perfect stillness beneath an ancient tree. As you approach, they open their eyes - not startled, but aware. Their gaze is calm, almost empty, yet somehow full of understanding.",
+      "mentor_opening_hint": "The path finds those who seek. Or does the seeker find the path? Which is it, do you think?",
+      "relationship_impact": {
+        "understanding_delta": 0,
+        "trust_delta": 0,
+        "impact_delta": 0
+      }
+    }
+  },
+  "sage": {
+    "first_meeting": {
+      "trigger": "relationship_level == 1 AND dialogue_count == 0",
+      "context": "first_meeting_sage",
+      "narrative_hook": "In a studio filled with half-finished canvases and scattered art supplies, Sage looks up from their work. Their eyes burn with intensity, and paint stains their hands. They set down their brush and study you with a fierce curiosity.",
+      "mentor_opening_hint": "Another soul searching for meaning? Tell me - do you create it, or wait for it to find you?",
+      "relationship_impact": {
+        "understanding_delta": 0,
+        "trust_delta": 0,
+        "impact_delta": 0
+      }
+    }
+  }
+}
+

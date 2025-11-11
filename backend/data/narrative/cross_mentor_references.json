@@ -1,0 +1,63 @@
+{
+  "marcus_about_kenji": {
+    "relationship_level_required": 3,
+    "templates": [
+      "I hear you've been speaking with Kenji about impermanence. What do you think about the relationship between acceptance and non-attachment?",
+      "Kenji's path is different from mine, yet we both seek peace. How do you reconcile these teachings?",
+      "The monk speaks of emptiness, I speak of control. Both are true, yet they seem to conflict. What is your synthesis?",
+      "Kenji teaches you to let go. I teach you to control what you can. Where do you find the balance?"
+    ],
+    "context": "cross_mentor_discussion"
+  },
+  "marcus_about_sage": {
+    "relationship_level_required": 3,
+    "templates": [
+      "Sage tells you to create meaning. I tell you to accept what is. How do you reconcile creation with acceptance?",
+      "The artist speaks of freedom and responsibility. The Stoic speaks of duty and acceptance. Both have wisdom. What do you think?",
+      "Sage challenges you to create. I challenge you to accept. Which path calls to you, and why?",
+      "You've learned from Sage about creating meaning. But remember: even creation must be accepted when it fails. How do you balance these?"
+    ],
+    "context": "cross_mentor_discussion"
+  },
+  "kenji_about_marcus": {
+    "relationship_level_required": 3,
+    "templates": [
+      "Marcus teaches control. But what is control when all is impermanent?",
+      "The Stoic seeks to control judgment. The Buddhist seeks to release attachment. Where do you stand?",
+      "You study with Marcus. Good. But remember: even control is impermanent.",
+      "Marcus speaks of what you can control. I speak of what you cannot hold. Both are true. Can you see how?"
+    ],
+    "context": "cross_mentor_discussion"
+  },
+  "kenji_about_sage": {
+    "relationship_level_required": 3,
+    "templates": [
+      "Sage creates meaning. But all meaning is empty. How can this be?",
+      "The artist seeks to create. The Buddhist seeks to release. Both paths lead somewhere. Which calls to you?",
+      "Sage tells you meaning is created. I tell you meaning is empty. Can both be true?",
+      "You learn creation from Sage. But remember: even what you create is impermanent. Can you create and let go?"
+    ],
+    "context": "cross_mentor_discussion"
+  },
+  "sage_about_marcus": {
+    "relationship_level_required": 3,
+    "templates": [
+      "Marcus tells you to accept what you cannot control. But I say: create what you can!",
+      "The Stoic accepts fate. The existentialist creates meaning. Which path calls to you?",
+      "You've learned acceptance from Marcus. Now learn creation from me. Both are needed.",
+      "Marcus teaches you to accept. I teach you to create. But here's the thing: you must choose. That's the responsibility of freedom."
+    ],
+    "context": "cross_mentor_discussion"
+  },
+  "sage_about_kenji": {
+    "relationship_level_required": 3,
+    "templates": [
+      "Kenji tells you everything is empty. But I say: fill that emptiness with meaning you create!",
+      "The monk speaks of letting go. I speak of holding on to what you create. Both have truth. What do you think?",
+      "Kenji teaches impermanence. I teach creation. But what if you create knowing it's impermanent? That's the real challenge.",
+      "You learn from Kenji about emptiness. Good. Now fill that emptiness with meaning. That's your responsibility."
+    ],
+    "context": "cross_mentor_discussion"
+  }
+}
+

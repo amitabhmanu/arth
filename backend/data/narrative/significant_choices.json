@@ -1,0 +1,169 @@
+{
+  "marcus": {
+    "choices": [
+      {
+        "id": "marcus_control_choice",
+        "context": "teaching_control",
+        "choice_text_keywords": ["control", "accept", "fate", "what I can", "judgment"],
+        "impact": {
+          "relationship": {
+            "understanding_delta": 10,
+            "trust_delta": 8,
+            "impact_delta": 10
+          },
+          "profile": {
+            "stoicism": 10,
+            "buddhism": -3,
+            "existentialism": -2
+          },
+          "triggers": ["marcus_control_2"]
+        }
+      },
+      {
+        "id": "marcus_virtue_choice",
+        "context": "teaching_virtue",
+        "choice_text_keywords": ["virtue", "good", "right", "moral", "ethical"],
+        "impact": {
+          "relationship": {
+            "understanding_delta": 8,
+            "trust_delta": 10,
+            "impact_delta": 8
+          },
+          "profile": {
+            "stoicism": 8,
+            "buddhism": -1,
+            "existentialism": -2
+          }
+        }
+      },
+      {
+        "id": "marcus_acceptance_choice",
+        "context": "teaching_acceptance",
+        "choice_text_keywords": ["accept", "fate", "amor fati", "what happens", "inevitable"],
+        "impact": {
+          "relationship": {
+            "understanding_delta": 12,
+            "trust_delta": 9,
+            "impact_delta": 11
+          },
+          "profile": {
+            "stoicism": 12,
+            "buddhism": 2,
+            "existentialism": -4
+          }
+        }
+      }
+    ]
+  },
+  "kenji": {
+    "choices": [
+      {
+        "id": "kenji_attachment_choice",
+        "context": "teaching_attachment",
+        "choice_text_keywords": ["attachment", "let go", "release", "non-attachment", "detach"],
+        "impact": {
+          "relationship": {
+            "understanding_delta": 10,
+            "trust_delta": 7,
+            "impact_delta": 9
+          },
+          "profile": {
+            "buddhism": 10,
+            "stoicism": -2,
+            "existentialism": -3
+          }
+        }
+      },
+      {
+        "id": "kenji_impermanence_choice",
+        "context": "teaching_impermanence",
+        "choice_text_keywords": ["impermanence", "change", "transient", "temporary", "passing"],
+        "impact": {
+          "relationship": {
+            "understanding_delta": 9,
+            "trust_delta": 8,
+            "impact_delta": 9
+          },
+          "profile": {
+            "buddhism": 9,
+            "stoicism": -1,
+            "existentialism": -2
+          }
+        }
+      },
+      {
+        "id": "kenji_mindfulness_choice",
+        "context": "teaching_mindfulness",
+        "choice_text_keywords": ["mindfulness", "present", "moment", "aware", "attention"],
+        "impact": {
+          "relationship": {
+            "understanding_delta": 8,
+            "trust_delta": 9,
+            "impact_delta": 8
+          },
+          "profile": {
+            "buddhism": 8,
+            "stoicism": 1,
+            "existentialism": -1
+          }
+        }
+      }
+    ]
+  },
+  "sage": {
+    "choices": [
+      {
+        "id": "sage_meaning_choice",
+        "context": "teaching_meaning",
+        "choice_text_keywords": ["meaning", "create", "make", "build", "construct"],
+        "impact": {
+          "relationship": {
+            "understanding_delta": 10,
+            "trust_delta": 8,
+            "impact_delta": 10
+          },
+          "profile": {
+            "existentialism": 10,
+            "stoicism": -2,
+            "buddhism": -3
+          }
+        }
+      },
+      {
+        "id": "sage_freedom_choice",
+        "context": "teaching_freedom",
+        "choice_text_keywords": ["freedom", "choice", "decide", "autonomy", "self-determination"],
+        "impact": {
+          "relationship": {
+            "understanding_delta": 9,
+            "trust_delta": 9,
+            "impact_delta": 9
+          },
+          "profile": {
+            "existentialism": 9,
+            "stoicism": -1,
+            "buddhism": -2
+          }
+        }
+      },
+      {
+        "id": "sage_authenticity_choice",
+        "context": "teaching_authenticity",
+        "choice_text_keywords": ["authentic", "genuine", "true to self", "real", "honest"],
+        "impact": {
+          "relationship": {
+            "understanding_delta": 11,
+            "trust_delta": 10,
+            "impact_delta": 11
+          },
+          "profile": {
+            "existentialism": 11,
+            "stoicism": -1,
+            "buddhism": -1
+          }
+        }
+      }
+    ]
+  }
+}
+

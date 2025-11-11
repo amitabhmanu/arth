@@ -1,0 +1,8 @@
+Collecting authlib
+  Using cached authlib-1.6.5-py2.py3-none-any.whl.metadata (9.8 kB)
+Requirement already satisfied: cryptography in c:\users\amitabh\appdata\local\programs\python\python313\lib\site-packages (from authlib) (44.0.2)
+Requirement already satisfied: cffi>=1.12 in c:\users\amitabh\appdata\local\programs\python\python313\lib\site-packages (from cryptography->authlib) (1.17.1)
+Requirement already satisfied: pycparser in c:\users\amitabh\appdata\local\programs\python\python313\lib\site-packages (from cffi>=1.12->cryptography->authlib) (2.22)
+Using cached authlib-1.6.5-py2.py3-none-any.whl (243 kB)
+Installing collected packages: authlib
+Successfully installed authlib-1.6.5

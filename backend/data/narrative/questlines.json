@@ -1,0 +1,169 @@
+{
+  "marcus": {
+    "questline_1": {
+      "name": "The Nature of Control",
+      "description": "Marcus teaches about focusing on what you can control",
+      "relationship_level_required": 1,
+      "beats": [
+        {
+          "id": "marcus_control_1",
+          "sequence": 1,
+          "context": "teaching_control_intro",
+          "mentor_message_template": "Consider this: What is truly within your control? Not the weather, not others' actions, not the past. Only your judgments and responses.",
+          "relationship_impact": {
+            "understanding_delta": 5,
+            "trust_delta": 2,
+            "impact_delta": 3
+          },
+          "unlocks_next": "marcus_control_2"
+        },
+        {
+          "id": "marcus_control_2",
+          "sequence": 2,
+          "context": "teaching_control_deep",
+          "requires_choice": "marcus_control_1",
+          "mentor_message_template": "You begin to see. Now, what happens when you try to control what you cannot? This is the source of much suffering.",
+          "relationship_impact": {
+            "understanding_delta": 8,
+            "trust_delta": 5,
+            "impact_delta": 6
+          },
+          "unlocks_next": "marcus_control_3"
+        },
+        {
+          "id": "marcus_control_3",
+          "sequence": 3,
+          "context": "teaching_control_application",
+          "requires_choice": "marcus_control_2",
+          "mentor_message_template": "Now apply this. When you face difficulty, ask: what can I control here? Focus only on that.",
+          "relationship_impact": {
+            "understanding_delta": 10,
+            "trust_delta": 8,
+            "impact_delta": 10
+          }
+        }
+      ]
+    },
+    "questline_2": {
+      "name": "Virtue and the Good Life",
+      "description": "Marcus explores what it means to live virtuously",
+      "relationship_level_required": 2,
+      "beats": [
+        {
+          "id": "marcus_virtue_1",
+          "sequence": 1,
+          "context": "teaching_virtue",
+          "mentor_message_template": "Virtue is the only true good. Everything else - wealth, health, reputation - these are preferred, but not good in themselves.",
+          "relationship_impact": {
+            "understanding_delta": 6,
+            "trust_delta": 4,
+            "impact_delta": 5
+          }
+        }
+      ]
+    }
+  },
+  "kenji": {
+    "questline_1": {
+      "name": "The Path of Impermanence",
+      "description": "Kenji introduces the concept of impermanence through paradox",
+      "relationship_level_required": 1,
+      "beats": [
+        {
+          "id": "kenji_impermanence_1",
+          "sequence": 1,
+          "context": "teaching_impermanence",
+          "mentor_message_template": "Everything changes. Even this moment. Can you hold it? No. It is already gone.",
+          "relationship_impact": {
+            "understanding_delta": 5,
+            "trust_delta": 3,
+            "impact_delta": 4
+          },
+          "unlocks_next": "kenji_impermanence_2"
+        },
+        {
+          "id": "kenji_impermanence_2",
+          "sequence": 2,
+          "context": "teaching_attachment",
+          "requires_choice": "kenji_impermanence_1",
+          "mentor_message_template": "Suffering comes from trying to hold what cannot be held. From attachment to what is impermanent.",
+          "relationship_impact": {
+            "understanding_delta": 8,
+            "trust_delta": 5,
+            "impact_delta": 7
+          }
+        }
+      ]
+    },
+    "questline_2": {
+      "name": "The Empty Path",
+      "description": "Kenji explores the paradox of emptiness",
+      "relationship_level_required": 2,
+      "beats": [
+        {
+          "id": "kenji_emptiness_1",
+          "sequence": 1,
+          "context": "teaching_emptiness",
+          "mentor_message_template": "The path is empty. Yet it is full. How can this be?",
+          "relationship_impact": {
+            "understanding_delta": 6,
+            "trust_delta": 4,
+            "impact_delta": 5
+          }
+        }
+      ]
+    }
+  },
+  "sage": {
+    "questline_1": {
+      "name": "Creating Meaning",
+      "description": "Sage challenges the player to create their own meaning",
+      "relationship_level_required": 1,
+      "beats": [
+        {
+          "id": "sage_meaning_1",
+          "sequence": 1,
+          "context": "teaching_meaning_creation",
+          "mentor_message_template": "Meaning is not found. It is created. You must choose what matters, then live as if it does.",
+          "relationship_impact": {
+            "understanding_delta": 5,
+            "trust_delta": 4,
+            "impact_delta": 5
+          },
+          "unlocks_next": "sage_meaning_2"
+        },
+        {
+          "id": "sage_meaning_2",
+          "sequence": 2,
+          "context": "teaching_authenticity",
+          "requires_choice": "sage_meaning_1",
+          "mentor_message_template": "But beware: creating meaning requires authenticity. You cannot create meaning by following others' paths.",
+          "relationship_impact": {
+            "understanding_delta": 8,
+            "trust_delta": 6,
+            "impact_delta": 8
+          }
+        }
+      ]
+    },
+    "questline_2": {
+      "name": "Freedom and Responsibility",
+      "description": "Sage explores the weight of freedom",
+      "relationship_level_required": 2,
+      "beats": [
+        {
+          "id": "sage_freedom_1",
+          "sequence": 1,
+          "context": "teaching_freedom",
+          "mentor_message_template": "Freedom is terrifying. With it comes responsibility. You cannot escape the weight of your choices.",
+          "relationship_impact": {
+            "understanding_delta": 6,
+            "trust_delta": 5,
+            "impact_delta": 6
+          }
+        }
+      ]
+    }
+  }
+}
+
