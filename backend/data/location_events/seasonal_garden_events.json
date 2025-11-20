@@ -1,0 +1,20 @@
+{
+  "location_id": "seasonal_garden",
+  "events": [
+    {
+      "id": "seasonal_acceptance",
+      "trigger": {
+        "visit_count": 4,
+        "one_time": true
+      },
+      "title": "The Rhythm of Change",
+      "description": "In the seasonal garden, you see how change is not resisted but embraced. Each season brings its own beauty, its own purpose.",
+      "effects": {
+        "journal_entry": true,
+        "investigation_trigger": [],
+        "unlocks": []
+      }
+    }
+  ]
+}
+

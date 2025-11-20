@@ -16,6 +16,7 @@ class DialogueRepository:
         mentor_message: str,
         player_input: Optional[str] = None,
         input_type: str = "none",
+        interaction_type: Optional[str] = None,
         choice_data: Optional[dict] = None,
         sequence_number: int = 1,
         llm_metadata: Optional[dict] = None
@@ -28,6 +29,7 @@ class DialogueRepository:
             mentor_message=mentor_message,
             player_input=player_input,
             input_type=input_type,
+            interaction_type=interaction_type,
             choice_data=choice_data,
             sequence_number=sequence_number,
             llm_metadata=llm_metadata

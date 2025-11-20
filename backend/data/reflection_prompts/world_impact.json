@@ -1,0 +1,37 @@
+{
+  "prompts": [
+    {
+      "id": "world_change_1",
+      "text": "The world has changed because of your actions. How do you feel about this?",
+      "context": "world_state_change",
+      "trigger_conditions": {
+        "world_state_changed": true
+      }
+    },
+    {
+      "id": "world_responsibility_1",
+      "text": "You've affected the lives of others. What responsibility do you feel?",
+      "context": "world_impact",
+      "trigger_conditions": {
+        "impact_scope": "significant"
+      }
+    },
+    {
+      "id": "world_unintended_1",
+      "text": "Your actions had unintended effects. How do you reconcile this?",
+      "context": "unintended_consequences",
+      "trigger_conditions": {
+        "unintended_effects": true
+      }
+    },
+    {
+      "id": "world_healing_1",
+      "text": "You've helped heal or improve something in the world. What does this mean to you?",
+      "context": "positive_world_change",
+      "trigger_conditions": {
+        "positive_change": true
+      }
+    }
+  ]
+}
+

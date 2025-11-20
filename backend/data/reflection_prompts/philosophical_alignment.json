@@ -1,0 +1,37 @@
+{
+  "prompts": [
+    {
+      "id": "alignment_shift_1",
+      "text": "Your philosophical profile has shifted. What experiences led to this change?",
+      "context": "philosophical_alignment_change",
+      "trigger_conditions": {
+        "alignment_change": "> 10"
+      }
+    },
+    {
+      "id": "alignment_contradiction_1",
+      "text": "You've noticed a contradiction in your philosophical alignment. How do you make sense of this?",
+      "context": "philosophical_contradiction",
+      "trigger_conditions": {
+        "contradiction_detected": true
+      }
+    },
+    {
+      "id": "alignment_synthesis_1",
+      "text": "You're finding ways to integrate different philosophical traditions. What does this synthesis mean to you?",
+      "context": "philosophical_synthesis",
+      "trigger_conditions": {
+        "synthesis_score": "> 70"
+      }
+    },
+    {
+      "id": "alignment_uncertainty_1",
+      "text": "You're feeling uncertain about your philosophical path. What questions are you wrestling with?",
+      "context": "philosophical_uncertainty",
+      "trigger_conditions": {
+        "uncertainty_detected": true
+      }
+    }
+  ]
+}
+

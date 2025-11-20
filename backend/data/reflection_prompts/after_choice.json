@@ -1,0 +1,20 @@
+{
+  "prompts": [
+    {
+      "id": "choice_reflection_1",
+      "text": "What does this choice reveal about your values?",
+      "context": "after_significant_choice"
+    },
+    {
+      "id": "choice_reflection_2",
+      "text": "How does this decision align with what you've learned from your mentors?",
+      "context": "after_significant_choice"
+    },
+    {
+      "id": "choice_reflection_3",
+      "text": "What would you do differently if you could?",
+      "context": "after_significant_choice"
+    }
+  ]
+}
+

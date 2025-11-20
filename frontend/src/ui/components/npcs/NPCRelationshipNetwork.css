@@ -1,0 +1,115 @@
+.npc-network {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  padding: 1rem;
+  background: var(--bg-secondary, #f5f5f5);
+  border-radius: 8px;
+}
+
+.npc-network-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.npc-network-title {
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin: 0;
+}
+
+.npc-network-stats {
+  display: flex;
+  gap: 1rem;
+  font-size: 0.9rem;
+  color: var(--text-secondary, #666);
+}
+
+.npc-network-section-title {
+  font-size: 1rem;
+  font-weight: 600;
+  margin: 0 0 0.75rem 0;
+  color: var(--text-primary, #333);
+}
+
+.npc-network-npc-list,
+.npc-network-relationship-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.npc-network-npc-item {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.75rem;
+  background: var(--bg-primary, #fff);
+  border-radius: 6px;
+  border: 1px solid var(--border-color, #e0e0e0);
+}
+
+.npc-network-npc-name {
+  font-weight: 600;
+  flex: 1;
+}
+
+.npc-network-npc-type {
+  padding: 0.25rem 0.5rem;
+  border-radius: 4px;
+  font-size: 0.75rem;
+  background: var(--bg-secondary, #f5f5f5);
+  text-transform: capitalize;
+}
+
+.npc-network-npc-region {
+  font-size: 0.75rem;
+  color: var(--text-secondary, #666);
+  font-style: italic;
+}
+
+.npc-network-relationship-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.75rem;
+  background: var(--bg-primary, #fff);
+  border-radius: 6px;
+  border: 1px solid var(--border-color, #e0e0e0);
+}
+
+.npc-network-relationship-npcs {
+  font-weight: 500;
+}
+
+.npc-network-relationship-type {
+  padding: 0.25rem 0.5rem;
+  border-radius: 4px;
+  font-size: 0.75rem;
+  text-transform: capitalize;
+}
+
+.npc-network-relationship-type.friendly {
+  background: var(--success-color-light, #d4edda);
+  color: var(--success-color-dark, #155724);
+}
+
+.npc-network-relationship-type.neutral {
+  background: var(--bg-secondary, #f5f5f5);
+  color: var(--text-secondary, #666);
+}
+
+.npc-network-relationship-type.hostile {
+  background: var(--error-color-light, #f8d7da);
+  color: var(--error-color-dark, #721c24);
+}
+
+.npc-network-empty {
+  text-align: center;
+  color: var(--text-secondary, #666);
+  padding: 2rem;
+}
+

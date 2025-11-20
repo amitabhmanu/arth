@@ -1,0 +1,212 @@
+{
+  "encounters": {
+    "marcus": {
+      "context": "first_meeting_marcus",
+      "location": "A quiet corner of the disrupted space",
+      "description": "An older person sits calmly amid the chaos, observing without judgment",
+      "opening_lines": [
+        "You notice someone who seems... different. While others rush or panic, they sit quietly, watching. They catch your eye and nod, as if understanding something you don't yet.",
+        "In the midst of everything, you see someone who appears completely at peace. They notice your distress and offer a small, knowing smile.",
+        "There's a person here who moves through the disruption with an unsettling calm. They see you struggling and approach gently."
+      ],
+      "mentor_introduction": "I am Marcus. I have lost everything you fear losing, and found something you may not yet know exists.",
+      "player_options": [
+        {
+          "text": "How can you be so calm?",
+          "context": "questioning_calm"
+        },
+        {
+          "text": "I don't understand what's happening",
+          "context": "seeking_understanding"
+        },
+        {
+          "text": "I need to fix this",
+          "context": "desire_to_control"
+        },
+        {
+          "text": "Who are you?",
+          "context": "seeking_identity"
+        }
+      ]
+    },
+    "kenji": {
+      "context": "first_meeting_kenji",
+      "location": "A peaceful space that seems untouched by the disruption",
+      "description": "A figure in simple robes moves with deliberate slowness, tending to something with complete attention",
+      "opening_lines": [
+        "You notice someone who seems to exist in a different time. They move slowly, deliberately, as if the disruption around them is simply... weather.",
+        "There's a person here who appears completely absorbed in a simple task, yet somehow aware of everything. They look up and meet your eyes with deep calm.",
+        "In the chaos, you see someone who seems to have found a center. They notice you and gesture for you to join them."
+      ],
+      "mentor_introduction": "I am Kenji. You seem to be grasping at something. Perhaps you should first learn what it is you are trying to hold.",
+      "player_options": [
+        {
+          "text": "How do you stay so centered?",
+          "context": "seeking_peace"
+        },
+        {
+          "text": "Everything is falling apart",
+          "context": "expressing_fear"
+        },
+        {
+          "text": "I need to find meaning",
+          "context": "seeking_meaning"
+        },
+        {
+          "text": "What are you doing?",
+          "context": "questioning_action"
+        }
+      ]
+    },
+    "sage": {
+      "context": "first_meeting_sage",
+      "location": "An unexpected creative space in the disruption",
+      "description": "Someone is creating something—art, music, writing—amid the chaos, as if the disruption is their medium",
+      "opening_lines": [
+        "You notice someone who seems to be... creating. While others react to the disruption, this person is responding to it, transforming it into something else entirely.",
+        "There's a person here who looks at the disruption with something like... excitement? They're making something, and they notice you watching.",
+        "In the midst of everything, someone is expressing something. They catch your eye and gesture to their work, as if inviting you to understand."
+      ],
+      "mentor_introduction": "I am Sage. You look like someone who's just realized they're free. Terrifying, isn't it?",
+      "player_options": [
+        {
+          "text": "How can you create at a time like this?",
+          "context": "questioning_creation"
+        },
+        {
+          "text": "I don't feel free, I feel lost",
+          "context": "expressing_confusion"
+        },
+        {
+          "text": "What are you making?",
+          "context": "curious_about_creation"
+        },
+        {
+          "text": "I need answers",
+          "context": "seeking_answers"
+        }
+      ]
+    },
+    "lin": {
+      "context": "first_meeting_lin",
+      "location": "A structured space where order seems to persist",
+      "description": "A person moves with purpose and structure, organizing and maintaining harmony even in disruption",
+      "opening_lines": [
+        "You notice someone who seems to bring order to chaos. They move with purpose, maintaining structure where others see only disruption.",
+        "There's a person here who appears to understand duty and responsibility. They notice your confusion and approach with formal grace.",
+        "In the midst of everything, you see someone who maintains propriety and harmony. They see you and offer a respectful greeting."
+      ],
+      "mentor_introduction": "I am Lin. I see you are seeking order in disorder. Perhaps we can find harmony together.",
+      "player_options": [
+        {
+          "text": "How do you maintain order?",
+          "context": "seeking_structure"
+        },
+        {
+          "text": "Everything feels chaotic",
+          "context": "expressing_chaos"
+        },
+        {
+          "text": "I need to understand my duty",
+          "context": "seeking_duty"
+        },
+        {
+          "text": "Who are you?",
+          "context": "seeking_identity"
+        }
+      ]
+    },
+    "naima": {
+      "context": "first_meeting_naima",
+      "location": "A garden or natural space that flows with the disruption",
+      "description": "A person tends to something growing, moving with the natural flow, neither fighting nor forcing",
+      "opening_lines": [
+        "You notice someone who seems to flow with everything. They move like water, tending to something growing, accepting what comes.",
+        "There's a person here who appears completely at ease with the natural order of things. They look up from their work and smile gently.",
+        "In the chaos, you see someone who moves effortlessly, like a leaf on a stream. They notice you and gesture for you to come closer."
+      ],
+      "mentor_introduction": "I am Naima. You seem to be fighting the current. Perhaps you should learn to flow with it.",
+      "player_options": [
+        {
+          "text": "How do you flow so easily?",
+          "context": "seeking_flow"
+        },
+        {
+          "text": "I feel like I'm drowning",
+          "context": "expressing_struggle"
+        },
+        {
+          "text": "What are you tending?",
+          "context": "curious_about_garden"
+        },
+        {
+          "text": "I need to find my way",
+          "context": "seeking_path"
+        }
+      ]
+    },
+    "asha": {
+      "context": "first_meeting_asha",
+      "location": "A warm, welcoming space where people gather",
+      "description": "A person moves among others with empathy and wisdom, offering practical guidance and understanding",
+      "opening_lines": [
+        "You notice someone who seems to truly see others. They move with empathy, offering understanding and practical wisdom.",
+        "There's a person here who appears to understand human nature deeply. They notice your struggle and approach with genuine care.",
+        "In the midst of everything, you see someone who radiates warmth and wisdom. They see you and offer a compassionate smile."
+      ],
+      "mentor_introduction": "I am Asha. You seem to be searching for who you are becoming. That is the most important journey.",
+      "player_options": [
+        {
+          "text": "How do you understand people so well?",
+          "context": "seeking_understanding"
+        },
+        {
+          "text": "I don't know who I am anymore",
+          "context": "expressing_identity_crisis"
+        },
+        {
+          "text": "I need to find my character",
+          "context": "seeking_character"
+        },
+        {
+          "text": "How do I flourish?",
+          "context": "seeking_flourishing"
+        }
+      ]
+    },
+    "kofi": {
+      "context": "first_meeting_kofi",
+      "location": "A communal space where people gather and connect",
+      "description": "A person moves among others, building connections and telling stories that bring people together",
+      "opening_lines": [
+        "You notice someone who seems to connect everyone. They move through the space, building relationships and sharing stories.",
+        "There's a person here who appears to see the web of connections between all people. They notice your isolation and approach warmly.",
+        "In the chaos, you see someone who brings people together. They see you alone and gesture for you to join the circle."
+      ],
+      "mentor_introduction": "I am Kofi. You seem alone, but you are not. We are all connected. Let me tell you a story.",
+      "player_options": [
+        {
+          "text": "How are we connected?",
+          "context": "seeking_connection"
+        },
+        {
+          "text": "I feel completely alone",
+          "context": "expressing_isolation"
+        },
+        {
+          "text": "Tell me a story",
+          "context": "seeking_story"
+        },
+        {
+          "text": "What does 'we' mean?",
+          "context": "questioning_community"
+        }
+      ]
+    }
+  },
+  "random_encounter": {
+    "description": "You're not sure how, but you find yourself drawn to someone. Something about them calls to you.",
+    "selection_logic": "Based on player's disruption trigger and initial responses"
+  }
+}
+

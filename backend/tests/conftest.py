@@ -6,6 +6,15 @@ from app.database.base import Base
 
 # Import all models to ensure they're registered with Base
 from app.models import user, session, dialogue, relationship, profile, choice  # noqa: F401
+from app.models import world_state, region, time  # noqa: F401
+from app.models import journal, insight, pattern_analysis, synthesis  # noqa: F401
+from app.models import creation, legacy, npc  # noqa: F401 Phase 5 models
+from app.models import philosophical_investigation  # noqa: F401 Philosophical challenges
+from app.models import achievement, attention_progression  # noqa: F401 Phase 7 models
+from app.models import memory, time_of_day, npc_schedule, investigation_discovery  # noqa: F401 Phase 9 models
+
+# Import mock helpers
+from tests.helpers.mock_llm_service import MockLLMService, create_mock_llm_service
 
 # Test database URL
 TEST_DATABASE_URL = "sqlite+aiosqlite:///:memory:"
@@ -45,4 +54,10 @@ def override_get_db(db_session):
     async def _get_db():
         yield db_session
     return _get_db
+
+
+@pytest.fixture
+def mock_llm_service():
+    """Provide a mock LLM service for testing"""
+    return create_mock_llm_service()
 

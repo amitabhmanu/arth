@@ -1,0 +1,20 @@
+{
+  "location_id": "council_grounds",
+  "events": [
+    {
+      "id": "council_consensus",
+      "trigger": {
+        "visit_count": 4,
+        "one_time": true
+      },
+      "title": "Decisions Together",
+      "description": "You observe a council meeting where everyone's voice matters. Decisions aren't made by majority, but through understanding until consensus emerges.",
+      "effects": {
+        "journal_entry": true,
+        "investigation_trigger": [],
+        "unlocks": ["council_participation"]
+      }
+    }
+  ]
+}
+

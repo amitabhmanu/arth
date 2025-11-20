@@ -1,0 +1,20 @@
+{
+  "location_id": "storytelling_circle",
+  "events": [
+    {
+      "id": "storytelling_wisdom",
+      "trigger": {
+        "visit_count": 2,
+        "one_time": true
+      },
+      "title": "Stories That Bind",
+      "description": "Around the fire, stories are shared. You realize these aren't just tales—they're the threads that weave the community together, teaching values through narrative.",
+      "effects": {
+        "journal_entry": true,
+        "investigation_trigger": [],
+        "unlocks": ["storytelling_participation"]
+      }
+    }
+  ]
+}
+

@@ -1,0 +1,56 @@
+{
+  "templates": [
+    {
+      "id": "help_given",
+      "trigger_keywords": ["help", "assist", "aid", "support"],
+      "effects": [
+        {
+          "region_id": "current",
+          "changes": {
+            "help_given": true,
+            "help_count": 1
+          }
+        }
+      ],
+      "visual_change": {
+        "description": "Your assistance has been noticed",
+        "visual_indicator": "help_marker"
+      }
+    },
+    {
+      "id": "question_asked",
+      "trigger_keywords": ["question", "ask", "wonder", "inquire"],
+      "effects": [
+        {
+          "region_id": "current",
+          "changes": {
+            "questions_asked": true,
+            "curiosity_shown": true
+          }
+        }
+      ],
+      "visual_change": {
+        "description": "Your question echoes in the space",
+        "visual_indicator": "question_marker"
+      }
+    },
+    {
+      "id": "gratitude_expressed",
+      "trigger_keywords": ["thank", "grateful", "appreciate"],
+      "effects": [
+        {
+          "region_id": "current",
+          "changes": {
+            "gratitude_expressed": true,
+            "relationship_warmth": 1
+          }
+        }
+      ],
+      "visual_change": {
+        "description": "A sense of warmth spreads",
+        "visual_indicator": "warmth_marker"
+      }
+    }
+  ]
+}
+

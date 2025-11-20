@@ -1,0 +1,12 @@
+{
+  "trigger": "time_management",
+  "template": "I've been reflecting on how I spend my time. {reflection_content}",
+  "variables": {
+    "activities": "array",
+    "attention_points_used": "number",
+    "attention_points_total": "number",
+    "reflection_content": "string (LLM generated)"
+  },
+  "prompt_context": "The player has been managing their time and attention. They've engaged in activities: {activities}, using {attention_points_used} of {attention_points_total} attention points. Reflect on the balance between different pursuits and what this reveals about their priorities."
+}
+

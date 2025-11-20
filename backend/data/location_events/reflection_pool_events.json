@@ -1,0 +1,27 @@
+{
+  "location_id": "reflection_pool",
+  "events": [
+    {
+      "id": "deep_reflection",
+      "trigger": "visit",
+      "title": "Deep Reflection",
+      "description": "Gazing into the still water, you see not just your reflection, but something deeper - insights that words cannot capture.",
+      "choices": [
+        {
+          "text": "Meditate on the reflection",
+          "impact": {
+            "understanding": 5,
+            "insight": true
+          }
+        },
+        {
+          "text": "Sketch what you see",
+          "impact": {
+            "understanding": 3
+          }
+        }
+      ]
+    }
+  ]
+}
+

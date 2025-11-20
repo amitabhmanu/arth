@@ -1,0 +1,60 @@
+{
+  "templates": [
+    {
+      "id": "transformation_begun",
+      "trigger_keywords": ["transform", "change everything", "revolution", "new path"],
+      "delay_weeks": 1,
+      "effects": [
+        {
+          "region_id": "current",
+          "changes": {
+            "transformation_begun": true,
+            "old_ways_fading": true,
+            "new_ways_emerging": true
+          }
+        }
+      ],
+      "visual_change": {
+        "description": "The seeds of change have been planted",
+        "visual_indicator": "transformation_marker"
+      }
+    },
+    {
+      "id": "legacy_started",
+      "trigger_keywords": ["legacy", "remember", "leave behind", "future"],
+      "delay_weeks": 2,
+      "effects": [
+        {
+          "region_id": "current",
+          "changes": {
+            "legacy_started": true,
+            "memory_formed": true
+          }
+        }
+      ],
+      "visual_change": {
+        "description": "Your presence begins to leave a mark",
+        "visual_indicator": "legacy_marker"
+      }
+    },
+    {
+      "id": "wisdom_integrated",
+      "trigger_keywords": ["integrate", "embody", "become", "live"],
+      "delay_weeks": 1,
+      "effects": [
+        {
+          "region_id": "current",
+          "changes": {
+            "wisdom_integrated": true,
+            "practice_deepened": true
+          }
+        }
+      ],
+      "visual_change": {
+        "description": "Wisdom takes root in the land",
+        "visual_indicator": "wisdom_marker"
+      }
+    }
+  ]
+}
+

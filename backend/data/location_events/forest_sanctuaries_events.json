@@ -1,0 +1,20 @@
+{
+  "location_id": "meditation_clearing",
+  "events": [
+    {
+      "id": "first_clearing_visit",
+      "trigger": {
+        "visit_count": 1,
+        "one_time": true
+      },
+      "title": "Natural Stillness",
+      "description": "In the meditation clearing, you notice how the space feels both wild and intentional. Nothing is forced, yet everything is in its place.",
+      "effects": {
+        "journal_entry": true,
+        "investigation_trigger": [],
+        "unlocks": []
+      }
+    }
+  ]
+}
+

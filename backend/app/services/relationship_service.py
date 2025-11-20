@@ -3,7 +3,7 @@ from app.database.repositories.relationship_repo import RelationshipRepository
 from app.models.relationship import Relationship
 from typing import Optional, List
 from uuid import UUID
-from datetime import datetime
+from datetime import datetime, timezone
 
 
 class RelationshipService:
@@ -56,7 +56,7 @@ class RelationshipService:
                 relationship_level=1,
                 progression_history=[{
                     "level": 1,
-                    "timestamp": datetime.utcnow().isoformat(),
+                    "timestamp": datetime.now(timezone.utc).isoformat(),
                     "trigger": "initial_meeting"
                 }]
             )
@@ -72,11 +72,11 @@ class RelationshipService:
         level_changed = new_level != relationship.relationship_level
         
         # Update progression history if level changed
-        progression_history = relationship.progression_history or []
+        progression_history = list(relationship.progression_history) if relationship.progression_history else []
         if level_changed:
             progression_history.append({
                 "level": new_level,
-                "timestamp": datetime.utcnow().isoformat(),
+                "timestamp": datetime.now(timezone.utc).isoformat(),
                 "trigger": trigger
             })
         

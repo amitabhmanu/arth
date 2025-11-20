@@ -1,0 +1,132 @@
+{
+  "the_great_synthesis": {
+    "id": "the_great_synthesis",
+    "name": "The Great Synthesis",
+    "description": "A questline that spans multiple mentors, exploring how different philosophies can be integrated",
+    "mentors_required": ["marcus", "kenji", "sage"],
+    "relationship_level_required": 3,
+    "dependencies": [],
+    "beats": [
+      {
+        "id": "synthesis_intro",
+        "sequence": 1,
+        "mentor_id": "marcus",
+        "context": "synthesis_intro_marcus",
+        "mentor_message_template": "You have learned from many teachers. Now you must see how their teachings connect—or conflict.",
+        "relationship_impact": {
+          "understanding_delta": 5,
+          "trust_delta": 3,
+          "impact_delta": 4
+        },
+        "unlocks_next": ["synthesis_kenji", "synthesis_sage"],
+        "branching": true
+      },
+      {
+        "id": "synthesis_kenji",
+        "sequence": 2,
+        "mentor_id": "kenji",
+        "context": "synthesis_kenji",
+        "requires_choice": "synthesis_intro",
+        "mentor_message_template": "The path is empty. Yet it is full. How can this be?",
+        "relationship_impact": {
+          "understanding_delta": 6,
+          "trust_delta": 4,
+          "impact_delta": 5
+        },
+        "unlocks_next": ["synthesis_final"]
+      },
+      {
+        "id": "synthesis_sage",
+        "sequence": 2,
+        "mentor_id": "sage",
+        "context": "synthesis_sage",
+        "requires_choice": "synthesis_intro",
+        "mentor_message_template": "You create meaning by choosing. But what if the choices conflict?",
+        "relationship_impact": {
+          "understanding_delta": 6,
+          "trust_delta": 4,
+          "impact_delta": 5
+        },
+        "unlocks_next": ["synthesis_final"]
+      },
+      {
+        "id": "synthesis_final",
+        "sequence": 3,
+        "mentor_id": "marcus",
+        "context": "synthesis_final",
+        "requires_choice": ["synthesis_kenji", "synthesis_sage"],
+        "mentor_message_template": "You have walked multiple paths. Now you must find your own—one that honors all you have learned.",
+        "relationship_impact": {
+          "understanding_delta": 10,
+          "trust_delta": 8,
+          "impact_delta": 10
+        }
+      }
+    ]
+  },
+  "the_community_and_individual": {
+    "id": "the_community_and_individual",
+    "name": "The Community and the Individual",
+    "description": "Explore the tension between individual freedom and community responsibility",
+    "mentors_required": ["lin", "kofi", "sage"],
+    "relationship_level_required": 2,
+    "dependencies": [],
+    "beats": [
+      {
+        "id": "community_individual_intro",
+        "sequence": 1,
+        "mentor_id": "lin",
+        "context": "community_individual_intro",
+        "mentor_message_template": "Duty to community and duty to self. When do they align? When do they conflict?",
+        "relationship_impact": {
+          "understanding_delta": 5,
+          "trust_delta": 3,
+          "impact_delta": 4
+        },
+        "unlocks_next": ["community_kofi", "community_sage"]
+      },
+      {
+        "id": "community_kofi",
+        "sequence": 2,
+        "mentor_id": "kofi",
+        "context": "community_kofi",
+        "requires_choice": "community_individual_intro",
+        "mentor_message_template": "I am because we are. But who is 'we'? And who are you within that 'we'?",
+        "relationship_impact": {
+          "understanding_delta": 6,
+          "trust_delta": 4,
+          "impact_delta": 5
+        },
+        "unlocks_next": ["community_resolution"]
+      },
+      {
+        "id": "community_sage",
+        "sequence": 2,
+        "mentor_id": "sage",
+        "context": "community_sage",
+        "requires_choice": "community_individual_intro",
+        "mentor_message_template": "You are free. But freedom means responsibility. To yourself, and to others.",
+        "relationship_impact": {
+          "understanding_delta": 6,
+          "trust_delta": 4,
+          "impact_delta": 5
+        },
+        "unlocks_next": ["community_resolution"]
+      },
+      {
+        "id": "community_resolution",
+        "sequence": 3,
+        "mentor_id": "lin",
+        "context": "community_resolution",
+        "requires_choice": ["community_kofi", "community_sage"],
+        "mentor_message_template": "The individual and the community are not separate. They are two aspects of the same truth.",
+        "relationship_impact": {
+          "understanding_delta": 10,
+          "trust_delta": 8,
+          "impact_delta": 10
+        }
+      }
+    ]
+  }
+}
+

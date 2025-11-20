@@ -1,0 +1,92 @@
+{
+  "crisis_id": "tradition_vs_innovation",
+  "crisis_type": "value_conflict",
+  "title": "Honoring the Past, Embracing the Future",
+  "description": "An ancient tradition conflicts with a new understanding. Do you preserve tradition or embrace change?",
+  "situation": "A sacred ritual that has been performed for generations is based on beliefs you now know to be incorrect. The ritual brings comfort and meaning to many, but continuing it means perpetuating falsehood. Changing it would honor truth but break with tradition and potentially cause distress to those who find meaning in it.",
+  "conflicting_philosophies": [
+    {
+      "philosophy": "confucianism",
+      "mentor_id": "lin",
+      "position": "Respect tradition and the wisdom of ancestors. The ritual's meaning transcends its factual basis - it serves a deeper purpose of community and continuity.",
+      "reasoning": "Tradition carries accumulated wisdom and provides stability. The ritual's value isn't in its factual accuracy but in its role in maintaining social harmony and cultural continuity. Change should be gradual and respectful of what came before."
+    },
+    {
+      "philosophy": "buddhism",
+      "mentor_id": "sage",
+      "position": "Truth matters. Clinging to falsehood, even for comfort, creates suffering. Honor the past by evolving with understanding.",
+      "reasoning": "Attachment to false beliefs creates suffering. True respect for ancestors means building on their wisdom, not blindly repeating their mistakes. The ritual can evolve to reflect new understanding while maintaining its essential meaning."
+    }
+  ],
+  "valid_resolutions": [
+    {
+      "approach": "integrative",
+      "description": "Evolve the ritual to honor both truth and tradition, finding new meaning that incorporates understanding",
+      "synthesis_quality": "high",
+      "evaluation_criteria": "Creatively bridges tradition and truth, showing respect for both past and present understanding"
+    },
+    {
+      "approach": "prioritize_tradition",
+      "description": "Preserve the ritual as is, recognizing its value beyond factual accuracy",
+      "synthesis_quality": "medium",
+      "evaluation_criteria": "Shows deep respect for tradition but may perpetuate falsehood"
+    },
+    {
+      "approach": "prioritize_truth",
+      "description": "Change the ritual to reflect truth, help community find new meaning",
+      "synthesis_quality": "medium",
+      "evaluation_criteria": "Honors truth but may disrupt community stability and meaning"
+    }
+  ],
+  "trigger_conditions": {
+    "relationship_levels": {
+      "lin": ">= 3",
+      "sage": ">= 3"
+    },
+    "choices_made": ">= 12",
+    "philosophical_alignment": {
+      "confucianism": ">= 30",
+      "buddhism": ">= 30"
+    },
+    "world_state": {
+      "cultural_tradition_present": true
+    }
+  },
+  "outcomes": {
+    "integrative": {
+      "relationship_impact": {
+        "lin": {"understanding": 6, "trust": 6},
+        "sage": {"understanding": 6, "trust": 6}
+      },
+      "philosophical_impact": {
+        "confucianism": 4,
+        "buddhism": 4
+      },
+      "world_state_impact": {
+        "tradition_evolved": true,
+        "community_meaning_preserved": true
+      }
+    },
+    "prioritize_tradition": {
+      "relationship_impact": {
+        "lin": {"understanding": 8, "trust": 7},
+        "sage": {"understanding": -3, "trust": -4}
+      },
+      "philosophical_impact": {
+        "confucianism": 6,
+        "buddhism": -4
+      }
+    },
+    "prioritize_truth": {
+      "relationship_impact": {
+        "lin": {"understanding": -4, "trust": -5},
+        "sage": {"understanding": 8, "trust": 7}
+      },
+      "philosophical_impact": {
+        "confucianism": -4,
+        "buddhism": 6
+      }
+    }
+  }
+}
+

@@ -1,0 +1,20 @@
+{
+  "location_id": "scholar_gardens",
+  "events": [
+    {
+      "id": "garden_reflection",
+      "trigger": {
+        "visit_count": 2,
+        "one_time": true
+      },
+      "title": "Wisdom in Nature",
+      "description": "Walking the garden paths, you read quotes from great thinkers. The words resonate differently when surrounded by living things rather than books.",
+      "effects": {
+        "journal_entry": true,
+        "investigation_trigger": [],
+        "unlocks": []
+      }
+    }
+  ]
+}
+

@@ -1,0 +1,47 @@
+{
+  "id": "forest_sanctuaries",
+  "name": "Forest Sanctuaries",
+  "description": "Hidden sanctuaries deep in ancient forests where Taoist practitioners live in harmony with nature. Paths wind naturally, structures blend with the environment, and the rhythm of life follows the seasons.",
+  "philosophy": "taoism",
+  "mentor_id": "naima",
+  "culture": {
+    "values": ["natural_flow", "simplicity", "harmony", "spontaneity"],
+    "atmosphere": "peaceful",
+    "pace": "flowing"
+  },
+  "visual_style": {
+    "primary_color": "#5A7C4E",
+    "secondary_color": "#7A9C6E",
+    "accent_color": "#9ABC8E",
+    "mood": "serene",
+    "themes": ["forest_paths", "natural_structures", "meditation_clearings", "flowing_water"]
+  },
+  "locations": [
+    {
+      "id": "meditation_clearing",
+      "name": "Meditation Clearing",
+      "description": "A natural clearing where practitioners meditate. The space feels untouched, yet cared for."
+    },
+    {
+      "id": "flowing_stream",
+      "name": "Flowing Stream",
+      "description": "A stream that winds through the sanctuary. People sit by its banks, observing its natural course."
+    },
+    {
+      "id": "natural_pavilion",
+      "name": "Natural Pavilion",
+      "description": "A structure built around existing trees, not replacing them. It provides shelter while respecting the forest."
+    },
+    {
+      "id": "seasonal_garden",
+      "name": "Seasonal Garden",
+      "description": "A garden that changes with the seasons. Nothing is forced; everything grows according to its nature."
+    }
+  ],
+  "initial_state": {
+    "mood": "serene",
+    "natural_balance": "maintained",
+    "visitor_acceptance": "gentle"
+  }
+}
+

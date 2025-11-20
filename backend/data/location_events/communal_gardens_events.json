@@ -1,0 +1,20 @@
+{
+  "location_id": "communal_gardens",
+  "events": [
+    {
+      "id": "communal_work",
+      "trigger": {
+        "visit_count": 3,
+        "one_time": true
+      },
+      "title": "Shared Labor, Shared Harvest",
+      "description": "Working in the gardens, you see how individual effort serves the whole. The work is lighter when shared, the harvest sweeter when distributed.",
+      "effects": {
+        "journal_entry": true,
+        "investigation_trigger": [],
+        "unlocks": []
+      }
+    }
+  ]
+}
+

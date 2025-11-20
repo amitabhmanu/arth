@@ -3,6 +3,7 @@ from app.database.repositories.session_repo import SessionRepository
 from app.models.user import User
 from typing import List, Optional
 from uuid import UUID
+from app.services.background_tasks import trigger_music_generation
 
 
 class SessionService:
@@ -12,16 +13,27 @@ class SessionService:
     async def create_session(
         self,
         user: User,
-        session_name: str = "ARTH"
+        session_name: str = "ARTH",
+        game_mode: str = "normal",
+        challenge_mode: Optional[str] = None,
+        selected_path: Optional[str] = None
     ) -> dict:
         """Create a new game session"""
         game_session = await self.session_repo.create(
             user_id=user.id,
-            session_name=session_name
+            session_name=session_name,
+            game_mode=game_mode,
+            challenge_mode=challenge_mode,
+            selected_path=selected_path
         )
         
+        session_id = str(game_session.id)
+        
+        # Trigger background music generation (non-blocking)
+        trigger_music_generation(session_id)
+        
         return {
-            "id": str(game_session.id),
+            "id": session_id,
             "session_name": game_session.session_name,
             "game_state": game_session.game_state,
             "current_mentor_id": game_session.current_mentor_id,

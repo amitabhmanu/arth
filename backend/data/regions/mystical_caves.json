@@ -1,0 +1,52 @@
+{
+  "id": "mystical_caves",
+  "name": "Mystical Caves",
+  "description": "Underground sanctuaries where ancient wisdom is preserved in darkness. Glowing crystals illuminate hidden chambers, and the echoes of past seekers resonate through winding passages. Here, the boundary between the material and the mystical dissolves.",
+  "philosophy": "mysticism",
+  "mentor_id": null,
+  "culture": {
+    "values": ["mystery", "transcendence", "inner_light", "hidden_knowledge", "contemplation"],
+    "atmosphere": "mysterious",
+    "pace": "meditative"
+  },
+  "visual_style": {
+    "primary_color": "#2D3748",
+    "secondary_color": "#4A5568",
+    "accent_color": "#9F7AEA",
+    "mood": "mystical",
+    "themes": ["crystals", "cave walls", "shadows", "glowing light", "echoes"]
+  },
+  "locations": [
+    {
+      "id": "crystal_chamber",
+      "name": "Crystal Chamber",
+      "description": "A vast cavern where glowing crystals grow from floor to ceiling. Their light creates shifting patterns on the walls, and the air hums with an otherworldly energy."
+    },
+    {
+      "id": "echoing_passage",
+      "name": "Echoing Passage",
+      "description": "A narrow tunnel where every sound reverberates. The echoes seem to carry voices from the past, whispers of ancient seekers who walked this path."
+    },
+    {
+      "id": "reflection_pool",
+      "name": "Reflection Pool",
+      "description": "A still underground lake where the water reflects not just light, but something deeper. Gazing into it reveals insights that words cannot capture."
+    },
+    {
+      "id": "ancient_inscriptions",
+      "name": "Chamber of Inscriptions",
+      "description": "Walls covered in ancient symbols and texts. The meaning is not immediately clear, but patient study reveals layers of wisdom encoded in the patterns."
+    },
+    {
+      "id": "inner_sanctum",
+      "name": "Inner Sanctum",
+      "description": "The deepest chamber, accessible only to those who have journeyed far. Here, the distinction between self and other, material and spiritual, begins to fade."
+    }
+  ],
+  "initial_state": {
+    "mood": "mysterious",
+    "cave_attitude": "neutral",
+    "wisdom_accessible": true
+  }
+}
+

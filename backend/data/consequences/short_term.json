@@ -1,0 +1,60 @@
+{
+  "templates": [
+    {
+      "id": "promise_made",
+      "trigger_keywords": ["promise", "commit", "pledge", "vow"],
+      "delay_days": 1,
+      "effects": [
+        {
+          "region_id": "current",
+          "changes": {
+            "promise_made": true,
+            "promise_fulfilled": false,
+            "expectation_created": true
+          }
+        }
+      ],
+      "visual_change": {
+        "description": "A promise hangs in the air, waiting",
+        "visual_indicator": "promise_marker"
+      }
+    },
+    {
+      "id": "plan_discussed",
+      "trigger_keywords": ["plan", "strategy", "intend", "will do"],
+      "delay_days": 2,
+      "effects": [
+        {
+          "region_id": "current",
+          "changes": {
+            "plan_discussed": true,
+            "anticipation_built": true
+          }
+        }
+      ],
+      "visual_change": {
+        "description": "Plans begin to take shape",
+        "visual_indicator": "plan_marker"
+      }
+    },
+    {
+      "id": "connection_deepened",
+      "trigger_keywords": ["understand", "see", "realize", "comprehend"],
+      "delay_days": 1,
+      "effects": [
+        {
+          "region_id": "current",
+          "changes": {
+            "understanding_deepened": true,
+            "connection_strengthened": true
+          }
+        }
+      ],
+      "visual_change": {
+        "description": "The connection grows stronger",
+        "visual_indicator": "connection_marker"
+      }
+    }
+  ]
+}
+

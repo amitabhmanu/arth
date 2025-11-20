@@ -1,0 +1,45 @@
+{
+  "prompts": [
+    {
+      "id": "consequence_unexpected_1",
+      "text": "Your choice had unexpected consequences. How do you feel about this?",
+      "context": "unexpected_consequence",
+      "trigger_conditions": {
+        "consequence_type": "unexpected"
+      }
+    },
+    {
+      "id": "consequence_regret_1",
+      "text": "You're feeling some regret about a choice. What would you do differently?",
+      "context": "choice_regret",
+      "trigger_conditions": {
+        "regret_detected": true
+      }
+    },
+    {
+      "id": "consequence_pride_1",
+      "text": "You're proud of a choice you made. What made it meaningful?",
+      "context": "choice_pride",
+      "trigger_conditions": {
+        "positive_consequence": true
+      }
+    },
+    {
+      "id": "consequence_difficulty_1",
+      "text": "A choice you made led to difficulty. How are you handling this?",
+      "context": "difficult_consequence",
+      "trigger_conditions": {
+        "negative_consequence": true
+      }
+    },
+    {
+      "id": "consequence_ripple_1",
+      "text": "Your choice created ripple effects you didn't anticipate. How do you understand your responsibility?",
+      "context": "ripple_effect",
+      "trigger_conditions": {
+        "ripple_effects": "> 2"
+      }
+    }
+  ]
+}
+

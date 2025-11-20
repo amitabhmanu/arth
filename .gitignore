@@ -124,3 +124,18 @@ backend/.coverage
 
 # Strange files (if any)
 =*/
+
+# Test files and generated content
+backend/test_*.py
+backend/test_*.mp3
+backend/test_*.wav
+backend/menu-theme-test.wav
+backend/music_storage/
+backend/*.wav
+backend/*.mp3
+
+# Frontend test files
+frontend/frontend.log
+frontend/test-*.png
+frontend/test-*.jpg
+frontend/test-*.jpeg

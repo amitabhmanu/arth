@@ -1,0 +1,99 @@
+{
+  "achievements": {
+    "relationship_level_2": {
+      "name": "Student",
+      "description": "Reach relationship level 2 with any mentor",
+      "bonus_points": 0,
+      "category": "relationship"
+    },
+    "relationship_level_3": {
+      "name": "Friend",
+      "description": "Reach relationship level 3 with any mentor",
+      "bonus_points": 1,
+      "category": "relationship"
+    },
+    "relationship_level_4": {
+      "name": "Confidant",
+      "description": "Reach relationship level 4 with any mentor",
+      "bonus_points": 1,
+      "category": "relationship"
+    },
+    "relationship_confidant": {
+      "name": "Deep Bond",
+      "description": "Become a confidant with a mentor",
+      "bonus_points": 0,
+      "category": "relationship"
+    },
+    "synthesis_completed": {
+      "name": "Synthesis",
+      "description": "Complete a synthesis crisis",
+      "bonus_points": 1,
+      "category": "philosophy"
+    },
+    "journal_10": {
+      "name": "Reflective",
+      "description": "Write 10 journal entries",
+      "bonus_points": 0,
+      "category": "journal"
+    },
+    "journal_25": {
+      "name": "Thoughtful",
+      "description": "Write 25 journal entries",
+      "bonus_points": 1,
+      "category": "journal"
+    },
+    "journal_50": {
+      "name": "Sage",
+      "description": "Write 50 journal entries",
+      "bonus_points": 1,
+      "category": "journal"
+    },
+    "exploration_all_regions": {
+      "name": "Wanderer",
+      "description": "Visit all regions",
+      "bonus_points": 1,
+      "category": "exploration"
+    },
+    "days_played_7": {
+      "name": "Dedicated",
+      "description": "Play for 7 days",
+      "bonus_points": 0,
+      "category": "time"
+    },
+    "days_played_30": {
+      "name": "Committed",
+      "description": "Play for 30 days",
+      "bonus_points": 1,
+      "category": "time"
+    },
+    "days_played_100": {
+      "name": "Devoted",
+      "description": "Play for 100 days",
+      "bonus_points": 2,
+      "category": "time"
+    }
+  },
+  "categories": {
+    "relationship": {
+      "name": "Relationships",
+      "description": "Achievements related to mentor relationships"
+    },
+    "philosophy": {
+      "name": "Philosophy",
+      "description": "Achievements related to philosophical understanding"
+    },
+    "journal": {
+      "name": "Reflection",
+      "description": "Achievements related to journaling and reflection"
+    },
+    "exploration": {
+      "name": "Exploration",
+      "description": "Achievements related to exploring the world"
+    },
+    "time": {
+      "name": "Dedication",
+      "description": "Achievements related to time spent in the game"
+    }
+  }
+}
+

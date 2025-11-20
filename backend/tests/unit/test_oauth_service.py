@@ -17,8 +17,11 @@ async def test_authenticate_google_new_user(db_session):
         'name': 'Test User'
     }
     
-    with patch('app.services.oauth_service.AsyncOAuth2Client') as mock_client_class, \
+    with patch('app.services.oauth_service.settings') as mock_settings, \
+         patch('app.services.oauth_service.AsyncOAuth2Client') as mock_client_class, \
          patch('httpx.AsyncClient') as mock_http:
+        mock_settings.google_client_id = 'test_client_id'
+        mock_settings.google_client_secret = 'test_client_secret'
         
         # Mock token exchange
         mock_client = AsyncMock()
@@ -59,8 +62,11 @@ async def test_authenticate_google_existing_email_links(db_session):
         'name': 'Test User'
     }
     
-    with patch('app.services.oauth_service.AsyncOAuth2Client') as mock_client_class, \
+    with patch('app.services.oauth_service.settings') as mock_settings, \
+         patch('app.services.oauth_service.AsyncOAuth2Client') as mock_client_class, \
          patch('httpx.AsyncClient') as mock_http:
+        mock_settings.google_client_id = 'test_client_id'
+        mock_settings.google_client_secret = 'test_client_secret'
         
         mock_client = AsyncMock()
         mock_client.fetch_token = AsyncMock(return_value={'access_token': 'token123'})
@@ -90,8 +96,11 @@ async def test_authenticate_microsoft_new_user(db_session):
         'displayName': 'Test User'
     }
     
-    with patch('app.services.oauth_service.AsyncOAuth2Client') as mock_client_class, \
+    with patch('app.services.oauth_service.settings') as mock_settings, \
+         patch('app.services.oauth_service.AsyncOAuth2Client') as mock_client_class, \
          patch('httpx.AsyncClient') as mock_http:
+        mock_settings.microsoft_client_id = 'test_client_id'
+        mock_settings.microsoft_client_secret = 'test_client_secret'
         
         mock_client = AsyncMock()
         mock_client.fetch_token = AsyncMock(return_value={'access_token': 'token123'})
@@ -116,7 +125,10 @@ async def test_oauth_error_handling(db_session):
     """Test OAuth error handling"""
     oauth_service = OAuthService(db_session)
     
-    with patch('app.services.oauth_service.AsyncOAuth2Client') as mock_client_class:
+    with patch('app.services.oauth_service.settings') as mock_settings, \
+         patch('app.services.oauth_service.AsyncOAuth2Client') as mock_client_class:
+        mock_settings.google_client_id = 'test_client_id'
+        mock_settings.google_client_secret = 'test_client_secret'
         mock_client = AsyncMock()
         mock_client.fetch_token = AsyncMock(side_effect=Exception('OAuth error'))
         mock_client_class.return_value = mock_client

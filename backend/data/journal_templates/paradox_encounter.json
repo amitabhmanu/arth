@@ -1,0 +1,25 @@
+{
+  "template_id": "paradox_encounter",
+  "title_template": "Encountering {{investigation_title}}",
+  "content_template": "Today I encountered {{investigation_title}}—{{investigation_description}}. {{mentor_name}} offered this perspective: '{{mentor_perspective}}'. But I'm left wondering: {{reflection_question}}. The paradox challenges my understanding of {{related_concept}}. I find myself circling the question, unable to find a clear answer. Perhaps that's the point—some questions don't have answers, only deeper questions.",
+  "entry_type": "auto",
+  "category": "philosophical_investigation",
+  "tags": ["paradox", "philosophy", "investigation", "{{investigation_category}}", "{{challenge_type}}"],
+  "metadata_template": {
+    "investigation_id": "{{investigation_id}}",
+    "investigation_title": "{{investigation_title}}",
+    "investigation_category": "{{investigation_category}}",
+    "challenge_type": "{{challenge_type}}",
+    "stage": "{{stage_number}}",
+    "mentor_id": "{{mentor_id}}",
+    "mentor_name": "{{mentor_name}}",
+    "discovered_at": "{{discovered_at}}"
+  },
+  "reflection_prompts": [
+    "How does this paradox challenge your understanding?",
+    "What questions does it raise?",
+    "How do different mentors' perspectives help or complicate your thinking?",
+    "What does it mean that some questions may be unanswerable?"
+  ]
+}
+

@@ -1,0 +1,92 @@
+{
+  "crisis_id": "individual_vs_community",
+  "crisis_type": "duty_conflict",
+  "title": "The Individual and the Collective",
+  "description": "A personal opportunity conflicts with a community need. Which takes priority?",
+  "situation": "You've been offered a rare opportunity to study with a master philosopher in a distant land - a chance that may never come again. But your village is facing a crisis that requires your leadership and knowledge. The community looks to you for guidance, but the opportunity is time-sensitive and cannot be delayed.",
+  "conflicting_philosophies": [
+    {
+      "philosophy": "confucianism",
+      "mentor_id": "lin",
+      "position": "Your duty to the community comes first. Individual growth serves the collective, and your community needs you now.",
+      "reasoning": "The well-being of the many outweighs personal opportunity. Your growth as an individual is meaningful only when it serves the greater good. The community's trust and reliance on you creates an obligation that cannot be ignored."
+    },
+    {
+      "philosophy": "existentialism",
+      "mentor_id": "kenji",
+      "position": "You must choose for yourself. Authentic growth requires seizing opportunities that align with your deepest values, not sacrificing yourself for others' expectations.",
+      "reasoning": "Authentic existence means making choices based on your own values, not external obligations. The community will find a way, but you may never have this opportunity again. Your responsibility is to live authentically."
+    }
+  ],
+  "valid_resolutions": [
+    {
+      "approach": "integrative",
+      "description": "Negotiate a way to serve both: train someone to lead in your absence, or find a way to bring the learning back to the community",
+      "synthesis_quality": "high",
+      "evaluation_criteria": "Creatively finds a solution that honors both individual growth and community responsibility"
+    },
+    {
+      "approach": "prioritize_community",
+      "description": "Stay with the community, find another way to grow",
+      "synthesis_quality": "medium",
+      "evaluation_criteria": "Shows strong commitment to community but may sacrifice personal growth"
+    },
+    {
+      "approach": "prioritize_individual",
+      "description": "Take the opportunity, trust the community to handle the crisis",
+      "synthesis_quality": "medium",
+      "evaluation_criteria": "Pursues authentic growth but may abandon community responsibility"
+    }
+  ],
+  "trigger_conditions": {
+    "relationship_levels": {
+      "lin": ">= 3",
+      "kenji": ">= 3"
+    },
+    "choices_made": ">= 15",
+    "philosophical_alignment": {
+      "confucianism": ">= 30",
+      "existentialism": ">= 30"
+    },
+    "world_state": {
+      "community_trust": "high"
+    }
+  },
+  "outcomes": {
+    "integrative": {
+      "relationship_impact": {
+        "lin": {"understanding": 6, "trust": 6},
+        "kenji": {"understanding": 6, "trust": 6}
+      },
+      "philosophical_impact": {
+        "confucianism": 4,
+        "existentialism": 4
+      },
+      "world_state_impact": {
+        "community_leadership_developed": true,
+        "personal_growth_achieved": true
+      }
+    },
+    "prioritize_community": {
+      "relationship_impact": {
+        "lin": {"understanding": 8, "trust": 8},
+        "kenji": {"understanding": -3, "trust": -4}
+      },
+      "philosophical_impact": {
+        "confucianism": 6,
+        "existentialism": -4
+      }
+    },
+    "prioritize_individual": {
+      "relationship_impact": {
+        "lin": {"understanding": -4, "trust": -5},
+        "kenji": {"understanding": 8, "trust": 7}
+      },
+      "philosophical_impact": {
+        "confucianism": -4,
+        "existentialism": 6
+      }
+    }
+  }
+}
+

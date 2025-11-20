@@ -1,0 +1,27 @@
+{
+  "location_id": "observatory_peak",
+  "events": [
+    {
+      "id": "transcendent_view",
+      "trigger": "visit",
+      "title": "A Transcendent View",
+      "description": "From this height, the distinction between the ideal and the real becomes clearer. You feel closer to understanding the realm of perfect forms.",
+      "choices": [
+        {
+          "text": "Contemplate the ideal",
+          "impact": {
+            "understanding": 5,
+            "insight": true
+          }
+        },
+        {
+          "text": "Document the view",
+          "impact": {
+            "understanding": 3
+          }
+        }
+      ]
+    }
+  ]
+}
+

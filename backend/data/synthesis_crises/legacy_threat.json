@@ -1,0 +1,105 @@
+{
+  "crisis_id": "legacy_threat",
+  "name": "The Legacy Threat",
+  "crisis_type": "philosophical_conflict",
+  "description": "Your creations and teachings have begun to influence others, but they are being interpreted in ways you never intended. Your legacy is mutating, and you must decide: do you try to control it, or let it evolve?",
+  "trigger_conditions": {
+    "min_creations_released": 2,
+    "min_legacy_items": 1,
+    "min_relationship_level": 3,
+    "act2_unlocked": true
+  },
+  "conflicting_philosophies": [
+    {
+      "philosophy": "stoicism",
+      "perspective": "You cannot control how others interpret your work. Focus only on what you can control: your own actions and intentions.",
+      "alignment_impact": {
+        "stoicism": 10,
+        "existentialism": -5
+      }
+    },
+    {
+      "philosophy": "existentialism",
+      "perspective": "You created this. You are responsible for how it is used. You must take ownership of your legacy's impact.",
+      "alignment_impact": {
+        "existentialism": 10,
+        "stoicism": -5
+      }
+    },
+    {
+      "philosophy": "buddhism",
+      "perspective": "All things are impermanent, including your legacy. Attachment to how it should be interpreted causes suffering.",
+      "alignment_impact": {
+        "buddhism": 10,
+        "confucianism": -5
+      }
+    },
+    {
+      "philosophy": "confucianism",
+      "perspective": "You have a duty to ensure your teachings are passed down correctly. Proper transmission maintains harmony.",
+      "alignment_impact": {
+        "confucianism": 10,
+        "buddhism": -5
+      }
+    },
+    {
+      "philosophy": "ubuntu",
+      "perspective": "Your legacy is not yours alone. It belongs to the community. Let the community shape it through their interpretation.",
+      "alignment_impact": {
+        "ubuntu": 10,
+        "existentialism": -5
+      }
+    }
+  ],
+  "resolution_options": [
+    {
+      "id": "control_legacy",
+      "name": "Try to Control Your Legacy",
+      "description": "Attempt to preserve your legacy exactly as you intended it",
+      "philosophical_alignment": {
+        "confucianism": 10,
+        "stoicism": 5
+      },
+      "consequences": {
+        "legacy_persistence": 0.8,
+        "community_impact": -0.3,
+        "mutation_resistance": 0.9
+      }
+    },
+    {
+      "id": "release_legacy",
+      "name": "Release Your Legacy",
+      "description": "Let your legacy evolve and be reinterpreted by others",
+      "philosophical_alignment": {
+        "buddhism": 10,
+        "ubuntu": 10,
+        "taoism": 8
+      },
+      "consequences": {
+        "legacy_persistence": 0.6,
+        "community_impact": 0.5,
+        "mutation_resistance": 0.2
+      }
+    },
+    {
+      "id": "guide_legacy",
+      "name": "Guide Without Controlling",
+      "description": "Influence your legacy's evolution while accepting that it will change",
+      "philosophical_alignment": {
+        "virtue_ethics": 10,
+        "existentialism": 8
+      },
+      "consequences": {
+        "legacy_persistence": 0.7,
+        "community_impact": 0.3,
+        "mutation_resistance": 0.5
+      }
+    }
+  ],
+  "resolution_prompt": "Your legacy is being reinterpreted in ways you never imagined. Some interpretations align with your intentions, others diverge significantly. How do you respond? Do you try to control how your work is understood, or do you release it to evolve on its own? Or is there a middle path?",
+  "success_criteria": {
+    "min_synthesis_score": 0.7,
+    "requires_philosophical_integration": true
+  }
+}
+

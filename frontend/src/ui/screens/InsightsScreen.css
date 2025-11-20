@@ -1,0 +1,77 @@
+.insights-screen {
+  min-height: 100vh;
+  background-color: #f9fafb;
+}
+
+.insights-screen-header {
+  background-color: white;
+  border-bottom: 1px solid #e5e7eb;
+  padding: 1rem;
+  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+}
+
+.insights-screen-header-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  max-width: 1280px;
+  margin: 0 auto;
+  flex-wrap: wrap;
+}
+
+.insights-screen-header-notification {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+.insights-screen-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #111827;
+  margin: 0;
+  flex: 1;
+}
+
+.insights-screen-error {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+.insights-screen-main {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+@media (min-width: 640px) {
+  .insights-screen-header {
+    padding: 1.5rem;
+  }
+
+  .insights-screen-main {
+    padding: 1.5rem;
+  }
+}
+
+.insights-screen-loading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 3rem 0;
+}
+
+.insights-screen-empty {
+  text-align: center;
+  padding: 3rem;
+  color: #6b7280;
+}
+
+.insights-screen-content {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+

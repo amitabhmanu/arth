@@ -1,0 +1,20 @@
+{
+  "location_id": "market_square",
+  "events": [
+    {
+      "id": "first_market_visit",
+      "trigger": {
+        "visit_count": 1,
+        "one_time": true
+      },
+      "title": "The Rhythm of Commerce",
+      "description": "The market square pulses with life. You observe how order emerges from the chaos of individual transactions, each person playing their role.",
+      "effects": {
+        "journal_entry": true,
+        "investigation_trigger": [],
+        "unlocks": []
+      }
+    }
+  ]
+}
+

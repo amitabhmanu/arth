@@ -1,0 +1,20 @@
+{
+  "location_id": "library",
+  "events": [
+    {
+      "id": "library_wisdom",
+      "trigger": {
+        "visit_count": 3,
+        "one_time": true
+      },
+      "title": "Ancient Wisdom",
+      "description": "A particular scroll catches your attention. The words seem to speak directly to your current struggle, as if written for this moment.",
+      "effects": {
+        "journal_entry": true,
+        "investigation_trigger": [],
+        "unlocks": []
+      }
+    }
+  ]
+}
+

@@ -1,0 +1,84 @@
+.region-view {
+  padding: 1.5rem;
+}
+
+.region-view__header {
+  margin-bottom: 1rem;
+}
+
+.region-view__name {
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: #1A202C;
+  margin: 0 0 0.5rem 0;
+}
+
+.region-view__philosophy {
+  color: #718096;
+  text-transform: capitalize;
+  font-size: 0.875rem;
+  margin: 0;
+}
+
+.region-view__description {
+  color: #4A5568;
+  line-height: 1.7;
+  margin: 0 0 1.5rem 0;
+}
+
+.region-view__changes {
+  background: #FEF3C7;
+  border-left: 4px solid #F59E0B;
+  border-radius: 4px;
+  padding: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.region-view__changes-title {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #92400E;
+  margin: 0 0 0.75rem 0;
+}
+
+.region-view__changes-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.region-view__change-item {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: #78350F;
+  margin-bottom: 0.5rem;
+}
+
+.region-view__change-item:last-child {
+  margin-bottom: 0;
+}
+
+.region-view__change-indicator {
+  font-size: 1rem;
+}
+
+.region-view__locations-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #1A202C;
+  margin: 0 0 1rem 0;
+}
+
+.region-view__locations-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 1rem;
+}
+
+@media (max-width: 768px) {
+  .region-view__locations-grid {
+    grid-template-columns: 1fr;
+  }
+}
+

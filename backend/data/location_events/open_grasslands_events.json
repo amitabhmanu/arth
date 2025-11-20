@@ -1,0 +1,20 @@
+{
+  "location_id": "hilltop",
+  "events": [
+    {
+      "id": "first_hilltop",
+      "trigger": {
+        "visit_count": 1,
+        "one_time": true
+      },
+      "title": "The Weight of Freedom",
+      "description": "Standing on the hilltop, the endless horizon stretches before you. There are no paths, no guides—only the responsibility of choosing your own way.",
+      "effects": {
+        "journal_entry": true,
+        "investigation_trigger": [],
+        "unlocks": []
+      }
+    }
+  ]
+}
+

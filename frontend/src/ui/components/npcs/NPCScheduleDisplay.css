@@ -1,0 +1,148 @@
+.npc-schedule-display {
+  background: white;
+  border-radius: 0.75rem;
+  padding: 1.5rem;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  margin-top: 1.5rem;
+}
+
+.npc-schedule-loading,
+.npc-schedule-error {
+  text-align: center;
+  padding: 2rem;
+  color: #64748b;
+}
+
+.npc-schedule-error {
+  color: #ef4444;
+}
+
+.npc-schedule-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1.5rem;
+  padding-bottom: 1rem;
+  border-bottom: 2px solid #e2e8f0;
+}
+
+.npc-schedule-header-content {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.npc-schedule-icon {
+  width: 1.25rem;
+  height: 1.25rem;
+  color: #6366f1;
+}
+
+.npc-schedule-title {
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: #1e293b;
+  margin: 0;
+}
+
+.npc-schedule-phase {
+  background: #f1f5f9;
+  color: #475569;
+  padding: 0.25rem 0.75rem;
+  border-radius: 0.5rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  text-transform: capitalize;
+}
+
+.npc-schedule-stats {
+  display: flex;
+  gap: 1rem;
+}
+
+.npc-schedule-stat {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: #64748b;
+  font-size: 0.875rem;
+}
+
+.npc-schedule-section {
+  margin-bottom: 1.5rem;
+}
+
+.npc-schedule-section:last-child {
+  margin-bottom: 0;
+}
+
+.npc-schedule-section-title {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #475569;
+  margin: 0 0 0.75rem 0;
+}
+
+.npc-schedule-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.npc-schedule-item {
+  padding: 1rem;
+  border-radius: 0.5rem;
+  border: 1px solid #e2e8f0;
+  transition: all 0.2s;
+}
+
+.npc-schedule-item.available {
+  background: #f0fdf4;
+  border-color: #86efac;
+}
+
+.npc-schedule-item.unavailable {
+  background: #f8fafc;
+  border-color: #cbd5e1;
+  opacity: 0.7;
+}
+
+.npc-schedule-item-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 0.5rem;
+}
+
+.npc-schedule-item-name {
+  font-weight: 600;
+  color: #1e293b;
+}
+
+.npc-schedule-item-type {
+  font-size: 0.875rem;
+  color: #64748b;
+  text-transform: capitalize;
+}
+
+.npc-schedule-item-location {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: #475569;
+  font-size: 0.875rem;
+  margin-bottom: 0.25rem;
+}
+
+.npc-schedule-item-activity {
+  font-size: 0.875rem;
+  color: #64748b;
+  font-style: italic;
+}
+
+.npc-schedule-empty {
+  text-align: center;
+  padding: 2rem;
+  color: #64748b;
+}
+

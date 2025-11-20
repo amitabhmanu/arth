@@ -1,0 +1,234 @@
+.region-card {
+  background: white;
+  border: 2px solid #E2E8F0;
+  border-radius: 8px;
+  padding: 1.5rem;
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  position: relative;
+  overflow: hidden;
+  user-select: none;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+}
+
+.region-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+  transition: left 0.5s ease;
+  pointer-events: none; /* Allow clicks to pass through */
+  z-index: 0;
+}
+
+.region-card:hover::before {
+  left: 100%;
+}
+
+.region-card:hover {
+  border-color: #4A90A4;
+  box-shadow: 0 8px 16px rgba(74, 144, 164, 0.15);
+  transform: translateY(-4px) scale(1.02);
+}
+
+.region-card:focus {
+  outline: 2px solid #4A90A4;
+  outline-offset: 2px;
+}
+
+.region-card--current {
+  border-color: #4A90A4;
+  background: #F0F9FF;
+}
+
+.region-card--has-changes {
+  border-left: 4px solid #F59E0B;
+}
+
+.region-card__header {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 0.75rem;
+  position: relative;
+  z-index: 1;
+}
+
+.region-card__name {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #1A202C;
+  margin: 0;
+  flex: 1;
+}
+
+.region-card__badge {
+  background: #4A90A4;
+  color: white;
+  padding: 0.25rem 0.75rem;
+  border-radius: 12px;
+  font-size: 0.75rem;
+  font-weight: 500;
+}
+
+.region-card__change-indicator {
+  font-size: 1.25rem;
+  animation: sparkle 2s ease-in-out infinite;
+  display: inline-block;
+}
+
+@keyframes sparkle {
+  0%, 100% { 
+    opacity: 1; 
+    transform: scale(1) rotate(0deg); 
+  }
+  25% { 
+    opacity: 0.8; 
+    transform: scale(1.1) rotate(5deg); 
+  }
+  50% { 
+    opacity: 0.7; 
+    transform: scale(1.15) rotate(-5deg); 
+  }
+  75% { 
+    opacity: 0.8; 
+    transform: scale(1.1) rotate(5deg); 
+  }
+}
+
+.region-card__description {
+  color: #4A5568;
+  font-size: 0.9rem;
+  line-height: 1.6;
+  margin: 0 0 1rem 0;
+  position: relative;
+  z-index: 1;
+}
+
+.region-card__footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.875rem;
+  position: relative;
+  z-index: 1;
+}
+
+.region-card__philosophy {
+  color: #718096;
+  text-transform: capitalize;
+}
+
+.region-card__travel-cost {
+  color: #4A90A4;
+  font-weight: 500;
+}
+
+/* Feature Icons Styles */
+.region-card__features {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin: 1rem 0;
+  padding: 0.75rem;
+  background: #F9FAFB;
+  border-radius: 6px;
+  border: 1px solid #E2E8F0;
+  position: relative;
+  z-index: 1;
+  pointer-events: auto;
+}
+
+.region-card__feature {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding: 0.5rem;
+  border-radius: 4px;
+  transition: background-color 0.2s ease;
+  pointer-events: none; /* Allow clicks to pass through to card */
+}
+
+.region-card__feature--available {
+  background: #F0FDF4;
+  border: 1px solid #BBF7D0;
+}
+
+.region-card__feature--locked {
+  background: #FEF2F2;
+  border: 1px solid #FECACA;
+  opacity: 0.8;
+}
+
+.region-card__feature-header {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.875rem;
+  color: #374151;
+}
+
+.region-card__feature-icon-svg {
+  width: 1rem;
+  height: 1rem;
+  color: #4A90A4;
+  flex-shrink: 0;
+}
+
+.region-card__feature--locked .region-card__feature-icon-svg {
+  color: #9CA3AF;
+}
+
+.region-card__feature-label {
+  flex: 1;
+  font-weight: 500;
+  text-transform: capitalize;
+}
+
+.region-card__feature-status {
+  flex-shrink: 0;
+  color: #10B981;
+}
+
+.region-card__feature--locked .region-card__feature-status {
+  color: #EF4444;
+}
+
+.region-card__feature-requirement {
+  margin-left: 1.5rem;
+  font-size: 0.75rem;
+  color: #6B7280;
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.region-card__unlock-req {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  padding: 0.25rem 0.5rem;
+  background: white;
+  border-radius: 4px;
+  border: 1px solid #E5E7EB;
+}
+
+.region-card__unlock-req--met {
+  background: #ECFDF5;
+  border-color: #A7F3D0;
+  color: #065F46;
+}
+
+.region-card__unlock-icon {
+  width: 0.75rem;
+  height: 0.75rem;
+  color: currentColor;
+  flex-shrink: 0;
+}
+

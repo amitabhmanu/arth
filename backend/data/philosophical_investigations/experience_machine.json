@@ -1,0 +1,91 @@
+{
+  "investigation_id": "experience_machine",
+  "title": "The Experience Machine",
+  "category": "reality",
+  "challenge_type": "thought_experiment",
+  "description": "Would you plug into a machine that gives you perfect happiness, even if it's not real?",
+  "discovery_trigger": {
+    "region": "mountain_monasteries",
+    "observation_keywords": ["machine", "happiness", "reality", "illusion", "experience", "plug"],
+    "relationship_level": ">= 2",
+    "prerequisite_investigations": [],
+    "location_id": null,
+    "min_visit_count": null
+  },
+  "stages": [
+    {
+      "stage": 1,
+      "situation": "A traveler describes a machine: if you plug into it, you'll experience perfect happiness. All your desires fulfilled, all your dreams realized. You won't know it's not real—to you, it will be completely real. The only catch: once you plug in, you can never unplug. Would you do it?",
+      "questions": [
+        "Would you plug into the machine?",
+        "What matters more: happiness or reality?",
+        "Is there value in real experiences over simulated ones?",
+        "What makes life meaningful?"
+      ],
+      "mentor_perspectives": {
+        "kenji": "The machine offers attachment to pleasure, which is the root of suffering. Real happiness comes from letting go of desire, not fulfilling it. The machine is the ultimate trap.",
+        "marcus": "Happiness from a machine is not true happiness—it's a preferred indifferent, not a good. True good is virtue, which requires real engagement with reality, not simulation.",
+        "sage": "The machine offers happiness without meaning. Meaning comes from authentic choice and struggle. The machine removes what makes life worth living—the challenge of creating meaning.",
+        "lin": "The machine removes relationships and duty. True fulfillment comes from serving others and maintaining harmony. The machine offers isolation disguised as happiness.",
+        "naima": "The machine forces a choice where flow is needed. Real happiness comes from aligning with the way, not from controlling experience. The machine is control, not flow.",
+        "asha": "The machine offers pleasure without virtue. True happiness comes from living well, from character, not from having all desires fulfilled. The machine removes the possibility of virtue.",
+        "kofi": "The machine removes community and relationship. True happiness comes from connection with others, from 'I am because we are.' The machine offers isolation."
+      },
+      "unlocks_next": "stage_2"
+    },
+    {
+      "stage": 2,
+      "situation": "You think about your journey. You've faced hardship, made difficult choices, struggled with meaning. Would you give that up for guaranteed happiness? The struggles have shaped you. The choices have defined you. Would perfect happiness be worth losing that?",
+      "questions": [
+        "What makes experiences valuable?",
+        "Is struggle necessary for meaning?",
+        "Can happiness exist without suffering?",
+        "What would you lose by plugging in?"
+      ],
+      "mentor_perspectives": {
+        "kenji": "Suffering and happiness are two sides of the same coin. The machine offers one without the other, which is impossible. True peace comes from accepting both, not from eliminating one.",
+        "marcus": "Struggle builds character. The machine removes the opportunity for virtue. True happiness comes from living well in reality, not from escaping it.",
+        "sage": "Meaning comes from authentic struggle and choice. The machine removes both. You would lose what makes you human—the ability to create meaning through difficulty.",
+        "lin": "Relationships and duty require real engagement with others. The machine removes this. True fulfillment comes from serving the community, not from isolated pleasure.",
+        "naima": "The machine tries to control experience, which goes against the way. Real happiness comes from flowing with reality, not from forcing it into a perfect simulation.",
+        "asha": "Virtue requires real challenges and real choices. The machine removes both. True happiness comes from living well, which requires engagement with reality.",
+        "kofi": "Connection requires real others. The machine offers only simulation. True happiness comes from 'I am because we are'—from real relationships, not isolated experience."
+      },
+      "unlocks_next": "stage_3"
+    },
+    {
+      "stage": 3,
+      "situation": "You realize the question isn't just about a machine—it's about how you live. Do you seek comfort and pleasure, or do you engage with reality, even when it's difficult? Do you choose the easy path or the meaningful one?",
+      "questions": [
+        "How do you choose between comfort and meaning?",
+        "What makes life worth living?",
+        "Is happiness the goal, or is there something more?",
+        "How do you live authentically in the real world?"
+      ],
+      "mentor_perspectives": {
+        "kenji": "The goal is not happiness but peace—acceptance of what is. The machine offers attachment to pleasure, which creates suffering. True peace comes from letting go.",
+        "marcus": "The goal is virtue, not happiness. Happiness may follow from virtue, but it's not the aim. Focus on living well, and let happiness come as it will.",
+        "sage": "The goal is meaning, not happiness. Meaning comes from authentic choice and struggle. Happiness may follow, but it's not the point—creating meaning is.",
+        "lin": "The goal is harmony and duty. Happiness comes from serving others and maintaining relationships. The machine removes both, so it cannot offer true fulfillment.",
+        "naima": "The goal is alignment with the way, not happiness. Happiness comes from flowing with reality, not from controlling it. The machine is control, not flow.",
+        "asha": "The goal is virtue and living well. Happiness follows from good character, not from having all desires fulfilled. The machine removes the possibility of virtue.",
+        "kofi": "The goal is connection and community. Happiness comes from 'I am because we are'—from real relationships. The machine offers isolation, not connection."
+      },
+      "completes_investigation": true
+    }
+  ],
+  "reflection_prompts": [
+    "What makes life worth living?",
+    "Is happiness the goal, or is there something more?",
+    "How do you choose between comfort and meaning?",
+    "What would you lose by choosing the easy path?"
+  ],
+  "synthesis_connections": ["paradox_of_meaning"],
+  "philosophical_impact": {
+    "happiness": 10,
+    "meaning": 12,
+    "reality": 8,
+    "hedonism": 6
+  }
+}
+

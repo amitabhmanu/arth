@@ -1,0 +1,91 @@
+{
+  "crisis_id": "conflicting_duties",
+  "crisis_type": "duty_conflict",
+  "title": "Conflicting Duties",
+  "description": "A village needs immediate help, but you've made a promise to meet a mentor at a specific time.",
+  "situation": "As you prepare to meet your mentor for an important lesson, you discover a nearby village is in crisis - a flood has damaged homes and people need immediate assistance. Your mentor has traveled far to meet you, and this lesson is crucial for your development. But the villagers need help now, and you have the skills to make a real difference.",
+  "conflicting_philosophies": [
+    {
+      "philosophy": "confucianism",
+      "mentor_id": "lin",
+      "position": "Duty to community comes first. The needs of many outweigh individual promises. Your mentor will understand.",
+      "reasoning": "Ren (benevolence) requires prioritizing the greater good. When the community is in need, personal commitments must be reconsidered. A true mentor would expect you to help those in need."
+    },
+    {
+      "philosophy": "stoicism",
+      "mentor_id": "marcus",
+      "position": "Keep your promises, maintain integrity. What you control is your word and your actions. The village will find help, but your promise is your responsibility.",
+      "reasoning": "Virtue lies in keeping your word regardless of circumstances. You cannot control the village's situation, but you can control whether you honor your commitment. Integrity is the foundation of character."
+    }
+  ],
+  "valid_resolutions": [
+    {
+      "approach": "integrative",
+      "description": "Send word to your mentor explaining the situation and asking to reschedule, then help the village",
+      "synthesis_quality": "high",
+      "evaluation_criteria": "Honors both the promise (by communicating) and the community need (by helping)"
+    },
+    {
+      "approach": "prioritize_community",
+      "description": "Help the village immediately, explain to your mentor later",
+      "synthesis_quality": "medium",
+      "evaluation_criteria": "Shows strong commitment to community but breaks the promise without communication"
+    },
+    {
+      "approach": "prioritize_promise",
+      "description": "Keep your promise to the mentor, find another way to help the village",
+      "synthesis_quality": "medium",
+      "evaluation_criteria": "Maintains integrity but may delay help to those in need"
+    }
+  ],
+  "trigger_conditions": {
+    "relationship_levels": {
+      "lin": ">= 2",
+      "marcus": ">= 2"
+    },
+    "choices_made": ">= 8",
+    "philosophical_alignment": {
+      "confucianism": ">= 25",
+      "stoicism": ">= 25"
+    },
+    "world_state": {
+      "community_crisis": true
+    }
+  },
+  "outcomes": {
+    "integrative": {
+      "relationship_impact": {
+        "lin": {"understanding": 6, "trust": 6},
+        "marcus": {"understanding": 6, "trust": 6}
+      },
+      "philosophical_impact": {
+        "confucianism": 4,
+        "stoicism": 4
+      },
+      "world_state_impact": {
+        "village_helped": true,
+        "mentor_relationship_maintained": true
+      }
+    },
+    "prioritize_community": {
+      "relationship_impact": {
+        "lin": {"understanding": 8, "trust": 7},
+        "marcus": {"understanding": -3, "trust": -4}
+      },
+      "philosophical_impact": {
+        "confucianism": 6,
+        "stoicism": -4
+      }
+    },
+    "prioritize_promise": {
+      "relationship_impact": {
+        "lin": {"understanding": -4, "trust": -5},
+        "marcus": {"understanding": 8, "trust": 7}
+      },
+      "philosophical_impact": {
+        "confucianism": -4,
+        "stoicism": 6
+      }
+    }
+  }
+}

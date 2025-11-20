@@ -1,0 +1,49 @@
+{
+  "location_id": "debate_chamber",
+  "events": [
+    {
+      "id": "socratic_dialogue",
+      "trigger": "visit",
+      "title": "Socratic Dialogue",
+      "description": "Two philosophers engage in a methodical exchange, each question leading deeper into fundamental assumptions about knowledge and truth.",
+      "choices": [
+        {
+          "text": "Participate in the dialogue",
+          "impact": {
+            "understanding": 5,
+            "relationship": {
+              "alexios": 3
+            }
+          }
+        },
+        {
+          "text": "Observe the method",
+          "impact": {
+            "understanding": 3
+          }
+        }
+      ]
+    },
+    {
+      "id": "philosophical_paradox",
+      "trigger": "visit",
+      "title": "A Paradox Arises",
+      "description": "A discussion reaches an impasse - a paradox that challenges the participants' assumptions. The room falls silent as everyone contemplates the implications.",
+      "choices": [
+        {
+          "text": "Propose a resolution",
+          "impact": {
+            "understanding": 4,
+            "insight": true
+          }
+        },
+        {
+          "text": "Accept the paradox",
+          "impact": {
+            "understanding": 3
+          }
+        }
+      ]
+    }
+  ]
+}

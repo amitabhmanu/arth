@@ -1,0 +1,20 @@
+{
+  "location_id": "harbor",
+  "events": [
+    {
+      "id": "harbor_tales",
+      "trigger": {
+        "visit_count": 2,
+        "one_time": true
+      },
+      "title": "Stories from Afar",
+      "description": "A sailor shares tales of distant lands and different ways of life. You realize how many paths exist, each valid in its own context.",
+      "effects": {
+        "journal_entry": true,
+        "investigation_trigger": [],
+        "unlocks": []
+      }
+    }
+  ]
+}
+

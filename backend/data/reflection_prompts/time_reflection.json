@@ -1,0 +1,37 @@
+{
+  "prompts": [
+    {
+      "id": "time_balance_1",
+      "text": "How are you balancing your time between different activities?",
+      "context": "time_management",
+      "trigger_conditions": {
+        "attention_points_used": "> 80%"
+      }
+    },
+    {
+      "id": "time_priorities_1",
+      "text": "What activities are most important to you right now? Why?",
+      "context": "time_priorities",
+      "trigger_conditions": {
+        "activity_count": "> 3"
+      }
+    },
+    {
+      "id": "time_exhaustion_1",
+      "text": "You've used all your attention points. How do you feel about what you've accomplished?",
+      "context": "attention_exhausted",
+      "trigger_conditions": {
+        "attention_points_remaining": 0
+      }
+    },
+    {
+      "id": "time_regret_1",
+      "text": "Are there activities you wish you had more time for?",
+      "context": "time_regret",
+      "trigger_conditions": {
+        "unused_attention_points": "> 2"
+      }
+    }
+  ]
+}
+

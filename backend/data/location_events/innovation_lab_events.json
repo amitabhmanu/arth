@@ -1,0 +1,50 @@
+{
+  "location_id": "innovation_lab",
+  "events": [
+    {
+      "id": "experiment_in_progress",
+      "trigger": "visit",
+      "title": "Experiment in Progress",
+      "description": "A maker is testing a new idea, carefully observing the results. Some aspects work, others don't - but both outcomes provide valuable information.",
+      "choices": [
+        {
+          "text": "Offer to help",
+          "impact": {
+            "understanding": 3,
+            "relationship": {
+              "river": 2
+            }
+          }
+        },
+        {
+          "text": "Observe the process",
+          "impact": {
+            "understanding": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "failed_experiment_insight",
+      "trigger": "visit",
+      "title": "Learning from Failure",
+      "description": "A discarded prototype sits on a workbench. Though it didn't work as intended, it reveals important insights about what doesn't work - which is just as valuable.",
+      "choices": [
+        {
+          "text": "Study the failure",
+          "impact": {
+            "understanding": 4,
+            "insight": true
+          }
+        },
+        {
+          "text": "Move on",
+          "impact": {
+            "understanding": 1
+          }
+        }
+      ]
+    }
+  ]
+}
+

@@ -1,0 +1,37 @@
+{
+  "prompts": [
+    {
+      "id": "insight_pattern_1",
+      "text": "You've noticed a pattern in your choices. What does this pattern reveal about you?",
+      "context": "pattern_insight",
+      "trigger_conditions": {
+        "insight_type": "pattern"
+      }
+    },
+    {
+      "id": "insight_contradiction_1",
+      "text": "You've discovered a contradiction in your behavior. How do you make sense of this?",
+      "context": "contradiction_insight",
+      "trigger_conditions": {
+        "insight_type": "contradiction"
+      }
+    },
+    {
+      "id": "insight_growth_1",
+      "text": "You've recognized growth in yourself. What enabled this growth?",
+      "context": "growth_insight",
+      "trigger_conditions": {
+        "insight_type": "growth"
+      }
+    },
+    {
+      "id": "insight_alignment_1",
+      "text": "You've noticed how your choices align with certain philosophies. What does this alignment mean?",
+      "context": "alignment_insight",
+      "trigger_conditions": {
+        "insight_type": "alignment"
+      }
+    }
+  ]
+}
+

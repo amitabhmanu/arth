@@ -1,0 +1,52 @@
+{
+  "id": "pragmatic_workshops",
+  "name": "Pragmatic Workshops",
+  "description": "Bustling centers of practical innovation where ideas are tested through action. Workshops, laboratories, and experimental spaces fill the air with the sounds of creation and the smell of possibility. Here, theory meets practice, and what works is what matters.",
+  "philosophy": "pragmatism",
+  "mentor_id": "river",
+  "culture": {
+    "values": ["practicality", "experimentation", "results", "innovation", "adaptation"],
+    "atmosphere": "productive",
+    "pace": "active"
+  },
+  "visual_style": {
+    "primary_color": "#744210",
+    "secondary_color": "#975A16",
+    "accent_color": "#C05621",
+    "mood": "industrious",
+    "themes": ["workshops", "tools", "experiments", "prototypes", "invention"]
+  },
+  "locations": [
+    {
+      "id": "innovation_lab",
+      "name": "Innovation Laboratory",
+      "description": "A space filled with half-finished projects and prototypes. Ideas take physical form here, and failures are as valuable as successes in the search for what works."
+    },
+    {
+      "id": "testing_grounds",
+      "name": "Testing Grounds",
+      "description": "An open area where ideas are put to the test. Here, theories face reality, and only what proves useful survives the trial."
+    },
+    {
+      "id": "collaboration_hall",
+      "name": "Collaboration Hall",
+      "description": "A large space where makers and thinkers gather. The walls are covered with diagrams and notes, and the air buzzes with the energy of shared problem-solving."
+    },
+    {
+      "id": "results_archive",
+      "name": "Results Archive",
+      "description": "A repository of documented experiments and their outcomes. Successes and failures are equally recorded, each contributing to the body of practical knowledge."
+    },
+    {
+      "id": "adaptation_chamber",
+      "name": "Adaptation Chamber",
+      "description": "A flexible space that can be reconfigured for different purposes. The room itself embodies the principle of adaptation - changing to meet new needs."
+    }
+  ],
+  "initial_state": {
+    "mood": "productive",
+    "workshop_attitude": "welcoming",
+    "experimentation_active": true
+  }
+}
+

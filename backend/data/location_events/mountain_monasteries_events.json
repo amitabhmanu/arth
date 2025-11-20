@@ -1,0 +1,34 @@
+{
+  "location_id": "meditation_hall",
+  "events": [
+    {
+      "id": "first_meditation",
+      "trigger": {
+        "visit_count": 1,
+        "one_time": true
+      },
+      "title": "The Silence Speaks",
+      "description": "As you sit in the meditation hall, the silence becomes not empty but full. You notice your thoughts, but they no longer control you.",
+      "effects": {
+        "journal_entry": true,
+        "investigation_trigger": [],
+        "unlocks": []
+      }
+    },
+    {
+      "id": "deep_meditation",
+      "trigger": {
+        "visit_count": 5,
+        "one_time": true
+      },
+      "title": "Deeper Stillness",
+      "description": "The practice deepens. You find yourself able to observe your thoughts without attachment, like clouds passing through the sky.",
+      "effects": {
+        "journal_entry": true,
+        "investigation_trigger": ["impermanence_paradox"],
+        "unlocks": ["advanced_meditation_practice"]
+      }
+    }
+  ]
+}
+

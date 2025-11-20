@@ -1,0 +1,48 @@
+{
+  "location_id": "temple_garden",
+  "events": [
+    {
+      "id": "first_visit",
+      "trigger": {
+        "visit_count": 1,
+        "one_time": true
+      },
+      "title": "A Moment of Stillness",
+      "description": "As you enter the garden, the cherry blossoms seem to pause mid-fall. The silence here is not empty, but full of presence.",
+      "effects": {
+        "journal_entry": true,
+        "investigation_trigger": [],
+        "unlocks": []
+      }
+    },
+    {
+      "id": "third_visit",
+      "trigger": {
+        "visit_count": 3,
+        "one_time": true
+      },
+      "title": "Deeper Understanding",
+      "description": "The patterns in the garden reveal themselves more clearly now. You notice how each path connects, how the stones have been placed with intention.",
+      "effects": {
+        "journal_entry": true,
+        "investigation_trigger": ["impermanence_paradox"],
+        "unlocks": ["meditation_questline"]
+      }
+    },
+    {
+      "id": "fifth_visit",
+      "trigger": {
+        "visit_count": 5,
+        "one_time": true
+      },
+      "title": "The Garden's Wisdom",
+      "description": "You realize you've been here many times, yet each visit reveals something new. The garden teaches you about impermanence and continuity.",
+      "effects": {
+        "journal_entry": true,
+        "investigation_trigger": [],
+        "unlocks": ["advanced_meditation"]
+      }
+    }
+  ]
+}
+

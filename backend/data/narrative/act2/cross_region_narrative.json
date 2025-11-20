@@ -1,0 +1,79 @@
+{
+  "narrative_threads": [
+    {
+      "id": "knowledge_and_community",
+      "name": "Knowledge and Community",
+      "description": "A thread connecting the Ancient Libraries and Desert Communities",
+      "regions": ["ancient_libraries", "desert_communities"],
+      "trigger_conditions": {
+        "min_regions_visited": 2,
+        "min_relationship_level": 2
+      },
+      "narrative_events": [
+        {
+          "id": "knowledge_community_1",
+          "sequence": 1,
+          "trigger": "visit_desert_after_libraries",
+          "narrative_text": "You realize that the knowledge preserved in the libraries means nothing if it is not shared with communities. The stories told in the desert circles are a different form of the same wisdom.",
+          "impact": {
+            "understanding_delta": 5,
+            "unlocks": ["cross_region_insight_1"]
+          }
+        }
+      ]
+    },
+    {
+      "id": "nature_and_tradition",
+      "name": "Nature and Tradition",
+      "description": "A thread connecting Forest Sanctuaries and Coastal Cities",
+      "regions": ["forest_sanctuaries", "coastal_cities"],
+      "trigger_conditions": {
+        "min_regions_visited": 2,
+        "min_relationship_level": 2
+      },
+      "narrative_events": [
+        {
+          "id": "nature_tradition_1",
+          "sequence": 1,
+          "trigger": "visit_coastal_after_forest",
+          "narrative_text": "You see how the natural flow of the forest contrasts with the structured order of the cities. Both have their place, both have their wisdom.",
+          "impact": {
+            "understanding_delta": 5,
+            "unlocks": ["cross_region_insight_2"]
+          }
+        }
+      ]
+    },
+    {
+      "id": "preservation_and_creation",
+      "name": "Preservation and Creation",
+      "description": "A thread connecting Ancient Libraries and Open Grasslands",
+      "regions": ["ancient_libraries", "open_grasslands"],
+      "trigger_conditions": {
+        "min_regions_visited": 2,
+        "min_relationship_level": 2
+      },
+      "narrative_events": [
+        {
+          "id": "preservation_creation_1",
+          "sequence": 1,
+          "trigger": "visit_grasslands_after_libraries",
+          "narrative_text": "The libraries preserve what has been created. The grasslands are where new things are created. Both are necessary for wisdom to grow.",
+          "impact": {
+            "understanding_delta": 5,
+            "unlocks": ["cross_region_insight_3"]
+          }
+        }
+      ]
+    }
+  ],
+  "global_narrative": {
+    "act2_theme": "The journey deepens. You begin to see how different philosophies connect, how regions influence each other, and how your choices ripple across the world.",
+    "unlock_conditions": {
+      "min_regions_visited": 3,
+      "min_cross_region_threads": 1,
+      "min_relationship_level": 2
+    }
+  }
+}
+

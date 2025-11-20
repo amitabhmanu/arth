@@ -14,6 +14,7 @@ class DialogueLog(Base):
     mentor_message = Column(Text, nullable=False)
     player_input = Column(Text, nullable=True)
     input_type = Column(String(20), nullable=False)  # 'guided', 'free_text', 'none'
+    interaction_type = Column(String(50), nullable=True)  # 'ask_question', 'request_teaching', etc.
     choice_data = Column(JSON, nullable=True)
     llm_metadata = Column(JSON, nullable=True)
     sequence_number = Column(Integer, nullable=False)

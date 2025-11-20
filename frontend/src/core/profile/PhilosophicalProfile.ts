@@ -12,7 +12,12 @@ export class PhilosophicalProfile {
   }
 
   getProfile(): PhilosophicalProfileData {
-    return { ...this.profile };
+    return {
+      ...this.profile,
+      alignmentScores: { ...this.profile.alignmentScores },
+      choicePatterns: this.profile.choicePatterns.map(p => ({ ...p })),
+      dominantTraditions: this.profile.dominantTraditions.map(t => ({ ...t }))
+    };
   }
 
   updateAlignment(tradition: string, delta: number): void {

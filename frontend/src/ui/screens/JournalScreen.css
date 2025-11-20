@@ -1,0 +1,68 @@
+.journal-screen {
+  min-height: 100vh;
+  background-color: #f9fafb;
+}
+
+.journal-screen-header {
+  background-color: white;
+  border-bottom: 1px solid #e5e7eb;
+  padding: 1rem;
+  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+}
+
+.journal-screen-header-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+.journal-screen-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #111827;
+  margin: 0;
+  flex: 1;
+}
+
+.journal-screen-error {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+.journal-screen-main {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+@media (min-width: 640px) {
+  .journal-screen-header {
+    padding: 1.5rem;
+  }
+
+  .journal-screen-main {
+    padding: 1.5rem;
+  }
+}
+
+.journal-screen-create-form,
+.journal-screen-entry-detail {
+  margin-bottom: 1.5rem;
+}
+
+.journal-screen-loading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 3rem 0;
+}
+
+.journal-screen-list {
+  min-height: 400px;
+  height: calc(100vh - 300px);
+}
+

@@ -1,0 +1,47 @@
+{
+  "id": "open_grasslands",
+  "name": "Open Grasslands",
+  "description": "Endless plains where the horizon stretches to infinity. Here, there are no walls, no structures, only the vast sky above and the earth below. Freedom and responsibility are the only constants.",
+  "philosophy": "existentialism",
+  "mentor_id": "marcus",
+  "culture": {
+    "values": ["freedom", "authenticity", "responsibility", "choice"],
+    "atmosphere": "unbound",
+    "pace": "reflective"
+  },
+  "visual_style": {
+    "primary_color": "#9B8F5A",
+    "secondary_color": "#C4B896",
+    "accent_color": "#E8E0C8",
+    "mood": "expansive",
+    "themes": ["plains", "sky", "horizon", "solitude"]
+  },
+  "locations": [
+    {
+      "id": "hilltop",
+      "name": "Solitary Hilltop",
+      "description": "A small rise that offers a view of the endless plains. Here, one can see for miles in every direction, and the only company is one's own thoughts."
+    },
+    {
+      "id": "ancient_tree",
+      "name": "Ancient Tree",
+      "description": "A lone tree that has stood for centuries, its branches reaching toward the sky. Travelers often rest here, leaving behind small tokens of their passage."
+    },
+    {
+      "id": "stargazing_spot",
+      "name": "Stargazing Spot",
+      "description": "A clearing where the night sky is unobstructed. The stars seem close enough to touch, and the Milky Way stretches across the heavens."
+    },
+    {
+      "id": "crossroads",
+      "name": "Crossroads",
+      "description": "A place where paths converge and diverge. Here, every direction is possible, and every choice matters. No signposts, only the weight of decision."
+    }
+  ],
+  "initial_state": {
+    "mood": "free",
+    "traveler_attitude": "neutral",
+    "open_welcome": true
+  }
+}
+

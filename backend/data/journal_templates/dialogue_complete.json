@@ -1,0 +1,10 @@
+{
+  "trigger": "dialogue_complete",
+  "template": "Today I spoke with {mentor_name} at {region_name}. {reflection_content}",
+  "variables": {
+    "mentor_name": "string",
+    "region_name": "string",
+    "reflection_content": "string (LLM generated)"
+  }
+}
+

@@ -1,0 +1,66 @@
+.achievement-display {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+  padding: 1rem;
+  margin-bottom: 0.75rem;
+  transition: all 0.2s ease;
+}
+
+.achievement-display:hover {
+  border-color: var(--color-primary);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.achievement-display__header {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.achievement-display__icon {
+  font-size: 2rem;
+  line-height: 1;
+}
+
+.achievement-display__info {
+  flex: 1;
+}
+
+.achievement-display__type {
+  margin: 0;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--color-text-primary);
+}
+
+.achievement-display__date {
+  margin: 0.25rem 0 0 0;
+  font-size: 0.875rem;
+  color: var(--color-text-secondary);
+}
+
+.achievement-display__metadata {
+  margin-top: 0.75rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--color-border);
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.achievement-display__meta-item {
+  display: flex;
+  gap: 0.5rem;
+  font-size: 0.875rem;
+}
+
+.achievement-display__meta-key {
+  font-weight: 600;
+  color: var(--color-text-secondary);
+}
+
+.achievement-display__meta-value {
+  color: var(--color-text-primary);
+}
+

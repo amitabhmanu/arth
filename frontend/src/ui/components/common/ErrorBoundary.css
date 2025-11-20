@@ -1,0 +1,88 @@
+.error-boundary {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+  background: #F7FAFC;
+}
+
+.error-boundary__content {
+  max-width: 600px;
+  width: 100%;
+  background: white;
+  border-radius: 12px;
+  padding: 2rem;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  animation: slideUp 0.3s ease-out;
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.error-boundary__title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #1A202C;
+  margin: 0 0 1rem 0;
+}
+
+.error-boundary__details {
+  margin: 1.5rem 0;
+  padding: 1rem;
+  background: #F7FAFC;
+  border-radius: 6px;
+  border: 1px solid #E2E8F0;
+}
+
+.error-boundary__details summary {
+  cursor: pointer;
+  font-weight: 500;
+  color: #4A5568;
+  margin-bottom: 0.5rem;
+}
+
+.error-boundary__details summary:hover {
+  color: #1A202C;
+}
+
+.error-boundary__stack {
+  font-size: 0.75rem;
+  color: #718096;
+  white-space: pre-wrap;
+  word-break: break-word;
+  margin: 0;
+  padding: 0.5rem;
+  background: white;
+  border-radius: 4px;
+  overflow-x: auto;
+}
+
+.error-boundary__actions {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+@media (max-width: 768px) {
+  .error-boundary {
+    padding: 1rem;
+  }
+
+  .error-boundary__content {
+    padding: 1.5rem;
+  }
+
+  .error-boundary__actions {
+    flex-direction: column;
+  }
+}
+

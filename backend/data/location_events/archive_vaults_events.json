@@ -1,0 +1,20 @@
+{
+  "location_id": "archive_vaults",
+  "events": [
+    {
+      "id": "archive_discovery",
+      "trigger": {
+        "visit_count": 4,
+        "one_time": true
+      },
+      "title": "Forgotten Wisdom",
+      "description": "In the deepest vaults, you find texts that challenge everything you thought you knew. Some truths are preserved precisely because they are uncomfortable.",
+      "effects": {
+        "journal_entry": true,
+        "investigation_trigger": [],
+        "unlocks": ["rare_text_access"]
+      }
+    }
+  ]
+}
+

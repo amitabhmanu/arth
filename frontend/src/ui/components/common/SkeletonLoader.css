@@ -1,0 +1,27 @@
+.skeleton-loader {
+  background: linear-gradient(
+    90deg,
+    #F0F0F0 0%,
+    #E0E0E0 50%,
+    #F0F0F0 100%
+  );
+  background-size: 200% 100%;
+  animation: skeleton-loading 1.5s ease-in-out infinite;
+  display: inline-block;
+}
+
+.skeleton-loader-container {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+@keyframes skeleton-loading {
+  0% {
+    background-position: 200% 0;
+  }
+  100% {
+    background-position: -200% 0;
+  }
+}
+

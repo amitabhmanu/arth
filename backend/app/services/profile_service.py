@@ -40,7 +40,7 @@ class ProfileService:
             updated_scores[tradition] = max(0, min(100, current + delta))
         
         # Update choice patterns
-        choice_patterns = profile.choice_patterns.copy() if profile.choice_patterns else []
+        choice_patterns = [dict(p) for p in (profile.choice_patterns or [])]  # Deep copy
         pattern_found = False
         for p in choice_patterns:
             if p.get("pattern") == pattern:

@@ -1,0 +1,48 @@
+{
+  "location_id": "sky_temple",
+  "events": [
+    {
+      "id": "transcendent_view",
+      "trigger": "visit",
+      "title": "A View of the Ideal",
+      "description": "From this height, the world below seems less real, more like a shadow of something greater. You feel closer to understanding the realm of perfect forms.",
+      "choices": [
+        {
+          "text": "Contemplate the ideal",
+          "impact": {
+            "understanding": 4,
+            "insight": true
+          }
+        },
+        {
+          "text": "Focus on the world below",
+          "impact": {
+            "understanding": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "wind_whispers",
+      "trigger": "visit",
+      "title": "Whispers in the Wind",
+      "description": "The wind carries voices - or perhaps ideas - from other islands. Fragments of thought drift by, each offering a glimpse of different perspectives.",
+      "choices": [
+        {
+          "text": "Listen carefully",
+          "impact": {
+            "understanding": 3,
+            "insight": true
+          }
+        },
+        {
+          "text": "Let the wind pass",
+          "impact": {
+            "understanding": 1
+          }
+        }
+      ]
+    }
+  ]
+}
+

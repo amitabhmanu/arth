@@ -1,0 +1,125 @@
+.lens-selector {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  padding: 1rem;
+  background: var(--bg-secondary, #f5f5f5);
+  border-radius: 8px;
+}
+
+.lens-selector-header {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.lens-selector-title {
+  font-size: 1rem;
+  font-weight: 600;
+  margin: 0;
+  color: var(--text-primary, #333);
+}
+
+.lens-selector-active {
+  padding: 0.75rem;
+  border: 2px solid;
+  border-radius: 6px;
+  background: var(--bg-primary, #fff);
+}
+
+.lens-selector-active-name {
+  display: block;
+  font-weight: 600;
+  font-size: 0.9rem;
+  margin-bottom: 0.25rem;
+}
+
+.lens-selector-active-description {
+  display: block;
+  font-size: 0.8rem;
+  color: var(--text-secondary, #666);
+}
+
+.lens-selector-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 0.75rem;
+}
+
+.lens-selector-option {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.75rem;
+  border: 2px solid transparent;
+  border-radius: 6px;
+  background: var(--bg-primary, #fff);
+  cursor: pointer;
+  transition: all 0.2s ease;
+  text-align: center;
+  position: relative;
+}
+
+.lens-selector-option:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.lens-selector-option:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.lens-selector-option.active {
+  font-weight: 600;
+  border-width: 3px !important;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  transform: scale(1.02);
+}
+
+.lens-selector-option.active .lens-selector-option-name {
+  font-weight: 700;
+}
+
+.lens-selector-option.active::before {
+  content: '✓';
+  position: absolute;
+  top: 0.25rem;
+  right: 0.25rem;
+  width: 1.25rem;
+  height: 1.25rem;
+  background: currentColor;
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.75rem;
+  font-weight: bold;
+}
+
+.lens-selector-option-color {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.lens-selector-option-content {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.lens-selector-option-name {
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+.lens-selector-option-description {
+  font-size: 0.75rem;
+  color: var(--text-secondary, #666);
+  line-height: 1.2;
+}
+

@@ -1,0 +1,56 @@
+.time-of-day-display {
+  display: inline-flex;
+  align-items: center;
+}
+
+.time-of-day-content {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 0.75rem;
+  background: rgba(255, 255, 255, 0.9);
+  border-radius: 0.5rem;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.time-of-day-icon {
+  width: 1.25rem;
+  height: 1.25rem;
+  flex-shrink: 0;
+}
+
+.time-of-day-icon.morning {
+  color: #fbbf24;
+}
+
+.time-of-day-icon.afternoon {
+  color: #f59e0b;
+}
+
+.time-of-day-icon.evening {
+  color: #8b5cf6;
+}
+
+.time-of-day-icon.night {
+  color: #1e293b;
+}
+
+.time-of-day-info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.125rem;
+}
+
+.time-of-day-phase {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #1e293b;
+  line-height: 1;
+}
+
+.time-of-day-day {
+  font-size: 0.75rem;
+  color: #64748b;
+  line-height: 1;
+}
+

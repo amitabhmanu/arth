@@ -1,0 +1,48 @@
+{
+  "location_id": "crystal_chamber",
+  "events": [
+    {
+      "id": "crystal_resonance",
+      "trigger": "visit",
+      "title": "Crystal Resonance",
+      "description": "The crystals begin to hum, and their light pulses in rhythm. You feel a strange connection, as if the crystals are responding to your presence.",
+      "choices": [
+        {
+          "text": "Reach out to touch a crystal",
+          "impact": {
+            "understanding": 4,
+            "insight": true
+          }
+        },
+        {
+          "text": "Observe from a distance",
+          "impact": {
+            "understanding": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "hidden_insight",
+      "trigger": "visit",
+      "title": "Light Reveals Truth",
+      "description": "As the crystal light shifts, patterns emerge on the walls - symbols and images that seem to convey meaning beyond words.",
+      "choices": [
+        {
+          "text": "Study the patterns",
+          "impact": {
+            "understanding": 5,
+            "insight": true
+          }
+        },
+        {
+          "text": "Meditate on the light",
+          "impact": {
+            "understanding": 3
+          }
+        }
+      ]
+    }
+  ]
+}
+

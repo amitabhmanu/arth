@@ -1,0 +1,135 @@
+{
+  "crisis_id": "paradox_of_meaning",
+  "crisis_type": "paradoxical_dilemma",
+  "title": "The Paradox of Meaning",
+  "description": "Meaning requires meaninglessness to exist. Yet if everything is meaningful, nothing is. How do you find meaning in a world that may have none?",
+  "situation": "You've been searching for meaning. But you realize: meaning requires meaninglessness to exist. If everything is meaningful, then nothing stands out. Yet if nothing is meaningful, then your search is futile. The paradox: meaning both requires and is threatened by meaninglessness. You've seen mentors find meaning in different ways—Marcus in virtue, Kenji in emptiness, Sage in creation, Lin in duty, Naima in flow, Asha in character, Kofi in connection. But what if they're all creating meaning where none exists? What if the universe is indifferent? What if your search is itself meaningless?",
+  "conflicting_philosophies": [
+    {
+      "philosophy": "stoicism",
+      "mentor_id": "marcus",
+      "position": "Meaning comes from virtue, not from the universe. The universe may be indifferent, but you can still choose virtue. That is meaning enough.",
+      "reasoning": "Meaning is not found but created through virtue. The universe's indifference is irrelevant—what matters is your choice to live well."
+    },
+    {
+      "philosophy": "buddhism",
+      "mentor_id": "kenji",
+      "position": "Meaning and meaninglessness are both empty. See through them to what is—reality itself, unmediated by concepts. The paradox reveals the emptiness of the question.",
+      "reasoning": "The question of meaning assumes something that doesn't exist. See through to what is—direct experience, nothing more. Meaning is a construct."
+    },
+    {
+      "philosophy": "existentialism",
+      "mentor_id": "sage",
+      "position": "Meaning is created, not found. The universe may be indifferent, but you can still create meaning through authentic choice. That is your freedom.",
+      "reasoning": "Meaning comes from authentic creation. The universe's indifference is the starting point—you create meaning despite it, or because of it."
+    },
+    {
+      "philosophy": "confucianism",
+      "mentor_id": "lin",
+      "position": "Meaning comes from relationships and duty. The universe's nature is less important than your place in the community. That is where meaning lies.",
+      "reasoning": "Meaning exists in relationship and duty. The universe may be indifferent, but your relationships and duties are not. That is where meaning is found."
+    },
+    {
+      "philosophy": "taoism",
+      "mentor_id": "naima",
+      "position": "Meaning flows like water. It cannot be pinned down. The question itself misses the point—meaning simply is, in its flowing form.",
+      "reasoning": "Meaning is not fixed but flows. The question of meaning vs. meaninglessness is artificial. Meaning simply is, in its changing form."
+    },
+    {
+      "philosophy": "virtue_ethics",
+      "mentor_id": "asha",
+      "position": "Meaning comes from living well, from character and virtue. The universe's nature is less important than how you live. That is where meaning lies.",
+      "reasoning": "Meaning comes from virtue and living well. The universe may be indifferent, but your character and choices are not. That is where meaning is found."
+    },
+    {
+      "philosophy": "ubuntu",
+      "mentor_id": "kofi",
+      "position": "Meaning comes from connection and community. 'I am because we are.' The universe's nature is less important than your relationships. That is where meaning lies.",
+      "reasoning": "Meaning exists in relationship. The universe may be indifferent, but your connections are not. That is where meaning is found—in 'I am because we are.'"
+    }
+  ],
+  "valid_resolutions": [
+    {
+      "approach": "accept_paradox",
+      "description": "Accept that meaning both requires and is threatened by meaninglessness, and find meaning in that acceptance",
+      "synthesis_quality": "high",
+      "evaluation_criteria": "Shows deep understanding of the paradox and finds meaning in accepting it"
+    },
+    {
+      "approach": "create_meaning",
+      "description": "Create meaning despite (or because of) the universe's indifference",
+      "synthesis_quality": "high",
+      "evaluation_criteria": "Shows authentic creation of meaning in the face of meaninglessness"
+    },
+    {
+      "approach": "find_meaning_in_relationships",
+      "description": "Find meaning in connections with others, regardless of the universe's nature",
+      "synthesis_quality": "medium",
+      "evaluation_criteria": "Shows understanding that meaning can exist in relationships even if the universe is indifferent"
+    },
+    {
+      "approach": "reject_meaning",
+      "description": "Reject the search for meaning, accepting meaninglessness",
+      "synthesis_quality": "low",
+      "evaluation_criteria": "Shows acceptance of meaninglessness but may lack engagement"
+    }
+  ],
+  "trigger_conditions": {
+    "relationship_levels": {
+      "any_mentor": ">= 3"
+    },
+    "investigations_completed": ">= 3",
+    "philosophical_alignment": {
+      "meaning_related": ">= 40"
+    },
+    "choices_made": ">= 20"
+  },
+  "outcomes": {
+    "accept_paradox": {
+      "relationship_impact": {
+        "all_mentors": {"understanding": 9, "trust": 8}
+      },
+      "philosophical_impact": {
+        "synthesis_score": 18,
+        "paradox_understanding": 15
+      },
+      "world_state_impact": {
+        "paradox_accepted": true,
+        "meaning_found_in_acceptance": true
+      }
+    },
+    "create_meaning": {
+      "relationship_impact": {
+        "sage": {"understanding": 12, "trust": 10},
+        "other_mentors": {"understanding": 7, "trust": 6}
+      },
+      "philosophical_impact": {
+        "existentialism": 12,
+        "synthesis_score": 10
+      }
+    },
+    "find_meaning_in_relationships": {
+      "relationship_impact": {
+        "lin": {"understanding": 10, "trust": 9},
+        "kofi": {"understanding": 10, "trust": 9},
+        "other_mentors": {"understanding": 6, "trust": 5}
+      },
+      "philosophical_impact": {
+        "confucianism": 8,
+        "ubuntu": 8,
+        "synthesis_score": 8
+      }
+    },
+    "reject_meaning": {
+      "relationship_impact": {
+        "kenji": {"understanding": 8, "trust": 7},
+        "other_mentors": {"understanding": 4, "trust": 3}
+      },
+      "philosophical_impact": {
+        "buddhism": 6,
+        "synthesis_score": 4
+      }
+    }
+  }
+}
+

@@ -1,0 +1,52 @@
+{
+  "id": "floating_islands",
+  "name": "Floating Islands",
+  "description": "Mystical landmasses suspended in the sky, connected by bridges of light and wind. Here, the physical world seems less substantial, and thoughts take on weight. The clouds below and the stars above create a sense of transcendence, of being between worlds.",
+  "philosophy": "idealism",
+  "mentor_id": null,
+  "culture": {
+    "values": ["transcendence", "ideals", "aspiration", "elevation", "vision"],
+    "atmosphere": "elevated",
+    "pace": "contemplative"
+  },
+  "visual_style": {
+    "primary_color": "#E6FFFA",
+    "secondary_color": "#B2F5EA",
+    "accent_color": "#81E6D9",
+    "mood": "transcendent",
+    "themes": ["clouds", "floating platforms", "bridges of light", "sky temples", "wind"]
+  },
+  "locations": [
+    {
+      "id": "sky_temple",
+      "name": "Sky Temple",
+      "description": "A temple built on the highest island, where the air is thin and the view extends to infinity. Here, one feels closer to the ideal, to the realm of perfect forms."
+    },
+    {
+      "id": "bridge_of_aspiration",
+      "name": "Bridge of Aspiration",
+      "description": "A bridge of pure light connecting islands. Walking across it requires focus and intention - the bridge responds to the clarity of one's purpose."
+    },
+    {
+      "id": "cloud_garden",
+      "name": "Cloud Garden",
+      "description": "A garden where flowers grow in mist and light. The plants seem to exist more in idea than in matter, their forms perfect and unchanging."
+    },
+    {
+      "id": "observatory_peak",
+      "name": "Observatory Peak",
+      "description": "The highest point, where one can observe both the world below and the stars above. From here, the distinction between the ideal and the real becomes clear."
+    },
+    {
+      "id": "wind_chamber",
+      "name": "Chamber of Winds",
+      "description": "An open pavilion where winds from all directions converge. The currents carry voices and ideas, and listening carefully reveals patterns in the flow."
+    }
+  ],
+  "initial_state": {
+    "mood": "transcendent",
+    "island_attitude": "welcoming",
+    "elevation_accessible": true
+  }
+}
+

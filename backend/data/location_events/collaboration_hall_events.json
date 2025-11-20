@@ -1,0 +1,29 @@
+{
+  "location_id": "collaboration_hall",
+  "events": [
+    {
+      "id": "collaborative_project",
+      "trigger": "visit",
+      "title": "Collaborative Project",
+      "description": "A group of makers is working together on a complex problem. Their collaborative approach demonstrates the power of shared effort.",
+      "choices": [
+        {
+          "text": "Join the collaboration",
+          "impact": {
+            "understanding": 4,
+            "relationship": {
+              "river": 3
+            }
+          }
+        },
+        {
+          "text": "Observe the process",
+          "impact": {
+            "understanding": 2
+          }
+        }
+      ]
+    }
+  ]
+}
+

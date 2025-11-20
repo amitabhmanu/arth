@@ -1,0 +1,12 @@
+{
+  "trigger": "relationship_level_up",
+  "template": "My relationship with {mentor_name} has deepened. {reflection_content}",
+  "variables": {
+    "mentor_name": "string",
+    "old_level": "number",
+    "new_level": "number",
+    "reflection_content": "string (LLM generated)"
+  },
+  "prompt_context": "The player's relationship with {mentor_name} has reached a new level ({new_level}). Reflect on what this deepening connection means for their philosophical journey."
+}
+

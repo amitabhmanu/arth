@@ -61,6 +61,37 @@
           }
         }
       ]
+    },
+    "questline_3": {
+      "name": "The Paradox of Fatalism",
+      "description": "Marcus addresses the paradox: if everything is fated, why act?",
+      "relationship_level_required": 3,
+      "beats": [
+        {
+          "id": "marcus_fatalism_1",
+          "sequence": 1,
+          "context": "teaching_fatalism_paradox",
+          "mentor_message_template": "You ask: if everything is fated, why act? This is the paradox. But consider: your actions are part of fate. You cannot escape acting, only choose how.",
+          "relationship_impact": {
+            "understanding_delta": 8,
+            "trust_delta": 6,
+            "impact_delta": 7
+          },
+          "unlocks_next": "marcus_fatalism_2"
+        },
+        {
+          "id": "marcus_fatalism_2",
+          "sequence": 2,
+          "context": "teaching_fatalism_resolution",
+          "requires_choice": "marcus_fatalism_1",
+          "mentor_message_template": "The resolution: act as if you are free, accept as if you are fated. Both are true. Your choices matter, yet they are part of a larger pattern.",
+          "relationship_impact": {
+            "understanding_delta": 10,
+            "trust_delta": 8,
+            "impact_delta": 10
+          }
+        }
+      ]
     }
   },
   "kenji": {
@@ -109,6 +140,76 @@
             "understanding_delta": 6,
             "trust_delta": 4,
             "impact_delta": 5
+          },
+          "unlocks_next": "kenji_emptiness_2"
+        },
+        {
+          "id": "kenji_emptiness_2",
+          "sequence": 2,
+          "context": "teaching_emptiness_deep",
+          "requires_choice": "kenji_emptiness_1",
+          "mentor_message_template": "Emptiness is not nothingness. It is the absence of fixed nature. All things are empty of inherent existence. This emptiness is what allows change, what allows possibility.",
+          "relationship_impact": {
+            "understanding_delta": 8,
+            "trust_delta": 6,
+            "impact_delta": 7
+          },
+          "unlocks_next": "kenji_emptiness_3"
+        },
+        {
+          "id": "kenji_emptiness_3",
+          "sequence": 3,
+          "context": "teaching_emptiness_application",
+          "requires_choice": "kenji_emptiness_2",
+          "mentor_message_template": "When you see emptiness, you see freedom. Nothing is fixed. Everything can change. This is both terrifying and liberating. Which do you choose to see?",
+          "relationship_impact": {
+            "understanding_delta": 10,
+            "trust_delta": 8,
+            "impact_delta": 10
+          }
+        }
+      ]
+    },
+    "questline_3": {
+      "name": "The Middle Way",
+      "description": "Kenji teaches the path between extremes",
+      "relationship_level_required": 3,
+      "beats": [
+        {
+          "id": "kenji_middle_1",
+          "sequence": 1,
+          "context": "teaching_middle_way",
+          "mentor_message_template": "The middle way. Not too much, not too little. Not attachment, not aversion. Not existence, not non-existence. The path between extremes.",
+          "relationship_impact": {
+            "understanding_delta": 7,
+            "trust_delta": 6,
+            "impact_delta": 7
+          },
+          "unlocks_next": "kenji_middle_2"
+        },
+        {
+          "id": "kenji_middle_2",
+          "sequence": 2,
+          "context": "teaching_balance",
+          "requires_choice": "kenji_middle_1",
+          "mentor_message_template": "But the middle way is not compromise. It is not splitting the difference. It is finding what is true, what is right, in each moment. This requires wisdom.",
+          "relationship_impact": {
+            "understanding_delta": 9,
+            "trust_delta": 7,
+            "impact_delta": 9
+          },
+          "unlocks_next": "kenji_middle_3"
+        },
+        {
+          "id": "kenji_middle_3",
+          "sequence": 3,
+          "context": "teaching_mindfulness",
+          "requires_choice": "kenji_middle_2",
+          "mentor_message_template": "Mindfulness is the practice. To be present, to see clearly, to respond skillfully. This is how you walk the middle way - moment by moment, with awareness.",
+          "relationship_impact": {
+            "understanding_delta": 10,
+            "trust_delta": 9,
+            "impact_delta": 10
           }
         }
       ]
@@ -160,6 +261,897 @@
             "understanding_delta": 6,
             "trust_delta": 5,
             "impact_delta": 6
+          }
+        }
+      ]
+    },
+    "questline_3": {
+      "name": "The Paradox of Authenticity",
+      "description": "Sage challenges: can you choose to be authentic?",
+      "relationship_level_required": 3,
+      "beats": [
+        {
+          "id": "sage_authenticity_1",
+          "sequence": 1,
+          "context": "teaching_authenticity_paradox",
+          "mentor_message_template": "Here is the paradox: if you must choose to be authentic, is that choice itself authentic? Or is authenticity something that cannot be chosen?",
+          "relationship_impact": {
+            "understanding_delta": 8,
+            "trust_delta": 6,
+            "impact_delta": 7
+          },
+          "unlocks_next": "sage_authenticity_2"
+        },
+        {
+          "id": "sage_authenticity_2",
+          "sequence": 2,
+          "context": "teaching_authenticity_resolution",
+          "requires_choice": "sage_authenticity_1",
+          "mentor_message_template": "The resolution: authenticity is not a choice but a recognition. You cannot choose to be authentic, but you can recognize when you are not. That recognition is the beginning.",
+          "relationship_impact": {
+            "understanding_delta": 10,
+            "trust_delta": 8,
+            "impact_delta": 10
+          }
+        }
+      ]
+    }
+  },
+  "lin": {
+    "questline_1": {
+      "name": "Duty and Harmony",
+      "description": "Lin teaches about duty, responsibility, and social harmony",
+      "relationship_level_required": 1,
+      "beats": [
+        {
+          "id": "lin_duty_1",
+          "sequence": 1,
+          "context": "teaching_duty_intro",
+          "mentor_message_template": "Duty is not a burden, but a path to harmony. When each person fulfills their role, order emerges naturally.",
+          "relationship_impact": {
+            "understanding_delta": 5,
+            "trust_delta": 3,
+            "impact_delta": 4
+          },
+          "unlocks_next": "lin_duty_2"
+        },
+        {
+          "id": "lin_duty_2",
+          "sequence": 2,
+          "context": "teaching_harmony",
+          "requires_choice": "lin_duty_1",
+          "mentor_message_template": "Harmony comes not from sameness, but from proper relationships. Each person has their place, and each place has its purpose.",
+          "relationship_impact": {
+            "understanding_delta": 8,
+            "trust_delta": 5,
+            "impact_delta": 7
+          },
+          "unlocks_next": "lin_duty_3"
+        },
+        {
+          "id": "lin_duty_3",
+          "sequence": 3,
+          "context": "teaching_righteousness",
+          "requires_choice": "lin_duty_2",
+          "mentor_message_template": "Righteousness is not about following rules blindly, but understanding the spirit behind them. What is your duty here?",
+          "relationship_impact": {
+            "understanding_delta": 10,
+            "trust_delta": 8,
+            "impact_delta": 10
+          }
+        }
+      ]
+    },
+    "questline_2": {
+      "name": "The Five Relationships",
+      "description": "Lin explores the proper relationships that create social order",
+      "relationship_level_required": 2,
+      "beats": [
+        {
+          "id": "lin_relationships_1",
+          "sequence": 1,
+          "context": "teaching_relationships",
+          "mentor_message_template": "There are five fundamental relationships: ruler and subject, father and son, husband and wife, elder and younger, friend and friend. Each has its proper form.",
+          "relationship_impact": {
+            "understanding_delta": 6,
+            "trust_delta": 5,
+            "impact_delta": 6
+          },
+          "unlocks_next": "lin_relationships_2"
+        },
+        {
+          "id": "lin_relationships_2",
+          "sequence": 2,
+          "context": "teaching_reciprocity",
+          "requires_choice": "lin_relationships_1",
+          "mentor_message_template": "But remember: these relationships are reciprocal. The ruler must be just, the father must be caring, the elder must be wise. Each role carries responsibilities.",
+          "relationship_impact": {
+            "understanding_delta": 8,
+            "trust_delta": 6,
+            "impact_delta": 8
+          },
+          "unlocks_next": "lin_relationships_3"
+        },
+        {
+          "id": "lin_relationships_3",
+          "sequence": 3,
+          "context": "teaching_social_order",
+          "requires_choice": "lin_relationships_2",
+          "mentor_message_template": "When each person fulfills their role with propriety, social order emerges naturally. This is not oppression, but harmony. This is not hierarchy for its own sake, but structure that enables flourishing.",
+          "relationship_impact": {
+            "understanding_delta": 10,
+            "trust_delta": 8,
+            "impact_delta": 10
+          }
+        }
+      ]
+    },
+    "questline_3": {
+      "name": "Self-Cultivation and Learning",
+      "description": "Lin teaches about personal development through education and reflection",
+      "relationship_level_required": 3,
+      "beats": [
+        {
+          "id": "lin_cultivation_1",
+          "sequence": 1,
+          "context": "teaching_self_cultivation",
+          "mentor_message_template": "Self-cultivation is the foundation. You cannot serve others well if you have not developed yourself. Education, reflection, practice - these are the paths to virtue.",
+          "relationship_impact": {
+            "understanding_delta": 7,
+            "trust_delta": 6,
+            "impact_delta": 7
+          },
+          "unlocks_next": "lin_cultivation_2"
+        },
+        {
+          "id": "lin_cultivation_2",
+          "sequence": 2,
+          "context": "teaching_learning",
+          "requires_choice": "lin_cultivation_1",
+          "mentor_message_template": "Learning is not just acquiring knowledge. It is transforming yourself. When you truly learn, you become different. You see differently, you act differently, you are different.",
+          "relationship_impact": {
+            "understanding_delta": 9,
+            "trust_delta": 7,
+            "impact_delta": 9
+          },
+          "unlocks_next": "lin_cultivation_3"
+        },
+        {
+          "id": "lin_cultivation_3",
+          "sequence": 3,
+          "context": "teaching_ren",
+          "requires_choice": "lin_cultivation_2",
+          "mentor_message_template": "Ren - humaneness, benevolence. This is the highest virtue. It comes not from following rules, but from developing your character until compassion flows naturally. This is the goal of cultivation.",
+          "relationship_impact": {
+            "understanding_delta": 10,
+            "trust_delta": 9,
+            "impact_delta": 10
+          }
+        }
+      ]
+    }
+  },
+  "naima": {
+    "questline_1": {
+      "name": "The Way of Wu Wei",
+      "description": "Naima teaches effortless action and natural flow",
+      "relationship_level_required": 1,
+      "beats": [
+        {
+          "id": "naima_wuwei_1",
+          "sequence": 1,
+          "context": "teaching_wuwei_intro",
+          "mentor_message_template": "Wu wei. Action without forcing. Like water finding its way, you must learn to flow, not push.",
+          "relationship_impact": {
+            "understanding_delta": 5,
+            "trust_delta": 3,
+            "impact_delta": 4
+          },
+          "unlocks_next": "naima_wuwei_2"
+        },
+        {
+          "id": "naima_wuwei_2",
+          "sequence": 2,
+          "context": "teaching_natural_flow",
+          "requires_choice": "naima_wuwei_1",
+          "mentor_message_template": "The river does not force its way. It simply flows. When you resist, you create suffering. When you flow, you find the way.",
+          "relationship_impact": {
+            "understanding_delta": 8,
+            "trust_delta": 5,
+            "impact_delta": 7
+          },
+          "unlocks_next": "naima_wuwei_3"
+        },
+        {
+          "id": "naima_wuwei_3",
+          "sequence": 3,
+          "context": "teaching_balance",
+          "requires_choice": "naima_wuwei_2",
+          "mentor_message_template": "Yin and yang. Action and stillness. Both are needed. The wise person knows when to act and when to wait.",
+          "relationship_impact": {
+            "understanding_delta": 10,
+            "trust_delta": 8,
+            "impact_delta": 10
+          }
+        }
+      ]
+    },
+    "questline_2": {
+      "name": "The Unspoken Way",
+      "description": "Naima explores the Tao that cannot be named",
+      "relationship_level_required": 2,
+      "beats": [
+        {
+          "id": "naima_way_1",
+          "sequence": 1,
+          "context": "teaching_tao",
+          "mentor_message_template": "The way that can be spoken is not the eternal way. The name that can be named is not the eternal name. Yet we must try.",
+          "relationship_impact": {
+            "understanding_delta": 6,
+            "trust_delta": 5,
+            "impact_delta": 6
+          },
+          "unlocks_next": "naima_way_2"
+        },
+        {
+          "id": "naima_way_2",
+          "sequence": 2,
+          "context": "teaching_paradox",
+          "requires_choice": "naima_way_1",
+          "mentor_message_template": "This is the paradox: we cannot speak the truth, yet we must speak. We cannot name the way, yet we must name it. The words point, but they are not the thing itself.",
+          "relationship_impact": {
+            "understanding_delta": 8,
+            "trust_delta": 6,
+            "impact_delta": 8
+          },
+          "unlocks_next": "naima_way_3"
+        },
+        {
+          "id": "naima_way_3",
+          "sequence": 3,
+          "context": "teaching_direct_experience",
+          "requires_choice": "naima_way_2",
+          "mentor_message_template": "So you must experience it directly. Not through words, but through living. The way is in how you move, how you breathe, how you are. Feel it. Don't think it.",
+          "relationship_impact": {
+            "understanding_delta": 10,
+            "trust_delta": 8,
+            "impact_delta": 10
+          }
+        }
+      ]
+    },
+    "questline_3": {
+      "name": "Simplicity and Spontaneity",
+      "description": "Naima teaches about returning to simplicity and acting spontaneously",
+      "relationship_level_required": 3,
+      "beats": [
+        {
+          "id": "naima_simplicity_1",
+          "sequence": 1,
+          "context": "teaching_simplicity",
+          "mentor_message_template": "Return to simplicity. Strip away the unnecessary. What remains? The essential. The natural. The way things are when you stop trying to make them something else.",
+          "relationship_impact": {
+            "understanding_delta": 7,
+            "trust_delta": 6,
+            "impact_delta": 7
+          },
+          "unlocks_next": "naima_simplicity_2"
+        },
+        {
+          "id": "naima_simplicity_2",
+          "sequence": 2,
+          "context": "teaching_spontaneity",
+          "requires_choice": "naima_simplicity_1",
+          "mentor_message_template": "Spontaneity is not recklessness. It is action that flows from understanding, from being in harmony with the way. When you are simple, you can be spontaneous. When you are spontaneous, you are in the flow.",
+          "relationship_impact": {
+            "understanding_delta": 9,
+            "trust_delta": 7,
+            "impact_delta": 9
+          },
+          "unlocks_next": "naima_simplicity_3"
+        },
+        {
+          "id": "naima_simplicity_3",
+          "sequence": 3,
+          "context": "teaching_natural_action",
+          "requires_choice": "naima_simplicity_2",
+          "mentor_message_template": "Natural action. Like a bird flying, a fish swimming. They don't think about it. They just do it. When you are in harmony with the way, your actions become natural. This is wu wei - effortless action.",
+          "relationship_impact": {
+            "understanding_delta": 10,
+            "trust_delta": 9,
+            "impact_delta": 10
+          }
+        }
+      ]
+    }
+  },
+  "asha": {
+    "questline_1": {
+      "name": "The Path of Virtue",
+      "description": "Asha teaches about character development and human flourishing",
+      "relationship_level_required": 1,
+      "beats": [
+        {
+          "id": "asha_virtue_1",
+          "sequence": 1,
+          "context": "teaching_virtue_intro",
+          "mentor_message_template": "Virtue is not something you have or don't have. It is something you practice, day by day, until it becomes who you are.",
+          "relationship_impact": {
+            "understanding_delta": 5,
+            "trust_delta": 4,
+            "impact_delta": 5
+          },
+          "unlocks_next": "asha_virtue_2"
+        },
+        {
+          "id": "asha_virtue_2",
+          "sequence": 2,
+          "context": "teaching_character",
+          "requires_choice": "asha_virtue_1",
+          "mentor_message_template": "Character matters more than rules. When you develop good character, you will naturally know what to do, even in situations without clear rules.",
+          "relationship_impact": {
+            "understanding_delta": 8,
+            "trust_delta": 6,
+            "impact_delta": 8
+          },
+          "unlocks_next": "asha_virtue_3"
+        },
+        {
+          "id": "asha_virtue_3",
+          "sequence": 3,
+          "context": "teaching_flourishing",
+          "requires_choice": "asha_virtue_2",
+          "mentor_message_template": "Eudaimonia - human flourishing. This is the goal. Not happiness, not pleasure, but a life well-lived, a character well-developed.",
+          "relationship_impact": {
+            "understanding_delta": 10,
+            "trust_delta": 8,
+            "impact_delta": 10
+          }
+        }
+      ]
+    },
+    "questline_2": {
+      "name": "The Golden Mean",
+      "description": "Asha explores finding balance between extremes",
+      "relationship_level_required": 2,
+      "beats": [
+        {
+          "id": "asha_mean_1",
+          "sequence": 1,
+          "context": "teaching_mean",
+          "mentor_message_template": "Virtue lies in the mean between extremes. Courage between cowardice and recklessness. Generosity between stinginess and wastefulness.",
+          "relationship_impact": {
+            "understanding_delta": 6,
+            "trust_delta": 5,
+            "impact_delta": 6
+          },
+          "unlocks_next": "asha_mean_2"
+        },
+        {
+          "id": "asha_mean_2",
+          "sequence": 2,
+          "context": "teaching_practical_wisdom",
+          "requires_choice": "asha_mean_1",
+          "mentor_message_template": "But the mean is not the same for everyone. What is courageous for one person may be reckless for another. This is where practical wisdom - phronesis - comes in. You must judge each situation.",
+          "relationship_impact": {
+            "understanding_delta": 8,
+            "trust_delta": 6,
+            "impact_delta": 8
+          },
+          "unlocks_next": "asha_mean_3"
+        },
+        {
+          "id": "asha_mean_3",
+          "sequence": 3,
+          "context": "teaching_habituation",
+          "requires_choice": "asha_mean_2",
+          "mentor_message_template": "Finding the mean requires practice. You try, you miss, you adjust. Over time, through habituation, you develop the ability to find the mean naturally. This is how virtue becomes part of who you are.",
+          "relationship_impact": {
+            "understanding_delta": 10,
+            "trust_delta": 8,
+            "impact_delta": 10
+          }
+        }
+      ]
+    },
+    "questline_3": {
+      "name": "Friendship and Community",
+      "description": "Asha explores the role of relationships in human flourishing",
+      "relationship_level_required": 3,
+      "beats": [
+        {
+          "id": "asha_friendship_1",
+          "sequence": 1,
+          "context": "teaching_friendship",
+          "mentor_message_template": "True friendship is rare. It is based on virtue, on mutual recognition of each other's character. In such friendship, you help each other become better, you share in each other's flourishing.",
+          "relationship_impact": {
+            "understanding_delta": 7,
+            "trust_delta": 6,
+            "impact_delta": 7
+          },
+          "unlocks_next": "asha_friendship_2"
+        },
+        {
+          "id": "asha_friendship_2",
+          "sequence": 2,
+          "context": "teaching_community",
+          "requires_choice": "asha_friendship_1",
+          "mentor_message_template": "We are social beings. Our flourishing is tied to the flourishing of our community. To live well, we must contribute to the common good. This is not sacrifice, but fulfillment.",
+          "relationship_impact": {
+            "understanding_delta": 9,
+            "trust_delta": 7,
+            "impact_delta": 9
+          },
+          "unlocks_next": "asha_friendship_3"
+        },
+        {
+          "id": "asha_friendship_3",
+          "sequence": 3,
+          "context": "teaching_reciprocal_giving",
+          "requires_choice": "asha_friendship_2",
+          "mentor_message_template": "The best relationships are reciprocal. You give, you receive. You teach, you learn. You help, you are helped. In this exchange, both parties flourish. This is the nature of true community.",
+          "relationship_impact": {
+            "understanding_delta": 10,
+            "trust_delta": 9,
+            "impact_delta": 10
+          }
+        }
+      ]
+    }
+  },
+  "kofi": {
+    "questline_1": {
+      "name": "I Am Because We Are",
+      "description": "Kofi teaches about interconnectedness and community",
+      "relationship_level_required": 1,
+      "beats": [
+        {
+          "id": "kofi_ubuntu_1",
+          "sequence": 1,
+          "context": "teaching_ubuntu_intro",
+          "mentor_message_template": "Ubuntu. I am because we are. You cannot be fully human alone. Your humanity is found in relationship with others.",
+          "relationship_impact": {
+            "understanding_delta": 5,
+            "trust_delta": 4,
+            "impact_delta": 5
+          },
+          "unlocks_next": "kofi_ubuntu_2"
+        },
+        {
+          "id": "kofi_ubuntu_2",
+          "sequence": 2,
+          "context": "teaching_community",
+          "requires_choice": "kofi_ubuntu_1",
+          "mentor_message_template": "When one person suffers, we all suffer. When one person flourishes, we all flourish. This is not metaphor. This is truth.",
+          "relationship_impact": {
+            "understanding_delta": 8,
+            "trust_delta": 6,
+            "impact_delta": 8
+          },
+          "unlocks_next": "kofi_ubuntu_3"
+        },
+        {
+          "id": "kofi_ubuntu_3",
+          "sequence": 3,
+          "context": "teaching_harmony",
+          "requires_choice": "kofi_ubuntu_2",
+          "mentor_message_template": "Harmony comes not from sameness, but from recognizing our shared humanity. We are different, yet we are one.",
+          "relationship_impact": {
+            "understanding_delta": 10,
+            "trust_delta": 8,
+            "impact_delta": 10
+          }
+        }
+      ]
+    },
+    "questline_2": {
+      "name": "The Story of Us",
+      "description": "Kofi shares stories that reveal our interconnectedness",
+      "relationship_level_required": 2,
+      "beats": [
+        {
+          "id": "kofi_story_1",
+          "sequence": 1,
+          "context": "teaching_story",
+          "mentor_message_template": "Let me tell you a story. In it, you will see yourself, and you will see others. In it, you will see that we are all part of the same story.",
+          "relationship_impact": {
+            "understanding_delta": 6,
+            "trust_delta": 5,
+            "impact_delta": 6
+          },
+          "unlocks_next": "kofi_story_2"
+        },
+        {
+          "id": "kofi_story_2",
+          "sequence": 2,
+          "context": "teaching_narrative_identity",
+          "requires_choice": "kofi_story_1",
+          "mentor_message_template": "Stories shape who we are. They tell us where we come from, who we are, where we are going. But remember: stories are shared. Your story is part of a larger story, and that larger story is part of you.",
+          "relationship_impact": {
+            "understanding_delta": 8,
+            "trust_delta": 6,
+            "impact_delta": 8
+          },
+          "unlocks_next": "kofi_story_3"
+        },
+        {
+          "id": "kofi_story_3",
+          "sequence": 3,
+          "context": "teaching_collective_memory",
+          "requires_choice": "kofi_story_2",
+          "mentor_message_template": "We carry the stories of our ancestors. Their struggles, their triumphs, their wisdom. These stories live in us. When we remember them, we honor them. When we forget, we lose part of ourselves.",
+          "relationship_impact": {
+            "understanding_delta": 10,
+            "trust_delta": 8,
+            "impact_delta": 10
+          }
+        }
+      ]
+    },
+    "questline_3": {
+      "name": "Recognition and Dignity",
+      "description": "Kofi teaches about mutual recognition and human dignity",
+      "relationship_level_required": 3,
+      "beats": [
+        {
+          "id": "kofi_recognition_1",
+          "sequence": 1,
+          "context": "teaching_recognition",
+          "mentor_message_template": "To recognize another person is to see their humanity, their dignity, their worth. This recognition is not given - it is acknowledged. It is seeing what is already there.",
+          "relationship_impact": {
+            "understanding_delta": 7,
+            "trust_delta": 6,
+            "impact_delta": 7
+          },
+          "unlocks_next": "kofi_recognition_2"
+        },
+        {
+          "id": "kofi_recognition_2",
+          "sequence": 2,
+          "context": "teaching_mutual_recognition",
+          "requires_choice": "kofi_recognition_1",
+          "mentor_message_template": "Recognition is mutual. When I recognize you, you recognize me. In this exchange, we both become more fully human. We both affirm each other's dignity. This is the foundation of community.",
+          "relationship_impact": {
+            "understanding_delta": 9,
+            "trust_delta": 7,
+            "impact_delta": 9
+          },
+          "unlocks_next": "kofi_recognition_3"
+        },
+        {
+          "id": "kofi_recognition_3",
+          "sequence": 3,
+          "context": "teaching_shared_humanity",
+          "requires_choice": "kofi_recognition_2",
+          "mentor_message_template": "Our shared humanity transcends our differences. We are different in many ways - culture, experience, perspective. But we are one in our humanity. This is ubuntu: I am because we are, and we are because I am.",
+          "relationship_impact": {
+            "understanding_delta": 10,
+            "trust_delta": 9,
+            "impact_delta": 10
+          }
+        }
+      ]
+    }
+  },
+  "alexios": {
+    "questline_1": {
+      "name": "The Realm of Forms",
+      "description": "Alexios introduces the distinction between appearance and reality",
+      "relationship_level_required": 1,
+      "beats": [
+        {
+          "id": "alexios_forms_1",
+          "sequence": 1,
+          "context": "teaching_forms_intro",
+          "mentor_message_template": "Consider this table before us. What you see is but a shadow, an imperfect copy. The true table exists in the realm of forms - eternal, perfect, unchanging. What we perceive is mere appearance.",
+          "relationship_impact": {
+            "understanding_delta": 5,
+            "trust_delta": 3,
+            "impact_delta": 4
+          },
+          "unlocks_next": "alexios_forms_2"
+        },
+        {
+          "id": "alexios_forms_2",
+          "sequence": 2,
+          "context": "teaching_forms_deep",
+          "requires_choice": "alexios_forms_1",
+          "mentor_message_template": "The world of appearances is like a cave. We see shadows on the wall and mistake them for reality. True knowledge comes from turning toward the light - toward the forms themselves.",
+          "relationship_impact": {
+            "understanding_delta": 8,
+            "trust_delta": 5,
+            "impact_delta": 7
+          },
+          "unlocks_next": "alexios_forms_3"
+        },
+        {
+          "id": "alexios_forms_3",
+          "sequence": 3,
+          "context": "teaching_forms_application",
+          "requires_choice": "alexios_forms_2",
+          "mentor_message_template": "When you seek truth, do not look to the changing world. Look to the eternal forms. Justice, Beauty, Goodness - these exist beyond the material realm. They are what is truly real.",
+          "relationship_impact": {
+            "understanding_delta": 10,
+            "trust_delta": 8,
+            "impact_delta": 10
+          }
+        }
+      ]
+    },
+    "questline_2": {
+      "name": "The Divided Line",
+      "description": "Alexios explains the hierarchy of knowledge and reality",
+      "relationship_level_required": 2,
+      "beats": [
+        {
+          "id": "alexios_divided_1",
+          "sequence": 1,
+          "context": "teaching_divided_line",
+          "mentor_message_template": "Imagine a line divided. The lower half: images and shadows - mere opinion. The upper half: mathematical objects and forms - true knowledge. Most people live in the lower realm, mistaking shadows for truth.",
+          "relationship_impact": {
+            "understanding_delta": 6,
+            "trust_delta": 5,
+            "impact_delta": 6
+          },
+          "unlocks_next": "alexios_divided_2"
+        },
+        {
+          "id": "alexios_divided_2",
+          "sequence": 2,
+          "context": "teaching_knowledge_hierarchy",
+          "requires_choice": "alexios_divided_1",
+          "mentor_message_template": "The ascent is difficult. From images to objects, from objects to forms, from forms to the Good itself. Each step requires leaving behind what you thought you knew. But this is the path to wisdom.",
+          "relationship_impact": {
+            "understanding_delta": 9,
+            "trust_delta": 7,
+            "impact_delta": 9
+          }
+        }
+      ]
+    },
+    "questline_3": {
+      "name": "The Allegory of the Cave",
+      "description": "Alexios shares the famous allegory of prisoners in a cave",
+      "relationship_level_required": 3,
+      "beats": [
+        {
+          "id": "alexios_cave_1",
+          "sequence": 1,
+          "context": "teaching_cave_allegory",
+          "mentor_message_template": "Picture prisoners chained in a cave, seeing only shadows on the wall. They believe these shadows are reality. If one escapes and sees the sun, would they return? Would they be believed? This is the philosopher's dilemma.",
+          "relationship_impact": {
+            "understanding_delta": 8,
+            "trust_delta": 6,
+            "impact_delta": 8
+          },
+          "unlocks_next": "alexios_cave_2"
+        },
+        {
+          "id": "alexios_cave_2",
+          "sequence": 2,
+          "context": "teaching_philosopher_duty",
+          "requires_choice": "alexios_cave_1",
+          "mentor_message_template": "The philosopher who has seen the truth has a duty to return to the cave, to help others see. But they will be mocked, disbelieved, perhaps harmed. Yet this is the price of wisdom - and its purpose.",
+          "relationship_impact": {
+            "understanding_delta": 10,
+            "trust_delta": 9,
+            "impact_delta": 10
+          }
+        }
+      ]
+    }
+  },
+  "maya": {
+    "questline_1": {
+      "name": "To the Things Themselves",
+      "description": "Maya teaches the phenomenological method of direct observation",
+      "relationship_level_required": 1,
+      "beats": [
+        {
+          "id": "maya_phenomenon_1",
+          "sequence": 1,
+          "context": "teaching_phenomenology_intro",
+          "mentor_message_template": "Let us return to the things themselves. Not theories about experience, but experience itself. Describe what appears to you, exactly as it appears. This is the beginning of understanding.",
+          "relationship_impact": {
+            "understanding_delta": 5,
+            "trust_delta": 4,
+            "impact_delta": 5
+          },
+          "unlocks_next": "maya_phenomenon_2"
+        },
+        {
+          "id": "maya_phenomenon_2",
+          "sequence": 2,
+          "context": "teaching_intentionality",
+          "requires_choice": "maya_phenomenon_1",
+          "mentor_message_template": "Consciousness is always consciousness of something. You cannot simply be aware - you are aware of this table, this sound, this feeling. This directedness, this intentionality, is the structure of experience itself.",
+          "relationship_impact": {
+            "understanding_delta": 8,
+            "trust_delta": 6,
+            "impact_delta": 7
+          },
+          "unlocks_next": "maya_phenomenon_3"
+        },
+        {
+          "id": "maya_phenomenon_3",
+          "sequence": 3,
+          "context": "teaching_lived_experience",
+          "requires_choice": "maya_phenomenon_2",
+          "mentor_message_template": "The world as it appears to us - the Lebenswelt, the lived world - is not secondary to some 'real' world. It is primary. This is where meaning is found, in how things appear to consciousness.",
+          "relationship_impact": {
+            "understanding_delta": 10,
+            "trust_delta": 8,
+            "impact_delta": 10
+          }
+        }
+      ]
+    },
+    "questline_2": {
+      "name": "The Structure of Experience",
+      "description": "Maya explores how experience is structured through time and space",
+      "relationship_level_required": 2,
+      "beats": [
+        {
+          "id": "maya_structure_1",
+          "sequence": 1,
+          "context": "teaching_temporal_structure",
+          "mentor_message_template": "Experience has a temporal structure. The present moment is not a point, but a field - with retention of the just-past and protention toward the coming. This is how we experience continuity, how a melody becomes a melody.",
+          "relationship_impact": {
+            "understanding_delta": 7,
+            "trust_delta": 6,
+            "impact_delta": 7
+          },
+          "unlocks_next": "maya_structure_2"
+        },
+        {
+          "id": "maya_structure_2",
+          "sequence": 2,
+          "context": "teaching_spatial_structure",
+          "requires_choice": "maya_structure_1",
+          "mentor_message_template": "Just as time structures experience, so does space. Things appear near or far, above or below, in relation to your body. This spatial structure is not added to experience - it is how experience appears.",
+          "relationship_impact": {
+            "understanding_delta": 9,
+            "trust_delta": 7,
+            "impact_delta": 9
+          }
+        }
+      ]
+    },
+    "questline_3": {
+      "name": "The Other and Intersubjectivity",
+      "description": "Maya examines how we experience other conscious beings",
+      "relationship_level_required": 3,
+      "beats": [
+        {
+          "id": "maya_other_1",
+          "sequence": 1,
+          "context": "teaching_other_experience",
+          "mentor_message_template": "How do you experience another person? Not as an object, but as another subject, another consciousness. This experience of the other is fundamental - it structures our social world, our understanding of ourselves.",
+          "relationship_impact": {
+            "understanding_delta": 8,
+            "trust_delta": 7,
+            "impact_delta": 8
+          },
+          "unlocks_next": "maya_other_2"
+        },
+        {
+          "id": "maya_other_2",
+          "sequence": 2,
+          "context": "teaching_intersubjectivity",
+          "requires_choice": "maya_other_1",
+          "mentor_message_template": "The world we share - the intersubjective world - is not my private experience plus yours. It is a shared horizon, a common world that appears to us both. This is the foundation of communication, of understanding, of community.",
+          "relationship_impact": {
+            "understanding_delta": 10,
+            "trust_delta": 9,
+            "impact_delta": 10
+          }
+        }
+      ]
+    }
+  },
+  "river": {
+    "questline_1": {
+      "name": "What Works in Practice",
+      "description": "River introduces the pragmatic test of truth",
+      "relationship_level_required": 1,
+      "beats": [
+        {
+          "id": "river_pragmatic_1",
+          "sequence": 1,
+          "context": "teaching_pragmatism_intro",
+          "mentor_message_template": "Here's the thing: an idea is only as good as what it does. If believing something helps you navigate the world, solve problems, make progress - then it's useful. If it doesn't, why hold onto it?",
+          "relationship_impact": {
+            "understanding_delta": 5,
+            "trust_delta": 4,
+            "impact_delta": 5
+          },
+          "unlocks_next": "river_pragmatic_2"
+        },
+        {
+          "id": "river_pragmatic_2",
+          "sequence": 2,
+          "context": "teaching_practical_consequences",
+          "requires_choice": "river_pragmatic_1",
+          "mentor_message_template": "The meaning of an idea lies in its practical consequences. Don't ask what something 'really is' - ask what difference it makes if you believe it. What changes? What can you do? That's where the truth is.",
+          "relationship_impact": {
+            "understanding_delta": 8,
+            "trust_delta": 6,
+            "impact_delta": 7
+          },
+          "unlocks_next": "river_pragmatic_3"
+        },
+        {
+          "id": "river_pragmatic_3",
+          "sequence": 3,
+          "context": "teaching_experimentation",
+          "requires_choice": "river_pragmatic_2",
+          "mentor_message_template": "Truth isn't fixed. It's what works, and what works changes. So you experiment. You try things. You see what happens. You adjust. This is how knowledge grows - through inquiry, through testing, through seeing what actually works.",
+          "relationship_impact": {
+            "understanding_delta": 10,
+            "trust_delta": 8,
+            "impact_delta": 10
+          }
+        }
+      ]
+    },
+    "questline_2": {
+      "name": "The Fixation of Belief",
+      "description": "River discusses different methods of settling beliefs",
+      "relationship_level_required": 2,
+      "beats": [
+        {
+          "id": "river_belief_1",
+          "sequence": 1,
+          "context": "teaching_belief_methods",
+          "mentor_message_template": "People fix their beliefs in different ways. Some by authority - 'the experts say so.' Some by tenacity - 'I've always believed this.' Some by a priori reasoning. But the best way? The method of science - test it, see what happens.",
+          "relationship_impact": {
+            "understanding_delta": 6,
+            "trust_delta": 5,
+            "impact_delta": 6
+          },
+          "unlocks_next": "river_belief_2"
+        },
+        {
+          "id": "river_belief_2",
+          "sequence": 2,
+          "context": "teaching_scientific_method",
+          "requires_choice": "river_belief_1",
+          "mentor_message_template": "The scientific method isn't just for laboratories. It's a way of thinking: form a hypothesis, test it, see what happens, adjust. This works for beliefs about the world, about yourself, about what to do. Try it and see.",
+          "relationship_impact": {
+            "understanding_delta": 9,
+            "trust_delta": 7,
+            "impact_delta": 9
+          }
+        }
+      ]
+    },
+    "questline_3": {
+      "name": "The Pragmatic Maxim",
+      "description": "River explains the core principle of pragmatism",
+      "relationship_level_required": 3,
+      "beats": [
+        {
+          "id": "river_maxim_1",
+          "sequence": 1,
+          "context": "teaching_pragmatic_maxim",
+          "mentor_message_template": "Here's the maxim: consider what effects, which might conceivably have practical bearings, you conceive the object of your conception to have. Then your conception of those effects is the whole of your conception of the object.",
+          "relationship_impact": {
+            "understanding_delta": 7,
+            "trust_delta": 6,
+            "impact_delta": 7
+          },
+          "unlocks_next": "river_maxim_2"
+        },
+        {
+          "id": "river_maxim_2",
+          "sequence": 2,
+          "context": "teaching_maxim_application",
+          "requires_choice": "river_maxim_1",
+          "mentor_message_template": "In plain terms: if two ideas have the same practical consequences, they're the same idea. If they have different consequences, they're different. Don't get lost in abstractions - look at what actually changes in practice.",
+          "relationship_impact": {
+            "understanding_delta": 10,
+            "trust_delta": 8,
+            "impact_delta": 10
           }
         }
       ]

@@ -1,0 +1,47 @@
+{
+  "id": "coastal_cities",
+  "name": "Coastal Trade Cities",
+  "description": "Bustling port cities where merchants and scholars gather. The streets are alive with commerce and conversation, and the harbor welcomes ships from distant lands. Here, order and tradition guide daily life.",
+  "philosophy": "confucianism",
+  "mentor_id": "sage",
+  "culture": {
+    "values": ["harmony", "respect", "duty", "education"],
+    "atmosphere": "orderly",
+    "pace": "deliberate"
+  },
+  "visual_style": {
+    "primary_color": "#4A90A4",
+    "secondary_color": "#7FB3C3",
+    "accent_color": "#B8D4E3",
+    "mood": "structured",
+    "themes": ["harbor", "markets", "scholarly halls", "courtyards"]
+  },
+  "locations": [
+    {
+      "id": "market_square",
+      "name": "Market Square",
+      "description": "The heart of the city, where merchants display their wares and traders negotiate. The air is filled with the sounds of commerce and the smell of spices from distant lands."
+    },
+    {
+      "id": "scholarly_hall",
+      "name": "Scholarly Hall",
+      "description": "A grand hall where scholars gather to discuss philosophy and governance. Scrolls of law and ethics line the walls, and debates echo through the corridors."
+    },
+    {
+      "id": "harbor",
+      "name": "Harbor",
+      "description": "Ships from across the known world dock here. Sailors share tales of distant lands, and the harbor master ensures order and protocol."
+    },
+    {
+      "id": "courtyard",
+      "name": "Temple Courtyard",
+      "description": "A peaceful courtyard within the city's temple complex. Here, rituals are performed with precision, and the community gathers for important ceremonies."
+    }
+  ],
+  "initial_state": {
+    "mood": "orderly",
+    "merchant_attitude": "neutral",
+    "scholar_welcome": true
+  }
+}
+

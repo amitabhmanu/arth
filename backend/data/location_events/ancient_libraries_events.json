@@ -1,0 +1,20 @@
+{
+  "location_id": "grand_library",
+  "events": [
+    {
+      "id": "first_library_visit",
+      "trigger": {
+        "visit_count": 1,
+        "one_time": true
+      },
+      "title": "The Weight of Knowledge",
+      "description": "Surrounded by centuries of accumulated wisdom, you feel both humbled and inspired. So much has been thought, yet so much remains to be understood.",
+      "effects": {
+        "journal_entry": true,
+        "investigation_trigger": [],
+        "unlocks": []
+      }
+    }
+  ]
+}
+

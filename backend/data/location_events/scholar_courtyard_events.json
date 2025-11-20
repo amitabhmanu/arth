@@ -1,0 +1,29 @@
+{
+  "location_id": "scholar_courtyard",
+  "events": [
+    {
+      "id": "impromptu_debate",
+      "trigger": "visit",
+      "title": "Impromptu Debate",
+      "description": "A group of students has gathered for an impromptu philosophical debate. Their passion for ideas is infectious.",
+      "choices": [
+        {
+          "text": "Join the debate",
+          "impact": {
+            "understanding": 4,
+            "relationship": {
+              "alexios": 1
+            }
+          }
+        },
+        {
+          "text": "Observe from the sidelines",
+          "impact": {
+            "understanding": 2
+          }
+        }
+      ]
+    }
+  ]
+}
+

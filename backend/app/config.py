@@ -19,7 +19,7 @@ class Settings(BaseSettings):
     jwt_expiration_hours: int = 24
     
     # CORS (comma-separated string, will be split)
-    cors_origins: str = "http://localhost:3000,http://localhost:5173"
+    cors_origins: str = "http://localhost:3000,http://localhost:5173,http://localhost:5174"
     
     @property
     def cors_origins_list(self) -> List[str]:

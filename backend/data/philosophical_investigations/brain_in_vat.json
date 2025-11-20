@@ -1,0 +1,90 @@
+{
+  "investigation_id": "brain_in_vat",
+  "title": "Brain in a Vat",
+  "category": "reality",
+  "challenge_type": "thought_experiment",
+  "description": "How do you know your experiences are real?",
+  "discovery_trigger": {
+    "region": "forest_sanctuaries",
+    "observation_keywords": ["reality", "illusion", "brain", "vat", "simulation", "know"],
+    "relationship_level": ">= 3",
+    "prerequisite_investigations": ["experience_machine"],
+    "location_id": null,
+    "min_visit_count": null
+  },
+  "stages": [
+    {
+      "stage": 1,
+      "situation": "A philosopher poses a question: 'How do you know you're not a brain in a vat, being fed experiences by a computer? Everything you experience could be simulated. Your body, your world, your journey—all could be illusions. How would you know?'",
+      "questions": [
+        "How do you know your experiences are real?",
+        "What is the difference between real and simulated experience?",
+        "Does it matter if your experiences are real?",
+        "Can you prove you're not a brain in a vat?"
+      ],
+      "mentor_perspectives": {
+        "kenji": "Real and simulated are both empty concepts. What matters is direct experience, not whether it's 'real' or not. The question itself assumes a distinction that may not exist.",
+        "marcus": "Whether you're a brain in a vat or not, you can still choose virtue. What you can control—your judgments and responses—remains the same. The question is indifferent.",
+        "sage": "Real or simulated, you still must create meaning. The question of reality is less important than whether you're choosing authentically. Meaning comes from your choices.",
+        "lin": "Reality exists in relationship. Even if simulated, the relationships and duties remain. What matters is how you engage with what is presented to you.",
+        "naima": "Real and simulated flow together. The distinction may be empty. What matters is how you flow with your experience, not whether it's 'real' or not.",
+        "asha": "Reality is connected to virtue and truth. Even if simulated, the possibility of virtue remains. What matters is how you live, not the nature of the world.",
+        "kofi": "Reality exists in relationship. Even if simulated, the connections matter. 'I am because we are' remains true, whether the 'we' is real or simulated."
+      },
+      "unlocks_next": "stage_2"
+    },
+    {
+      "stage": 2,
+      "situation": "You think about your journey. The mentors, the choices, the growth—if it's all simulated, does it matter? If your experiences shape you, does it matter whether they're 'real'?",
+      "questions": [
+        "Does it matter if experiences are real?",
+        "What makes something meaningful?",
+        "Can simulated experiences have value?",
+        "How do you live if you can't know what's real?"
+      ],
+      "mentor_perspectives": {
+        "kenji": "The question of 'real' is empty. What matters is the experience itself, not its source. See through the distinction to what is—experience, nothing more.",
+        "marcus": "What matters is virtue, not the nature of reality. You can choose well regardless of whether the world is real or simulated. Focus on what you can control.",
+        "sage": "What matters is meaning, not reality. You create meaning through your choices. Whether the world is real or simulated, your choices remain yours.",
+        "lin": "What matters is relationship and duty. Even if simulated, these remain. Engage with what is presented, serve others, maintain harmony—these matter regardless.",
+        "naima": "What matters is flow, not reality. Flow with your experience, whether it's 'real' or not. The distinction may be empty—what matters is how you engage.",
+        "asha": "What matters is virtue and character. Even if simulated, you can still live well. The possibility of virtue remains, regardless of the nature of reality.",
+        "kofi": "What matters is relationship. Even if simulated, the connections matter. 'I am because we are' remains true, whether the 'we' is real or simulated."
+      },
+      "unlocks_next": "stage_3"
+    },
+    {
+      "stage": 3,
+      "situation": "You realize the question isn't just about reality—it's about how you live. Whether your experiences are real or simulated, you still face choices. You still create meaning. You still grow. The question of reality may be unanswerable, but the question of how to live remains.",
+      "questions": [
+        "How do you live if you can't know what's real?",
+        "What matters more: reality or meaning?",
+        "How do you find truth in uncertainty?",
+        "How do you live authentically?"
+      ],
+      "mentor_perspectives": {
+        "kenji": "Let go of the need to know. Reality is beyond concepts. Focus on direct experience, on what is. The question of 'real' is a distraction from what matters.",
+        "marcus": "Focus on what you can know and control. Whether reality is real or simulated, you can still choose virtue. That is what matters—your choices, not the nature of reality.",
+        "sage": "Create meaning regardless. Whether reality is real or simulated, you must choose. That is what matters—your authentic choices, not the nature of the world.",
+        "lin": "Engage with what is presented. Whether real or simulated, relationships and duties remain. Serve others, maintain harmony—these matter regardless of reality's nature.",
+        "naima": "Flow with your experience. Whether real or simulated, flow remains. The distinction may be empty—what matters is how you engage with what is.",
+        "asha": "Live well regardless. Whether reality is real or simulated, virtue remains possible. Focus on character and living well, not on the nature of reality.",
+        "kofi": "Maintain relationships. Whether real or simulated, connections matter. 'I am because we are' remains true. Focus on relationship, not on the nature of reality."
+      },
+      "completes_investigation": true
+    }
+  ],
+  "reflection_prompts": [
+    "How do you live if you can't know what's real?",
+    "What matters more: reality or meaning?",
+    "How do you find truth in uncertainty?",
+    "How do you live authentically?"
+  ],
+  "synthesis_connections": ["experience_machine", "liar_paradox"],
+  "philosophical_impact": {
+    "reality": 12,
+    "epistemology": 10,
+    "skepticism": 8
+  }
+}
+

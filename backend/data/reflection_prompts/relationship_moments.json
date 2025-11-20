@@ -1,0 +1,37 @@
+{
+  "prompts": [
+    {
+      "id": "relationship_deepening_1",
+      "text": "What does this deepening connection with your mentor mean for your understanding of their philosophy?",
+      "context": "relationship_level_up",
+      "trigger_conditions": {
+        "relationship_level_changed": true
+      }
+    },
+    {
+      "id": "relationship_deepening_2",
+      "text": "How has your relationship with this mentor changed the way you see the world?",
+      "context": "relationship_level_up",
+      "trigger_conditions": {
+        "relationship_level_changed": true
+      }
+    },
+    {
+      "id": "relationship_conflict_1",
+      "text": "You and your mentor seem to disagree on something important. How do you reconcile this difference?",
+      "context": "relationship_conflict",
+      "trigger_conditions": {
+        "understanding_delta": "< -5"
+      }
+    },
+    {
+      "id": "relationship_breakthrough_1",
+      "text": "You've had a breakthrough moment with your mentor. What made this moment significant?",
+      "context": "relationship_breakthrough",
+      "trigger_conditions": {
+        "understanding_delta": "> 15"
+      }
+    }
+  ]
+}
+

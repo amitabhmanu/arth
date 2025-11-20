@@ -1,0 +1,104 @@
+{
+  "prompts": [
+    {
+      "id": "paradox_encounter_1",
+      "text": "You've encountered a paradox that challenges your understanding. How does it make you feel? What questions does it raise?",
+      "context": "paradox_encounter",
+      "trigger_conditions": {
+        "investigation_discovered": true
+      }
+    },
+    {
+      "id": "paradox_encounter_2",
+      "text": "This paradox seems to have no solution. How do you sit with that? What does it teach you about certainty?",
+      "context": "paradox_encounter",
+      "trigger_conditions": {
+        "investigation_stage_completed": true,
+        "stage_number": ">= 2"
+      }
+    },
+    {
+      "id": "ethical_dilemma_1",
+      "text": "You've faced an ethical dilemma with no clear right answer. How did you choose? What principles guided you?",
+      "context": "ethical_dilemma",
+      "trigger_conditions": {
+        "investigation_id": "trolley_problem"
+      }
+    },
+    {
+      "id": "reality_question_1",
+      "text": "How do you know your experiences are real? What would it mean if they weren't?",
+      "context": "reality_question",
+      "trigger_conditions": {
+        "investigation_id": ["brain_in_vat", "experience_machine"]
+      }
+    },
+    {
+      "id": "identity_question_1",
+      "text": "You've changed significantly. Are you still you? What makes you 'you'?",
+      "context": "identity_question",
+      "trigger_conditions": {
+        "investigation_id": ["ship_of_theseus", "sorites_paradox"]
+      }
+    },
+    {
+      "id": "truth_question_1",
+      "text": "What is truth? Can contradictory things both be true? How do you find truth?",
+      "context": "truth_question",
+      "trigger_conditions": {
+        "investigation_id": "liar_paradox"
+      }
+    },
+    {
+      "id": "free_will_question_1",
+      "text": "Are your choices free? Does it matter? How do you live with this question?",
+      "context": "free_will_question",
+      "trigger_conditions": {
+        "investigation_id": "free_will_determinism"
+      }
+    },
+    {
+      "id": "meaning_question_1",
+      "text": "What makes life meaningful? Is meaning found or created? How do you create meaning?",
+      "context": "meaning_question",
+      "trigger_conditions": {
+        "investigation_id": "experience_machine"
+      }
+    },
+    {
+      "id": "paradox_synthesis_1",
+      "text": "You've encountered multiple paradoxes. How do they relate to each other? What patterns do you see?",
+      "context": "paradox_synthesis",
+      "trigger_conditions": {
+        "investigations_completed": ">= 3"
+      }
+    },
+    {
+      "id": "challenge_impact_1",
+      "text": "How have these philosophical challenges changed you? What have you learned about yourself?",
+      "context": "challenge_impact",
+      "trigger_conditions": {
+        "investigations_completed": ">= 2"
+      }
+    },
+    {
+      "id": "unanswerable_question_1",
+      "text": "Some questions may be unanswerable. How do you live with that? What does uncertainty teach you?",
+      "context": "unanswerable_question",
+      "trigger_conditions": {
+        "investigation_completed": true,
+        "has_unanswerable_aspects": true
+      }
+    },
+    {
+      "id": "mentor_perspectives_1",
+      "text": "Different mentors offer different perspectives on the same challenge. How do you reconcile their views?",
+      "context": "mentor_perspectives",
+      "trigger_conditions": {
+        "investigation_stage_completed": true,
+        "multiple_mentor_perspectives_viewed": true
+      }
+    }
+  ]
+}
+

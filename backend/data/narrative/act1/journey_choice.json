@@ -1,0 +1,92 @@
+{
+  "choice_moment": {
+    "id": "begin_journey",
+    "name": "The Choice to Begin",
+    "description": "After your first encounter, you must decide whether to begin this philosophical journey",
+    "trigger_conditions": {
+      "min_dialogue_exchanges": 3,
+      "relationship_level": 1,
+      "required_context": "first_mentor_encounter_complete"
+    },
+    "setup": {
+      "mentor_message": "I can see you're searching. I cannot give you answers, but I can walk with you as you find your own. Will you join me on this path?",
+      "narrative_text": "The question hangs in the air. This feels like a turning point. Do you commit to this journey, or do you turn away?",
+      "consequences": {
+        "accept": {
+          "description": "You choose to begin the journey",
+          "game_state_updates": {
+            "act1": {
+              "journey_begun": true,
+              "journey_start_date": "current_date",
+              "first_mentor": "mentor_id"
+            }
+          },
+          "unlocks": [
+            "access_to_all_mentors",
+            "region_travel",
+            "questline_system"
+          ]
+        },
+        "decline": {
+          "description": "You choose not to begin the journey yet",
+          "game_state_updates": {
+            "act1": {
+              "journey_deferred": true,
+              "can_retry": true
+            }
+          },
+          "allows": [
+            "continue_dialogue",
+            "reconsider_later"
+          ]
+        },
+        "hesitate": {
+          "description": "You're uncertain but willing to explore",
+          "game_state_updates": {
+            "act1": {
+              "journey_begun": true,
+              "journey_start_date": "current_date",
+              "first_mentor": "mentor_id",
+              "hesitation_note": true
+            }
+          },
+          "unlocks": [
+            "limited_access_to_mentors",
+            "gradual_unlocking"
+          ]
+        }
+      }
+    },
+    "player_options": [
+      {
+        "id": "accept",
+        "text": "Yes, I'll join you on this journey",
+        "reasoning_prompt": "Why are you choosing to begin this journey? What are you hoping to find?",
+        "philosophical_alignment": {
+          "existentialism": 10,
+          "buddhism": 5,
+          "stoicism": 5
+        }
+      },
+      {
+        "id": "decline",
+        "text": "I'm not ready. I need to think",
+        "reasoning_prompt": "What makes you hesitate? What concerns do you have?",
+        "philosophical_alignment": {
+          "stoicism": 5,
+          "taoism": 5
+        }
+      },
+      {
+        "id": "hesitate",
+        "text": "I'm uncertain, but I'm willing to explore",
+        "reasoning_prompt": "What draws you forward even as you hesitate?",
+        "philosophical_alignment": {
+          "buddhism": 8,
+          "virtue_ethics": 5
+        }
+      }
+    ]
+  }
+}
+

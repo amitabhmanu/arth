@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Create Test Audio for ARTH</title>
+</head>
+<body>
+    <h1>ARTH Music Test Audio Generator</h1>
+    <p>This page helps you create simple test audio files using Web Audio API.</p>
+    
+    <button onclick="generateSilentAudio()">Generate Silent Test Audio (5 seconds)</button>
+    <button onclick="generateToneAudio()">Generate Tone Test Audio (5 seconds)</button>
+    
+    <div id="output"></div>
+
+    <script>
+        function generateSilentAudio() {
+            const audioContext = new (window.AudioContext || window.webkitAudioContext)();
+            const sampleRate = 44100;
+            const duration = 5; // seconds
+            const buffer = audioContext.createBuffer(2, sampleRate * duration, sampleRate);
+            
+            // Buffer is already silent, just create the file
+            createAudioFile(buffer, 'silent-test.mp3');
+        }
+
+        function generateToneAudio() {
+            const audioContext = new (window.AudioContext || window.webkitAudioContext)();
+            const sampleRate = 44100;
+            const duration = 5; // seconds
+            const buffer = audioContext.createBuffer(2, sampleRate * duration, sampleRate);
+            
+            // Generate a very quiet, low-frequency tone (barely audible)
+            const frequency = 60; // Hz - very low, subtle
+            const amplitude = 0.01; // Very quiet
+            
+            for (let channel = 0; channel < buffer.numberOfChannels; channel++) {
+                const channelData = buffer.getChannelData(channel);
+                for (let i = 0; i < channelData.length; i++) {
+                    channelData[i] = amplitude * Math.sin(2 * Math.PI * frequency * i / sampleRate);
+                }
+            }
+            
+            createAudioFile(buffer, 'tone-test.mp3');
+        }
+
+        function createAudioFile(buffer, filename) {
+            // Note: Converting to MP3 requires additional libraries
+            // This is a simplified version that creates WAV
+            const wav = bufferToWav(buffer);
+            const blob = new Blob([wav], { type: 'audio/wav' });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = filename.replace('.mp3', '.wav');
+            a.click();
+            
+            document.getElementById('output').innerHTML = 
+                `<p>Generated ${filename.replace('.mp3', '.wav')} - Note: This creates WAV format. 
+                For MP3, use Audacity or online converters.</p>`;
+        }
+
+        function bufferToWav(buffer) {
+            const length = buffer.length;
+            const arrayBuffer = new ArrayBuffer(44 + length * 2);
+            const view = new DataView(arrayBuffer);
+            const channels = buffer.numberOfChannels;
+            const sampleRate = buffer.sampleRate;
+
+            // WAV header
+            const writeString = (offset, string) => {
+                for (let i = 0; i < string.length; i++) {
+                    view.setUint8(offset + i, string.charCodeAt(i));
+                }
+            };
+
+            writeString(0, 'RIFF');
+            view.setUint32(4, 36 + length * 2, true);
+            writeString(8, 'WAVE');
+            writeString(12, 'fmt ');
+            view.setUint32(16, 16, true);
+            view.setUint16(20, 1, true);
+            view.setUint16(22, channels, true);
+            view.setUint32(24, sampleRate, true);
+            view.setUint32(28, sampleRate * 2, true);
+            view.setUint16(32, 2, true);
+            view.setUint16(34, 16, true);
+            writeString(36, 'data');
+            view.setUint32(40, length * 2, true);
+
+            // Convert float samples to 16-bit PCM
+            let offset = 44;
+            for (let i = 0; i < length; i++) {
+                const sample = Math.max(-1, Math.min(1, buffer.getChannelData(0)[i]));
+                view.setInt16(offset, sample < 0 ? sample * 0x8000 : sample * 0x7FFF, true);
+                offset += 2;
+            }
+
+            return arrayBuffer;
+        }
+    </script>
+</body>
+</html>
+

@@ -1,0 +1,10 @@
+{
+  "triggers": [
+    "location_visit:*"
+  ],
+  "template": {
+    "category": "exploration",
+    "tags": ["location", "exploration", "discovery"]
+  }
+}
+

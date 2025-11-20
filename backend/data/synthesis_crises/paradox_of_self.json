@@ -1,0 +1,140 @@
+{
+  "crisis_id": "paradox_of_self",
+  "crisis_type": "paradoxical_dilemma",
+  "title": "The Paradox of Self",
+  "description": "The self that questions the self. Who is asking? Who is being asked about? How can the self know itself?",
+  "situation": "You've been on a journey of self-discovery. But you realize: the self that is discovering is the same self that is being discovered. The self that questions is the self being questioned. How can the self know itself? If you are the self, how can you step outside to observe it? If you can observe it, are you not something more than the self? The paradox: to know yourself, you must be both subject and object, both the knower and the known. But how is that possible?",
+  "conflicting_philosophies": [
+    {
+      "philosophy": "stoicism",
+      "mentor_id": "marcus",
+      "position": "The self is what you can control—your judgments and responses. Know yourself by observing your choices and character. The paradox is resolved by focusing on what matters: virtue.",
+      "reasoning": "The self is your capacity for virtue and choice. Know yourself by observing your character and choices. The paradox is less important than cultivating virtue."
+    },
+    {
+      "philosophy": "buddhism",
+      "mentor_id": "kenji",
+      "position": "The self is empty. There is no fixed self to know. The paradox reveals the illusion—see through it to what is: the flow of experience, nothing more.",
+      "reasoning": "The self is a construct. The paradox reveals its emptiness. See through to what is—direct experience, unmediated by concepts of self."
+    },
+    {
+      "philosophy": "existentialism",
+      "mentor_id": "sage",
+      "position": "The self is what you create through authentic choice. Know yourself by choosing authentically. The paradox is the point—you are both creator and creation.",
+      "reasoning": "The self is created through authentic choice. You are both the creator and the creation. The paradox is not a problem but the nature of self-creation."
+    },
+    {
+      "philosophy": "confucianism",
+      "mentor_id": "lin",
+      "position": "The self exists in relationships and roles. Know yourself by understanding your place in the community. The paradox is resolved by seeing the self in context.",
+      "reasoning": "The self is defined by relationships and duties. Know yourself by understanding your place in the community. The paradox is resolved by context."
+    },
+    {
+      "philosophy": "taoism",
+      "mentor_id": "naima",
+      "position": "The self flows like water. It cannot be pinned down. The paradox reveals the nature of the self—it is not fixed but flows. Know yourself by flowing with it.",
+      "reasoning": "The self is not fixed but flows. The paradox reveals its nature. Know yourself by flowing with it, not by trying to pin it down."
+    },
+    {
+      "philosophy": "virtue_ethics",
+      "mentor_id": "asha",
+      "position": "The self is your character and virtues. Know yourself by observing your actions and choices. The paradox is resolved by focusing on what you can observe: your character.",
+      "reasoning": "The self is your character. Know yourself by observing your virtues and actions. The paradox is less important than cultivating character."
+    },
+    {
+      "philosophy": "ubuntu",
+      "mentor_id": "kofi",
+      "position": "The self exists in relationship. 'I am because we are.' Know yourself by understanding your connections. The paradox is resolved by seeing the self in relationship.",
+      "reasoning": "The self is defined by relationships. Know yourself by understanding your connections. The paradox is resolved by seeing the self in context of community."
+    }
+  ],
+  "valid_resolutions": [
+    {
+      "approach": "accept_paradox",
+      "description": "Accept that the self is both subject and object, and find meaning in that paradox",
+      "synthesis_quality": "high",
+      "evaluation_criteria": "Shows deep understanding of the paradox and finds meaning in accepting it"
+    },
+    {
+      "approach": "observe_character",
+      "description": "Know yourself by observing your character, choices, and actions",
+      "synthesis_quality": "medium",
+      "evaluation_criteria": "Shows practical approach to self-knowledge through observation"
+    },
+    {
+      "approach": "see_through_self",
+      "description": "See through the concept of self to what lies beyond",
+      "synthesis_quality": "high",
+      "evaluation_criteria": "Shows deep understanding of the emptiness of self"
+    },
+    {
+      "approach": "self_in_relationship",
+      "description": "Know yourself through your relationships and place in the community",
+      "synthesis_quality": "medium",
+      "evaluation_criteria": "Shows understanding of self as relational"
+    }
+  ],
+  "trigger_conditions": {
+    "relationship_levels": {
+      "any_mentor": ">= 3"
+    },
+    "investigations_completed": {
+      "ship_of_theseus": true,
+      "sorites_paradox": true
+    },
+    "philosophical_alignment": {
+      "identity_related": ">= 35"
+    },
+    "choices_made": ">= 18"
+  },
+  "outcomes": {
+    "accept_paradox": {
+      "relationship_impact": {
+        "all_mentors": {"understanding": 10, "trust": 9}
+      },
+      "philosophical_impact": {
+        "synthesis_score": 20,
+        "self_understanding": 15
+      },
+      "world_state_impact": {
+        "paradox_accepted": true,
+        "self_knowledge_deepened": true
+      }
+    },
+    "observe_character": {
+      "relationship_impact": {
+        "marcus": {"understanding": 10, "trust": 9},
+        "asha": {"understanding": 10, "trust": 9},
+        "other_mentors": {"understanding": 6, "trust": 5}
+      },
+      "philosophical_impact": {
+        "stoicism": 8,
+        "virtue_ethics": 8,
+        "synthesis_score": 8
+      }
+    },
+    "see_through_self": {
+      "relationship_impact": {
+        "kenji": {"understanding": 12, "trust": 10},
+        "other_mentors": {"understanding": 7, "trust": 6}
+      },
+      "philosophical_impact": {
+        "buddhism": 10,
+        "synthesis_score": 10
+      }
+    },
+    "self_in_relationship": {
+      "relationship_impact": {
+        "lin": {"understanding": 10, "trust": 9},
+        "kofi": {"understanding": 10, "trust": 9},
+        "other_mentors": {"understanding": 6, "trust": 5}
+      },
+      "philosophical_impact": {
+        "confucianism": 8,
+        "ubuntu": 8,
+        "synthesis_score": 8
+      }
+    }
+  }
+}
+

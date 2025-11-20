@@ -14,7 +14,12 @@ class SessionRepository:
         self,
         user_id: uuid.UUID,
         session_name: str = "ARTH",
-        game_state: dict = None
+        game_state: dict = None,
+        game_mode: str = "normal",
+        challenge_mode: Optional[str] = None,
+        source_session_id: Optional[uuid.UUID] = None,
+        selected_path: Optional[str] = None,
+        ng_plus_bonuses: Optional[dict] = None
     ) -> GameSession:
         """Create a new game session"""
         if game_state is None:
@@ -35,7 +40,12 @@ class SessionRepository:
             id=uuid.uuid4(),
             user_id=user_id,
             session_name=session_name,
-            game_state=game_state
+            game_state=game_state,
+            game_mode=game_mode,
+            challenge_mode=challenge_mode,
+            source_session_id=source_session_id,
+            selected_path=selected_path,
+            ng_plus_bonuses=ng_plus_bonuses or {}
         )
         self.session.add(session)
         await self.session.commit()

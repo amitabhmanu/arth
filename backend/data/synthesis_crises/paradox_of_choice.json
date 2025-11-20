@@ -1,0 +1,131 @@
+{
+  "crisis_id": "paradox_of_choice",
+  "crisis_type": "paradoxical_dilemma",
+  "title": "The Paradox of Choice",
+  "description": "Every mentor offers valid wisdom, but their paths conflict. Choosing one means rejecting others. Yet not choosing is also a choice. How do you proceed?",
+  "situation": "You've studied with multiple mentors, each offering profound wisdom. Marcus teaches acceptance and virtue. Kenji teaches letting go and emptiness. Sage teaches creation and authenticity. Lin teaches duty and harmony. Naima teaches flow and the way. Asha teaches character and flourishing. Kofi teaches connection and community. All offer valid paths. But choosing one path means not walking others. And not choosing is itself a choice—a choice to remain uncommitted. The paradox: you must choose, yet every choice excludes other valid possibilities.",
+  "conflicting_philosophies": [
+    {
+      "philosophy": "stoicism",
+      "mentor_id": "marcus",
+      "position": "Choose based on virtue—what aligns with your nature. Focus on what you can control. The other paths are valid, but this one calls to you. Trust your judgment.",
+      "reasoning": "Virtue is the only good. Choose the path that aligns with your nature and allows you to cultivate virtue. The other paths are not wrong, but this one is right for you."
+    },
+    {
+      "philosophy": "buddhism",
+      "mentor_id": "kenji",
+      "position": "The choice itself is the illusion. See through it. All paths are empty. The real teaching is to let go of the need to choose, to see beyond the paths to what lies beneath.",
+      "reasoning": "The paradox reveals the emptiness of the question. All paths are constructs. See through them to what is—reality itself, unmediated by concepts. The choice is empty."
+    },
+    {
+      "philosophy": "existentialism",
+      "mentor_id": "sage",
+      "position": "The choice is yours alone. There is no external answer. You must create meaning through your authentic choice. Embrace the responsibility. Choose, and make it yours.",
+      "reasoning": "Meaning comes from authentic choice. The paradox is the point—you must choose without guarantee. That is your freedom and your burden. Choose authentically."
+    },
+    {
+      "philosophy": "confucianism",
+      "mentor_id": "lin",
+      "position": "Consider your relationships and duties. Which path serves your community? Which maintains harmony? The choice is not just yours—it exists in relationship.",
+      "reasoning": "Your choice affects others. Consider your duties and relationships. The path that serves the community and maintains harmony is the right one."
+    },
+    {
+      "philosophy": "taoism",
+      "mentor_id": "naima",
+      "position": "The choice flows. Don't force it. Let the way reveal itself. Perhaps you don't need to choose one path—perhaps you can flow between them, like water finding its way.",
+      "reasoning": "The way cannot be forced. Let the choice emerge naturally. Perhaps the answer is not to choose one path but to flow with what is needed in each moment."
+    },
+    {
+      "philosophy": "virtue_ethics",
+      "mentor_id": "asha",
+      "position": "Consider what a virtuous person would do. Not what maximizes outcomes, but what reflects good character. Which path allows you to become who you're meant to be?",
+      "reasoning": "The choice should reflect your character. Consider which path allows you to cultivate virtue and become who you're meant to be. That is the right path."
+    },
+    {
+      "philosophy": "ubuntu",
+      "mentor_id": "kofi",
+      "position": "Consider your community. Which path serves the greater good? Which maintains connection? The choice is not individual but relational—'I am because we are.'",
+      "reasoning": "Your choice exists in relationship. Consider which path serves your community and maintains connection. The choice that honors 'I am because we are' is the right one."
+    }
+  ],
+  "valid_resolutions": [
+    {
+      "approach": "synthesis",
+      "description": "Integrate insights from multiple paths, creating your own unique synthesis",
+      "synthesis_quality": "high",
+      "evaluation_criteria": "Shows deep understanding of multiple traditions and creates a coherent synthesis"
+    },
+    {
+      "approach": "authentic_choice",
+      "description": "Choose one path authentically, accepting that other paths are valid but not yours",
+      "synthesis_quality": "medium",
+      "evaluation_criteria": "Shows authentic commitment while respecting other paths"
+    },
+    {
+      "approach": "contextual_flow",
+      "description": "Flow between paths as context demands, not committing to one",
+      "synthesis_quality": "medium",
+      "evaluation_criteria": "Shows flexibility but may lack depth in any single tradition"
+    },
+    {
+      "approach": "refusal_to_choose",
+      "description": "Refuse to choose, remaining open to all paths",
+      "synthesis_quality": "low",
+      "evaluation_criteria": "Shows openness but may lack commitment and growth"
+    }
+  ],
+  "trigger_conditions": {
+    "relationship_levels": {
+      "any_mentor": ">= 3"
+    },
+    "investigations_completed": ">= 2",
+    "philosophical_alignment": {
+      "multiple_traditions": ">= 30"
+    },
+    "choices_made": ">= 15"
+  },
+  "outcomes": {
+    "synthesis": {
+      "relationship_impact": {
+        "all_mentors": {"understanding": 8, "trust": 7}
+      },
+      "philosophical_impact": {
+        "synthesis_score": 15,
+        "all_traditions": 5
+      },
+      "world_state_impact": {
+        "synthesis_achieved": true,
+        "unique_path_created": true
+      }
+    },
+    "authentic_choice": {
+      "relationship_impact": {
+        "chosen_mentor": {"understanding": 10, "trust": 9},
+        "other_mentors": {"understanding": 5, "trust": 4}
+      },
+      "philosophical_impact": {
+        "chosen_tradition": 10,
+        "other_traditions": 2
+      }
+    },
+    "contextual_flow": {
+      "relationship_impact": {
+        "all_mentors": {"understanding": 6, "trust": 5}
+      },
+      "philosophical_impact": {
+        "all_traditions": 4,
+        "synthesis_score": 8
+      }
+    },
+    "refusal_to_choose": {
+      "relationship_impact": {
+        "all_mentors": {"understanding": 3, "trust": 2}
+      },
+      "philosophical_impact": {
+        "all_traditions": 1,
+        "synthesis_score": 2
+      }
+    }
+  }
+}
+

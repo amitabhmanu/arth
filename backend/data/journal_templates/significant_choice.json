@@ -1,0 +1,12 @@
+{
+  "trigger": "significant_choice",
+  "template": "I made a significant choice today: {choice_text}. {reflection_content}",
+  "variables": {
+    "choice_text": "string",
+    "context": "string",
+    "consequences": "array",
+    "reflection_content": "string (LLM generated)"
+  },
+  "prompt_context": "The player made a significant choice: {choice_text} in the context of {context}. This choice had consequences: {consequences}. Reflect on the philosophical implications and what this reveals about the player's values."
+}
+

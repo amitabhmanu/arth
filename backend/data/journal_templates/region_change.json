@@ -1,0 +1,11 @@
+{
+  "trigger": "region_change",
+  "template": "I've arrived at {new_region_name}. {reflection_content}",
+  "variables": {
+    "old_region_name": "string",
+    "new_region_name": "string",
+    "reflection_content": "string (LLM generated)"
+  },
+  "prompt_context": "The player has traveled from {old_region_name} to {new_region_name}. Reflect on the journey, the change in environment, and what new insights this place might offer."
+}
+

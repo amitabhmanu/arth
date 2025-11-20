@@ -1,0 +1,47 @@
+{
+  "id": "ancient_libraries",
+  "name": "Ancient Libraries",
+  "description": "Vast repositories of knowledge where scholars from all traditions gather. Scrolls and texts from every philosophy line the shelves. Here, wisdom is preserved, debated, and passed down through generations.",
+  "philosophy": "virtue_ethics",
+  "mentor_id": "asha",
+  "culture": {
+    "values": ["knowledge", "wisdom", "preservation", "debate"],
+    "atmosphere": "scholarly",
+    "pace": "contemplative"
+  },
+  "visual_style": {
+    "primary_color": "#8B7355",
+    "secondary_color": "#A68B6F",
+    "accent_color": "#C4A882",
+    "mood": "reverent",
+    "themes": ["scrolls", "reading_rooms", "debate_halls", "archives"]
+  },
+  "locations": [
+    {
+      "id": "grand_library",
+      "name": "Grand Library",
+      "description": "The central library where the most important texts are kept. Scholars work in silence, surrounded by centuries of accumulated wisdom."
+    },
+    {
+      "id": "debate_chamber",
+      "name": "Debate Chamber",
+      "description": "A circular chamber where philosophical debates take place. The acoustics ensure every word is heard clearly."
+    },
+    {
+      "id": "archive_vaults",
+      "name": "Archive Vaults",
+      "description": "Deep underground vaults where rare and ancient texts are preserved. Access is restricted, and the air is cool and dry."
+    },
+    {
+      "id": "scholar_gardens",
+      "name": "Scholar Gardens",
+      "description": "Peaceful gardens where scholars take breaks from their studies. The paths are lined with quotes from great thinkers."
+    }
+  ],
+  "initial_state": {
+    "mood": "contemplative",
+    "scholar_attitude": "welcoming",
+    "knowledge_access": "open"
+  }
+}
+

@@ -1,0 +1,20 @@
+{
+  "location_id": "courtyard",
+  "events": [
+    {
+      "id": "courtyard_ceremony",
+      "trigger": {
+        "visit_count": 4,
+        "one_time": true
+      },
+      "title": "Ritual and Meaning",
+      "description": "A ceremony unfolds with perfect precision. You see how ritual creates meaning, how tradition connects the present to the past.",
+      "effects": {
+        "journal_entry": true,
+        "investigation_trigger": [],
+        "unlocks": ["ritual_participation"]
+      }
+    }
+  ]
+}
+

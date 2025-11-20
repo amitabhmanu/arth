@@ -1,0 +1,92 @@
+{
+  "crisis_id": "action_vs_acceptance",
+  "crisis_type": "value_conflict",
+  "title": "To Act or To Accept",
+  "description": "A situation requires action, but acceptance might be wiser. When do you fight, and when do you let go?",
+  "situation": "An injustice is happening that you have the power to stop, but it will require great personal cost and may not succeed. The situation is complex, and your intervention could make things worse. Some say you should accept what cannot be changed; others say you must act against injustice regardless of the cost.",
+  "conflicting_philosophies": [
+    {
+      "philosophy": "buddhism",
+      "mentor_id": "sage",
+      "position": "Accept what is. Fighting against the nature of things creates suffering. True peace comes from understanding and acceptance, not resistance.",
+      "reasoning": "Attachment to outcomes and resistance to reality creates suffering. The situation may be part of a larger pattern that will resolve itself. Acting from a place of non-attachment, if you act at all, is different from acting from desire to control outcomes."
+    },
+    {
+      "philosophy": "existentialism",
+      "mentor_id": "kenji",
+      "position": "You must act. Inaction in the face of injustice is itself a choice, and one that denies your freedom and responsibility.",
+      "reasoning": "Authentic existence requires taking responsibility. You cannot control outcomes, but you can choose your response. Not acting is still a choice, and one that may be inauthentic. True freedom means acting according to your values, regardless of success."
+    }
+  ],
+  "valid_resolutions": [
+    {
+      "approach": "integrative",
+      "description": "Act with acceptance - take action but without attachment to outcomes, doing what's right regardless of success",
+      "synthesis_quality": "high",
+      "evaluation_criteria": "Balances action with acceptance, acts from values without attachment to results"
+    },
+    {
+      "approach": "prioritize_acceptance",
+      "description": "Accept the situation, focus on what you can control (your response, your inner state)",
+      "synthesis_quality": "medium",
+      "evaluation_criteria": "Shows wisdom in acceptance but may fail to act when action is needed"
+    },
+    {
+      "approach": "prioritize_action",
+      "description": "Take action against the injustice, accept the cost and uncertainty",
+      "synthesis_quality": "medium",
+      "evaluation_criteria": "Shows courage and responsibility but may act from attachment to outcomes"
+    }
+  ],
+  "trigger_conditions": {
+    "relationship_levels": {
+      "sage": ">= 3",
+      "kenji": ">= 3"
+    },
+    "choices_made": ">= 18",
+    "philosophical_alignment": {
+      "buddhism": ">= 30",
+      "existentialism": ">= 30"
+    },
+    "world_state": {
+      "injustice_present": true
+    }
+  },
+  "outcomes": {
+    "integrative": {
+      "relationship_impact": {
+        "sage": {"understanding": 6, "trust": 6},
+        "kenji": {"understanding": 6, "trust": 6}
+      },
+      "philosophical_impact": {
+        "buddhism": 4,
+        "existentialism": 4
+      },
+      "world_state_impact": {
+        "action_taken_with_wisdom": true,
+        "inner_peace_maintained": true
+      }
+    },
+    "prioritize_acceptance": {
+      "relationship_impact": {
+        "sage": {"understanding": 8, "trust": 7},
+        "kenji": {"understanding": -3, "trust": -4}
+      },
+      "philosophical_impact": {
+        "buddhism": 6,
+        "existentialism": -4
+      }
+    },
+    "prioritize_action": {
+      "relationship_impact": {
+        "sage": {"understanding": -3, "trust": -4},
+        "kenji": {"understanding": 8, "trust": 7}
+      },
+      "philosophical_impact": {
+        "buddhism": -4,
+        "existentialism": 6
+      }
+    }
+  }
+}
+

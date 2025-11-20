@@ -1,0 +1,47 @@
+{
+  "id": "mountain_monasteries",
+  "name": "Mountain Monasteries",
+  "description": "Ancient Buddhist temples nestled in misty peaks, where monks seek enlightenment through meditation and contemplation. The air is thin, the silence profound, and every stone path leads to deeper understanding.",
+  "philosophy": "buddhism",
+  "mentor_id": "kenji",
+  "culture": {
+    "values": ["meditation", "impermanence", "compassion", "mindfulness"],
+    "atmosphere": "serene",
+    "pace": "contemplative"
+  },
+  "visual_style": {
+    "primary_color": "#8B7355",
+    "secondary_color": "#D4C5B9",
+    "accent_color": "#F5E6D3",
+    "mood": "peaceful",
+    "themes": ["mountains", "temples", "mist", "stone paths"]
+  },
+  "locations": [
+    {
+      "id": "temple_garden",
+      "name": "Temple Garden",
+      "description": "A carefully tended garden where monks practice walking meditation. Cherry blossoms fall gently, and the sound of a distant bell marks the passage of time."
+    },
+    {
+      "id": "meditation_hall",
+      "name": "Meditation Hall",
+      "description": "A vast, silent hall where practitioners sit in contemplation. The air is still, and the only movement is the slow rise and fall of breath."
+    },
+    {
+      "id": "library",
+      "name": "Ancient Library",
+      "description": "Shelves of ancient texts line the walls. Scrolls of wisdom accumulated over centuries, each containing a fragment of understanding."
+    },
+    {
+      "id": "mountain_path",
+      "name": "Mountain Path",
+      "description": "A winding path that leads higher into the mountains. Each step is deliberate, each breath a reminder of the journey."
+    }
+  ],
+  "initial_state": {
+    "mood": "peaceful",
+    "temple_attitude": "neutral",
+    "visitor_welcome": true
+  }
+}
+

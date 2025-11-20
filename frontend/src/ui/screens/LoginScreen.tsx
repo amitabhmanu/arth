@@ -73,6 +73,7 @@ export function LoginScreen() {
           <Input
             label="Username or Email"
             type="text"
+            name="username"
             value={username}
             onChange={(e) => setUsername(e.target.value)}
             required
@@ -82,6 +83,7 @@ export function LoginScreen() {
           <Input
             label="Password"
             type="password"
+            name="password"
             value={password}
             onChange={(e) => setPassword(e.target.value)}
             required

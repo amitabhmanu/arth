@@ -1,0 +1,20 @@
+{
+  "location_id": "mountain_path",
+  "events": [
+    {
+      "id": "mountain_path_insight",
+      "trigger": {
+        "visit_count": 7,
+        "one_time": true
+      },
+      "title": "The Path Reveals Itself",
+      "description": "Walking the mountain path, you realize that the journey itself is the destination. Each step is complete in itself.",
+      "effects": {
+        "journal_entry": true,
+        "investigation_trigger": [],
+        "unlocks": ["mountain_path_questline"]
+      }
+    }
+  ]
+}
+

@@ -1,5 +1,5 @@
 import { apiClient } from './client';
-import type { DialogueResponse } from '@/types/dialogue';
+import type { DialogueResponse, InteractionRequest, ConceptExplanation, IntentParseResult, DialogueOption } from '@/types/dialogue';
 
 export type StartDialogueRequest = {
   session_id: string;
@@ -69,6 +69,31 @@ export const dialogueApi = {
       '/dialogue/more-options',
       request
     );
+    return response.data;
+  },
+
+  async initiateInteraction(request: InteractionRequest): Promise<DialogueResponse> {
+    const response = await apiClient.instance.post<DialogueResponse>('/dialogue/initiate', request);
+    return response.data;
+  },
+
+  async explainConcept(request: {
+    session_id: string;
+    mentor_id: string;
+    concept: string;
+    complexity_level?: 'beginner' | 'intermediate' | 'advanced';
+    sequence_number?: number;
+  }): Promise<ConceptExplanation> {
+    const response = await apiClient.instance.post<ConceptExplanation>('/dialogue/explain-concept', request);
+    return response.data;
+  },
+
+  async parseIntent(request: {
+    session_id: string;
+    mentor_id: string;
+    player_input: string;
+  }): Promise<IntentParseResult> {
+    const response = await apiClient.instance.post<IntentParseResult>('/dialogue/parse-intent', request);
     return response.data;
   },
 };

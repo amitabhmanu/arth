@@ -1,0 +1,20 @@
+{
+  "location_id": "crossroads",
+  "events": [
+    {
+      "id": "crossroads_choice",
+      "trigger": {
+        "visit_count": 5,
+        "one_time": true
+      },
+      "title": "The Moment of Decision",
+      "description": "At the crossroads, every direction is equally valid and equally uncertain. You realize that meaning comes not from the path, but from walking it authentically.",
+      "effects": {
+        "journal_entry": true,
+        "investigation_trigger": [],
+        "unlocks": ["authentic_choice_questline"]
+      }
+    }
+  ]
+}
+

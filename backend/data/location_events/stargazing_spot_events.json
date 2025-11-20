@@ -1,0 +1,20 @@
+{
+  "location_id": "stargazing_spot",
+  "events": [
+    {
+      "id": "stargazing_revelation",
+      "trigger": {
+        "visit_count": 2,
+        "one_time": true
+      },
+      "title": "Under the Infinite Sky",
+      "description": "Lying beneath the stars, you feel both insignificant and free. The universe doesn't care about your choices, but that makes them all the more yours.",
+      "effects": {
+        "journal_entry": true,
+        "investigation_trigger": ["absurdity_paradox"],
+        "unlocks": []
+      }
+    }
+  ]
+}
+

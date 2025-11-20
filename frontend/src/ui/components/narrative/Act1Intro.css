@@ -1,0 +1,130 @@
+.act1-intro {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 2rem;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.act1-intro-content {
+  max-width: 800px;
+  width: 100%;
+  background: white;
+  border-radius: 12px;
+  padding: 3rem;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+}
+
+.act1-intro-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #1a202c;
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+.act1-intro-description {
+  font-size: 1.125rem;
+  color: #4a5568;
+  text-align: center;
+  margin-bottom: 3rem;
+  line-height: 1.6;
+}
+
+.act1-intro-triggers {
+  margin-bottom: 2rem;
+}
+
+.act1-intro-subtitle {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #2d3748;
+  margin-bottom: 0.5rem;
+}
+
+.act1-intro-prompt {
+  font-size: 1rem;
+  color: #718096;
+  margin-bottom: 1.5rem;
+}
+
+.trigger-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.trigger-card {
+  border: 2px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 1.5rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  background: #f7fafc;
+}
+
+.trigger-card:hover {
+  border-color: #667eea;
+  background: #edf2f7;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(102, 126, 234, 0.15);
+}
+
+.trigger-card.selected {
+  border-color: #667eea;
+  background: #eef2ff;
+  box-shadow: 0 4px 12px rgba(102, 126, 234, 0.2);
+}
+
+.trigger-card:focus {
+  outline: 2px solid #667eea;
+  outline-offset: 2px;
+}
+
+.trigger-name {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #2d3748;
+  margin-bottom: 0.5rem;
+}
+
+.trigger-description {
+  font-size: 1rem;
+  color: #4a5568;
+  line-height: 1.5;
+}
+
+.trigger-details {
+  margin-top: 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid #cbd5e0;
+}
+
+.trigger-prompt {
+  font-size: 0.95rem;
+  color: #2d3748;
+  font-style: italic;
+  line-height: 1.6;
+}
+
+.act1-intro-actions {
+  display: flex;
+  justify-content: center;
+  margin-top: 2rem;
+}
+
+@media (max-width: 768px) {
+  .act1-intro {
+    padding: 1rem;
+  }
+
+  .act1-intro-content {
+    padding: 2rem 1.5rem;
+  }
+
+  .act1-intro-title {
+    font-size: 2rem;
+  }
+}
+

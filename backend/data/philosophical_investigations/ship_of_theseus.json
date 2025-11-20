@@ -1,0 +1,90 @@
+{
+  "investigation_id": "ship_of_theseus",
+  "title": "The Ship of Theseus",
+  "category": "identity",
+  "challenge_type": "paradox",
+  "description": "A classic paradox about identity and continuity over time",
+  "discovery_trigger": {
+    "region": "coastal_cities",
+    "observation_keywords": ["boat", "repair", "craftsperson", "plank", "ship"],
+    "relationship_level": ">= 1",
+    "prerequisite_investigations": [],
+    "location_id": null,
+    "min_visit_count": null
+  },
+  "stages": [
+    {
+      "stage": 1,
+      "situation": "You notice a craftsperson carefully replacing planks on an old boat, one by one. They work with reverence, as if each replacement matters deeply. 'This was my parent's boat,' they explain. 'Every plank has been replaced over the years, but it's still their boat to me. Or is it?'",
+      "questions": [
+        "Is it still the same boat?",
+        "What makes something 'itself'?",
+        "At what point does it become a different boat?",
+        "If someone collected all the old planks and rebuilt the original, which would be the 'real' boat?"
+      ],
+      "mentor_perspectives": {
+        "kenji": "The boat was never permanent. It was always changing, moment to moment. The question itself assumes something that doesn't exist—a fixed identity. What you call 'the boat' is a pattern, not a thing.",
+        "marcus": "What matters is the boat's purpose and function, not its material composition. The craftsperson's relationship to it—their memory, their care—that is what makes it 'their parent's boat.' The material is indifferent.",
+        "sage": "The boat is what you make of it—your perception creates it. If the craftsperson sees it as their parent's boat, then it is. There is no 'real' boat beyond our meaning-making.",
+        "lin": "The boat's identity comes from its place in relationships—between parent and child, between past and present. It is the continuity of care and memory that makes it the same boat.",
+        "naima": "The boat flows like water. It changes yet remains. Trying to pin down its identity is like trying to hold a river. The question itself misses the point—it simply is, in its changing form.",
+        "asha": "The boat's identity comes from its story and the virtues it represents—loyalty, memory, continuity. These qualities persist even as the material changes.",
+        "kofi": "The boat exists in community—in the relationship between craftsperson and parent, in the shared memory. Its identity is not in the planks but in the connection."
+      },
+      "unlocks_next": "stage_2"
+    },
+    {
+      "stage": 2,
+      "situation": "The craftsperson shows you a pile of old planks. 'Someone offered to buy the original boat,' they say, 'but most of it is new now. They want to rebuild it from these old pieces. Would that be more 'real'? Or less?'",
+      "questions": [
+        "Which boat would be the 'real' one?",
+        "Can two things be the same thing?",
+        "What does this say about your own identity?",
+        "You've changed significantly—are you still you?"
+      ],
+      "mentor_perspectives": {
+        "kenji": "Both are real. Both are unreal. The distinction is empty. See through the question to what lies beyond—the impermanence of all things.",
+        "marcus": "Neither is more 'real.' Both are boats. The question of which is 'the' boat is a judgment that causes suffering. Accept both as they are.",
+        "sage": "The 'real' boat is the one you choose to invest with meaning. There is no objective answer—only your authentic choice to create meaning.",
+        "lin": "The boat with the craftsperson's care and memory is the true boat. The rebuilt one would be a replica, lacking the relationship that gives it identity.",
+        "naima": "Both are the boat, in different moments. The question assumes separation where there is only flow. They are the same river, different currents.",
+        "asha": "The boat that continues the story and maintains the relationship is the real one. Identity is in the narrative, not the material.",
+        "kofi": "The boat is in the relationship, not the planks. The craftsperson's boat is real because of the connection it maintains. The rebuilt one would be separate."
+      },
+      "unlocks_next": "stage_3"
+    },
+    {
+      "stage": 3,
+      "situation": "You realize you've been thinking about this for days. The craftsperson has moved on, but the question lingers. You look at your own hands—they've changed. Your thoughts have changed. Your experiences have changed you. Are you still the same person who first encountered this question?",
+      "questions": [
+        "How does this paradox relate to your own identity?",
+        "What makes you 'you'?",
+        "If you change completely, are you still yourself?",
+        "What persists through change?"
+      ],
+      "mentor_perspectives": {
+        "kenji": "You were never a fixed self. The question reveals the illusion. See the emptiness—there is no 'you' to be the same or different.",
+        "marcus": "What persists is your capacity for virtue, your ability to choose well. The material changes, but your character—if you cultivate it—can remain constant.",
+        "sage": "You are what you choose to be, moment by moment. The question of 'same' or 'different' is less important than whether you're choosing authentically.",
+        "lin": "Your identity comes from your relationships and your role in the community. These persist even as you change, giving you continuity.",
+        "naima": "You flow like the boat. You change yet remain. The question itself is the problem—you simply are, in your changing form.",
+        "asha": "What persists is your capacity for virtue and the story of your character. These give you identity through change.",
+        "kofi": "You exist in relationship. Your identity is in your connections to others, to your community. These persist through change."
+      },
+      "completes_investigation": true
+    }
+  ],
+  "reflection_prompts": [
+    "How does this relate to your own identity?",
+    "You've changed significantly—are you still you?",
+    "What makes something 'itself'?",
+    "What persists through change in your life?"
+  ],
+  "synthesis_connections": ["paradox_of_identity"],
+  "philosophical_impact": {
+    "identity": 10,
+    "metaphysics": 8,
+    "continuity": 12
+  }
+}
+

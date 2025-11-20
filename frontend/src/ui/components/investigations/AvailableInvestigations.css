@@ -1,0 +1,110 @@
+.available-investigations {
+  margin-top: 2rem;
+  padding-top: 2rem;
+  border-top: 2px solid var(--color-border, #e5e7eb);
+}
+
+.available-investigations-title {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--color-text-primary, #111827);
+  margin-bottom: 0.5rem;
+}
+
+.available-investigations-description {
+  color: var(--color-text-secondary, #6b7280);
+  margin-bottom: 1.5rem;
+}
+
+.available-investigations-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 1.5rem;
+}
+
+.available-investigation-card {
+  padding: 1.5rem;
+  background: white;
+  border-radius: 8px;
+  border: 1px solid var(--color-border, #e5e7eb);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  transition: box-shadow 0.2s;
+}
+
+.available-investigation-card:hover {
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.available-investigation-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--color-text-primary, #111827);
+  margin-bottom: 0.5rem;
+}
+
+.available-investigation-description {
+  color: var(--color-text-secondary, #6b7280);
+  margin-bottom: 1rem;
+  font-size: 0.875rem;
+}
+
+.available-investigation-meta {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.available-investigation-category,
+.available-investigation-type {
+  padding: 0.25rem 0.75rem;
+  border-radius: 4px;
+  font-size: 0.75rem;
+  font-weight: 500;
+}
+
+.available-investigation-category {
+  background: var(--color-primary-light, #dbeafe);
+  color: var(--color-primary, #2563eb);
+}
+
+.available-investigation-type {
+  background: var(--color-secondary-light, #f3f4f6);
+  color: var(--color-text-secondary, #6b7280);
+}
+
+.available-investigation-hint {
+  padding: 0.75rem;
+  background: var(--color-info-light, #dbeafe);
+  border-left: 3px solid var(--color-info, #2563eb);
+  border-radius: 4px;
+  margin-bottom: 1rem;
+  font-size: 0.875rem;
+  color: var(--color-text-secondary, #6b7280);
+}
+
+.available-investigation-hint strong {
+  color: var(--color-text-primary, #111827);
+}
+
+.available-investigation-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.available-investigations-loading {
+  text-align: center;
+  padding: 2rem;
+  color: var(--color-text-secondary, #6b7280);
+}
+
+@media (max-width: 768px) {
+  .available-investigations-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .available-investigation-actions {
+    flex-direction: column;
+  }
+}
+

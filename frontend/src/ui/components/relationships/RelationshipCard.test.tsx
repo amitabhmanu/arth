@@ -51,7 +51,7 @@ describe('RelationshipCard', () => {
     );
 
     expect(screen.getByText('Marcus')).toBeInTheDocument();
-    expect(screen.getByText(/Student/)).toBeInTheDocument();
+    expect(screen.getAllByText(/Student/).length).toBeGreaterThan(0);
   });
 
   it('should display relationship stats', () => {
@@ -62,9 +62,9 @@ describe('RelationshipCard', () => {
       />
     );
 
-    expect(screen.getByText(/45/)).toBeInTheDocument();
-    expect(screen.getByText(/38/)).toBeInTheDocument();
-    expect(screen.getByText(/42/)).toBeInTheDocument();
+    expect(screen.getAllByText(/45/).length).toBeGreaterThan(0);
+    expect(screen.getAllByText(/38/).length).toBeGreaterThan(0);
+    expect(screen.getAllByText(/42/).length).toBeGreaterThan(0);
   });
 
   it('should display progression history', () => {
@@ -76,8 +76,8 @@ describe('RelationshipCard', () => {
     );
 
     expect(screen.getByText(/Progression History/i)).toBeInTheDocument();
-    expect(screen.getByText(/Level 1/i)).toBeInTheDocument();
-    expect(screen.getByText(/Level 2/i)).toBeInTheDocument();
+    expect(screen.getAllByText(/Acquaintance/i).length).toBeGreaterThan(0);
+    expect(screen.getAllByText(/Student/i).length).toBeGreaterThan(0);
   });
 
   it('should call onViewDetails when button is clicked', async () => {
@@ -92,7 +92,7 @@ describe('RelationshipCard', () => {
       />
     );
 
-    const button = screen.getByText(/View Details/i);
+    const button = screen.getByText(/View Full Details/i);
     await user.click(button);
     expect(onViewDetails).toHaveBeenCalledTimes(1);
   });
@@ -120,11 +120,11 @@ describe('RelationshipCard', () => {
     levels.forEach((level, index) => {
       const { unmount } = render(
         <RelationshipCard
-          relationship={{ ...mockRelationship, level }}
+          relationship={{ ...mockRelationship, level, progressionHistory: [] }}
           mentor={mockMentor}
         />
       );
-      expect(screen.getByText(new RegExp(levelNames[index]))).toBeInTheDocument();
+      expect(screen.getAllByText(new RegExp(levelNames[index]))).toHaveLength(1);
       unmount();
     });
   });

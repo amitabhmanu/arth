@@ -1,0 +1,237 @@
+{
+  "ancient_libraries": {
+    "questline_1": {
+      "name": "The Preservation of Wisdom",
+      "description": "Help preserve and organize knowledge in the ancient libraries",
+      "relationship_level_required": 2,
+      "region_access_required": "ancient_libraries",
+      "beats": [
+        {
+          "id": "libraries_preservation_1",
+          "sequence": 1,
+          "context": "preservation_intro",
+          "location": "grand_library",
+          "mentor_message_template": "These texts contain wisdom from countless generations. But wisdom that is not shared is wisdom lost. How do we preserve while also making accessible?",
+          "relationship_impact": {
+            "understanding_delta": 6,
+            "trust_delta": 4,
+            "impact_delta": 5
+          },
+          "unlocks_next": "libraries_preservation_2"
+        },
+        {
+          "id": "libraries_preservation_2",
+          "sequence": 2,
+          "context": "preservation_deep",
+          "location": "archive_vaults",
+          "requires_choice": "libraries_preservation_1",
+          "mentor_message_template": "Some knowledge is rare, some is dangerous. How do we decide what to preserve and what to let fade?",
+          "relationship_impact": {
+            "understanding_delta": 8,
+            "trust_delta": 6,
+            "impact_delta": 7
+          }
+        }
+      ]
+    },
+    "questline_2": {
+      "name": "The Great Debate",
+      "description": "Participate in a philosophical debate that spans traditions",
+      "relationship_level_required": 3,
+      "region_access_required": "ancient_libraries",
+      "beats": [
+        {
+          "id": "libraries_debate_1",
+          "sequence": 1,
+          "context": "debate_preparation",
+          "location": "debate_chamber",
+          "mentor_message_template": "A great debate is coming. Scholars from all traditions will gather. What will you contribute?",
+          "relationship_impact": {
+            "understanding_delta": 7,
+            "trust_delta": 5,
+            "impact_delta": 6
+          }
+        }
+      ]
+    }
+  },
+  "desert_communities": {
+    "questline_1": {
+      "name": "The Water Sharing",
+      "description": "Learn about community through the sharing of resources",
+      "relationship_level_required": 2,
+      "region_access_required": "desert_communities",
+      "beats": [
+        {
+          "id": "desert_water_1",
+          "sequence": 1,
+          "context": "water_sharing_intro",
+          "location": "central_oasis",
+          "mentor_message_template": "In the desert, water is life. But here, no one hoards. We share because we understand: I am because we are.",
+          "relationship_impact": {
+            "understanding_delta": 6,
+            "trust_delta": 5,
+            "impact_delta": 6
+          },
+          "unlocks_next": "desert_water_2"
+        },
+        {
+          "id": "desert_water_2",
+          "sequence": 2,
+          "context": "water_sharing_deep",
+          "location": "communal_gardens",
+          "requires_choice": "desert_water_1",
+          "mentor_message_template": "When one person flourishes, we all flourish. When one suffers, we all suffer. This is not theory. This is how we live.",
+          "relationship_impact": {
+            "understanding_delta": 9,
+            "trust_delta": 7,
+            "impact_delta": 8
+          }
+        }
+      ]
+    },
+    "questline_2": {
+      "name": "The Story Circle",
+      "description": "Participate in the community's storytelling tradition",
+      "relationship_level_required": 3,
+      "region_access_required": "desert_communities",
+      "beats": [
+        {
+          "id": "desert_story_1",
+          "sequence": 1,
+          "context": "storytelling_intro",
+          "location": "storytelling_circle",
+          "mentor_message_template": "Stories connect us. They show us who we are, who we were, and who we might become. What story will you share?",
+          "relationship_impact": {
+            "understanding_delta": 7,
+            "trust_delta": 6,
+            "impact_delta": 7
+          }
+        }
+      ]
+    }
+  },
+  "forest_sanctuaries": {
+    "questline_1": {
+      "name": "The Natural Path",
+      "description": "Learn to follow the natural flow in the forest",
+      "relationship_level_required": 2,
+      "region_access_required": "forest_sanctuaries",
+      "beats": [
+        {
+          "id": "forest_path_1",
+          "sequence": 1,
+          "context": "natural_path_intro",
+          "location": "meditation_clearing",
+          "mentor_message_template": "The path through the forest was not made by forcing. It emerged naturally, following the contours of the land. Can you see how to follow it?",
+          "relationship_impact": {
+            "understanding_delta": 6,
+            "trust_delta": 4,
+            "impact_delta": 5
+          },
+          "unlocks_next": "forest_path_2"
+        },
+        {
+          "id": "forest_path_2",
+          "sequence": 2,
+          "context": "natural_path_deep",
+          "location": "flowing_stream",
+          "requires_choice": "forest_path_1",
+          "mentor_message_template": "Watch the stream. It does not force its way. It simply flows. When you resist, you create suffering. When you flow, you find the way.",
+          "relationship_impact": {
+            "understanding_delta": 9,
+            "trust_delta": 6,
+            "impact_delta": 8
+          }
+        }
+      ]
+    },
+    "questline_2": {
+      "name": "The Seasonal Garden",
+      "description": "Tend a garden that teaches about natural cycles",
+      "relationship_level_required": 3,
+      "region_access_required": "forest_sanctuaries",
+      "beats": [
+        {
+          "id": "forest_garden_1",
+          "sequence": 1,
+          "context": "seasonal_garden_intro",
+          "location": "seasonal_garden",
+          "mentor_message_template": "The garden teaches us about cycles. Growth, decay, renewal. Nothing is forced. Everything follows its nature.",
+          "relationship_impact": {
+            "understanding_delta": 7,
+            "trust_delta": 5,
+            "impact_delta": 6
+          }
+        }
+      ]
+    }
+  },
+  "coastal_cities": {
+    "questline_1": {
+      "name": "The Harbor Protocol",
+      "description": "Learn about order and duty in the coastal cities",
+      "relationship_level_required": 2,
+      "region_access_required": "coastal_cities",
+      "beats": [
+        {
+          "id": "coastal_harbor_1",
+          "sequence": 1,
+          "context": "harbor_protocol_intro",
+          "location": "harbor",
+          "mentor_message_template": "The harbor runs smoothly because everyone knows their role and fulfills their duty. Order emerges from proper relationships.",
+          "relationship_impact": {
+            "understanding_delta": 6,
+            "trust_delta": 4,
+            "impact_delta": 5
+          }
+        }
+      ]
+    }
+  },
+  "mountain_monasteries": {
+    "questline_1": {
+      "name": "The Mountain Path",
+      "description": "Continue the journey of impermanence in the mountains",
+      "relationship_level_required": 2,
+      "region_access_required": "mountain_monasteries",
+      "beats": [
+        {
+          "id": "mountain_path_1",
+          "sequence": 1,
+          "context": "mountain_path_intro",
+          "location": "meditation_cave",
+          "mentor_message_template": "The mountain has been here for eons. Yet it too will change. Everything is impermanent. Even this.",
+          "relationship_impact": {
+            "understanding_delta": 6,
+            "trust_delta": 4,
+            "impact_delta": 5
+          }
+        }
+      ]
+    }
+  },
+  "open_grasslands": {
+    "questline_1": {
+      "name": "The Open Horizon",
+      "description": "Explore freedom and responsibility in the grasslands",
+      "relationship_level_required": 2,
+      "region_access_required": "open_grasslands",
+      "beats": [
+        {
+          "id": "grasslands_horizon_1",
+          "sequence": 1,
+          "context": "open_horizon_intro",
+          "location": "artists_camp",
+          "mentor_message_template": "The horizon stretches endlessly. You are free. But with freedom comes responsibility. What will you create?",
+          "relationship_impact": {
+            "understanding_delta": 6,
+            "trust_delta": 4,
+            "impact_delta": 5
+          }
+        }
+      ]
+    }
+  }
+}
+

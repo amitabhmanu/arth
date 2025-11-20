@@ -241,9 +241,9 @@ describe('RelationshipTracker', () => {
     });
 
     it('should track multiple level progressions', () => {
-      tracker.updateRelationship('marcus', 20, 20, 20); // Level 1
-      tracker.updateRelationship('marcus', 10, 10, 10); // Level 2
-      tracker.updateRelationship('marcus', 20, 20, 20); // Level 3
+      tracker.updateRelationship('marcus', 20, 20, 20); // Level 1 (avg = 20)
+      tracker.updateRelationship('marcus', 10, 10, 10); // Level 2 (avg = 30, >= 26)
+      tracker.updateRelationship('marcus', 25, 25, 25); // Level 3 (avg = 55, >= 51)
       
       const relationship = tracker.getRelationship('marcus');
       expect(relationship?.progressionHistory).toHaveLength(3);

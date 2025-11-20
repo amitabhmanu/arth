@@ -1,0 +1,50 @@
+{
+  "location_id": "philosophy_library",
+  "events": [
+    {
+      "id": "ancient_text_discovery",
+      "trigger": "visit",
+      "title": "Ancient Text Discovery",
+      "description": "You discover a rare philosophical text that challenges your understanding. The ideas within seem to resonate with something deeper.",
+      "choices": [
+        {
+          "text": "Study the text carefully",
+          "impact": {
+            "understanding": 5,
+            "insight": true
+          }
+        },
+        {
+          "text": "Share it with a mentor",
+          "impact": {
+            "understanding": 3,
+            "relationship": {
+              "alexios": 2
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "scholarly_conversation",
+      "trigger": "visit",
+      "title": "Scholarly Conversation",
+      "description": "A fellow scholar approaches you with a question about a philosophical problem. The discussion deepens your understanding.",
+      "choices": [
+        {
+          "text": "Engage in the discussion",
+          "impact": {
+            "understanding": 4
+          }
+        },
+        {
+          "text": "Listen and observe",
+          "impact": {
+            "understanding": 2
+          }
+        }
+      ]
+    }
+  ]
+}
+

@@ -376,13 +376,13 @@ class TestRelationshipService:
             assert relationship.progression_history[1]["trigger"] == "dialogue"
             assert "timestamp" in relationship.progression_history[1]
         
-        # Progress to level 3
+        # Progress to level 3 (average 51, which is >= 51)
         relationship = await relationship_service.update_relationship(
             session_id=mock_session_id,
             mentor_id=mock_mentor_id,
-            understanding_delta=20,
-            trust_delta=20,
-            impact_delta=20,
+            understanding_delta=21,
+            trust_delta=21,
+            impact_delta=21,
             trigger="questline"
         )
         assert len(relationship.progression_history) == 3

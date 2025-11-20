@@ -1,0 +1,126 @@
+.world-state-view {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.world-state-view__section {
+  background: white;
+  border-radius: 8px;
+  padding: 1.5rem;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.world-state-view__title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #1A202C;
+  margin: 0 0 1rem 0;
+}
+
+.world-state-view__empty {
+  color: #718096;
+  margin: 0;
+  padding: 1rem 0;
+}
+
+.world-state-view__empty .text-center {
+  text-align: center;
+}
+
+.world-state-view__state-entries {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.world-state-view__state-entry {
+  border-left: 3px solid #4A90A4;
+  padding-left: 1rem;
+}
+
+.world-state-view__region-name {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #1A202C;
+  margin: 0 0 0.5rem 0;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  text-transform: capitalize;
+}
+
+.world-state-view__state-details {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.world-state-view__state-item {
+  display: flex;
+  gap: 0.5rem;
+  font-size: 0.875rem;
+}
+
+.world-state-view__state-key {
+  font-weight: 500;
+  color: #4A5568;
+}
+
+.world-state-view__state-value {
+  color: #718096;
+}
+
+.world-state-view__consequence-queue {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.world-state-view__consequence {
+  background: #FEF3C7;
+  border-left: 4px solid #F59E0B;
+  border-radius: 4px;
+  padding: 1rem;
+}
+
+.world-state-view__consequence-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.5rem;
+}
+
+.world-state-view__consequence-type {
+  font-weight: 600;
+  color: #92400E;
+  text-transform: capitalize;
+}
+
+.world-state-view__consequence-scheduled {
+  font-size: 0.75rem;
+  color: #78350F;
+}
+
+.world-state-view__consequence-effects {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.world-state-view__consequence-effect {
+  display: flex;
+  gap: 0.5rem;
+  font-size: 0.875rem;
+  color: #78350F;
+}
+
+.world-state-view__consequence-region {
+  font-weight: 500;
+  text-transform: capitalize;
+}
+
+.world-state-view__consequence-changes {
+  color: #92400E;
+}
+

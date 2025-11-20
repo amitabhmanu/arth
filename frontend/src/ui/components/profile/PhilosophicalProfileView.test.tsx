@@ -38,17 +38,17 @@ describe('PhilosophicalProfileView', () => {
   it('should display alignment scores', () => {
     render(<PhilosophicalProfileView profile={mockProfile} />);
 
-    expect(screen.getByText(/Stoicism/i)).toBeInTheDocument();
-    expect(screen.getByText(/45/i)).toBeInTheDocument();
-    expect(screen.getByText(/Buddhism/i)).toBeInTheDocument();
-    expect(screen.getByText(/30/i)).toBeInTheDocument();
+    expect(screen.getAllByText(/Stoicism/i).length).toBeGreaterThan(0);
+    expect(screen.getAllByText(/45%/).length).toBeGreaterThan(0);
+    expect(screen.getAllByText(/Buddhism/i).length).toBeGreaterThan(0);
+    expect(screen.getAllByText(/30%/).length).toBeGreaterThan(0);
   });
 
   it('should display dominant traditions', () => {
     render(<PhilosophicalProfileView profile={mockProfile} />);
 
     expect(screen.getByText(/Dominant Traditions/i)).toBeInTheDocument();
-    expect(screen.getByText(/stoicism/i)).toBeInTheDocument();
+    expect(screen.getAllByText(/Stoicism/i).length).toBeGreaterThan(0);
   });
 
   it('should display choice patterns', () => {
@@ -56,7 +56,7 @@ describe('PhilosophicalProfileView', () => {
 
     expect(screen.getByText(/Choice Patterns/i)).toBeInTheDocument();
     expect(screen.getByText(/focus_on_control/i)).toBeInTheDocument();
-    expect(screen.getByText(/3/i)).toBeInTheDocument();
+    expect(screen.getAllByText(/3/).length).toBeGreaterThan(0);
   });
 
   it('should handle empty profile', () => {

@@ -1,0 +1,63 @@
+{
+  "transition": {
+    "id": "act1_to_act2",
+    "name": "The Threshold",
+    "description": "The transition from Act I (The Disruption) to Act II (The Journey)",
+    "completion_requirements": {
+      "min_mentors_met": 3,
+      "min_relationship_level": 2,
+      "min_dialogue_exchanges": 15,
+      "journey_choice_completed": true,
+      "first_synthesis_crisis_resolved": false
+    },
+    "transition_narrative": {
+      "intro": "You've been walking this path for some time now. The initial disruption has settled, not because it's resolved, but because you've learned to carry it differently.",
+      "reflection": "You've met teachers, faced choices, and begun to understand that the questions you're asking have no simple answers. But you're no longer the person who first asked them.",
+      "transition_moment": "A new horizon opens before you. The journey deepens. Act I closes, and Act II begins.",
+      "outro": "The real work begins now. You've learned to ask questions. Now you must learn to live with the answers—or the lack of them."
+    },
+    "game_state_updates": {
+      "act1": {
+        "completed": true,
+        "completion_date": "current_date",
+        "mentors_met": "list_of_mentor_ids",
+        "relationships_formed": "summary",
+        "choices_made": "count",
+        "philosophical_profile": "current_profile"
+      },
+      "act2": {
+        "begun": true,
+        "start_date": "current_date",
+        "unlocked_regions": ["all_existing_regions"],
+        "unlocked_features": [
+          "regional_questlines",
+          "cross_region_narrative",
+          "advanced_synthesis_crises",
+          "legacy_system",
+          "creation_system"
+        ]
+      }
+    },
+    "celebration": {
+      "title": "Act I Complete",
+      "message": "You've completed The Disruption. Your journey into deeper understanding begins now.",
+      "achievements": [
+        "Met your first mentors",
+        "Began your philosophical journey",
+        "Faced your first choices",
+        "Started to understand yourself"
+      ]
+    },
+    "unlocks": {
+      "regions": "All regions now accessible",
+      "mentors": "All 7 core mentors available",
+      "systems": [
+        "Legacy tracking begins",
+        "Creation system available",
+        "Advanced questlines unlock",
+        "NPC interactions enabled"
+      ]
+    }
+  }
+}
+

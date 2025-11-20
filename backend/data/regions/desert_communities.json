@@ -1,0 +1,47 @@
+{
+  "id": "desert_communities",
+  "name": "Desert Communities",
+  "description": "Oases in the vast desert where communities thrive through mutual support. Water is shared, stories are told around fires, and everyone's well-being is everyone's responsibility. Here, the philosophy of Ubuntu comes alive.",
+  "philosophy": "ubuntu",
+  "mentor_id": "kofi",
+  "culture": {
+    "values": ["community", "sharing", "interdependence", "storytelling"],
+    "atmosphere": "communal",
+    "pace": "relaxed"
+  },
+  "visual_style": {
+    "primary_color": "#D4A574",
+    "secondary_color": "#E8C19A",
+    "accent_color": "#F5D9B8",
+    "mood": "warm",
+    "themes": ["oases", "communal_fires", "shared_spaces", "storytelling_circles"]
+  },
+  "locations": [
+    {
+      "id": "central_oasis",
+      "name": "Central Oasis",
+      "description": "The heart of the community, where the main water source flows. People gather here to share news, resources, and support."
+    },
+    {
+      "id": "storytelling_circle",
+      "name": "Storytelling Circle",
+      "description": "A circle of stones around a fire pit where stories are told. The oldest members share wisdom through narrative."
+    },
+    {
+      "id": "communal_gardens",
+      "name": "Communal Gardens",
+      "description": "Gardens tended by the whole community. Everyone contributes, everyone benefits. The produce is shared equally."
+    },
+    {
+      "id": "council_grounds",
+      "name": "Council Grounds",
+      "description": "An open space where community decisions are made. Everyone has a voice, and consensus is sought."
+    }
+  ],
+  "initial_state": {
+    "mood": "welcoming",
+    "community_spirit": "strong",
+    "visitor_integration": "open"
+  }
+}
+

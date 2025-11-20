@@ -1,0 +1,20 @@
+{
+  "location_id": "central_oasis",
+  "events": [
+    {
+      "id": "first_oasis_visit",
+      "trigger": {
+        "visit_count": 1,
+        "one_time": true
+      },
+      "title": "The Gift of Water",
+      "description": "At the central oasis, you witness water being shared freely. Someone offers you a drink without expectation of return. 'I am because we are,' they explain.",
+      "effects": {
+        "journal_entry": true,
+        "investigation_trigger": [],
+        "unlocks": []
+      }
+    }
+  ]
+}
+

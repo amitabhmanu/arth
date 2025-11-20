@@ -20,7 +20,15 @@ export function DialogueHistory({ messages }: DialogueHistoryProps) {
         <div key={message.id} className="space-y-3">
           {message.mentorMessage && (
             <div className="bg-gray-100 rounded-lg p-4 max-w-3xl">
-              <p className="text-gray-900 whitespace-pre-wrap">{message.mentorMessage}</p>
+              <p className="text-gray-900 whitespace-pre-wrap">
+                {message.mentorMessage.split(/\*\*(.*?)\*\*/g).map((part, index) => 
+                  index % 2 === 1 ? (
+                    <strong key={index}>{part}</strong>
+                  ) : (
+                    <span key={index}>{part}</span>
+                  )
+                )}
+              </p>
             </div>
           )}
           {message.playerInput && (

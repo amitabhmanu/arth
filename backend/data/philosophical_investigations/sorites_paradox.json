@@ -1,0 +1,90 @@
+{
+  "investigation_id": "sorites_paradox",
+  "title": "The Sorites Paradox",
+  "category": "vagueness",
+  "challenge_type": "paradox",
+  "description": "A paradox about boundaries and gradual change",
+  "discovery_trigger": {
+    "region": "desert_communities",
+    "observation_keywords": ["grain", "heap", "sand", "boundary", "gradual", "change"],
+    "relationship_level": ">= 2",
+    "prerequisite_investigations": [],
+    "location_id": null,
+    "min_visit_count": null
+  },
+  "stages": [
+    {
+      "stage": 1,
+      "situation": "A merchant asks: 'If you have one grain of sand, is it a heap? No. Two grains? No. Three? No. But if you keep adding grains, at what point does it become a heap? One grain can't make the difference, so it seems no number of grains makes a heap. Yet clearly heaps exist.'",
+      "questions": [
+        "At what point does a heap become a heap?",
+        "Can one grain make the difference?",
+        "Do boundaries really exist?",
+        "How do we categorize things that change gradually?"
+      ],
+      "mentor_perspectives": {
+        "kenji": "The boundary is empty. 'Heap' is a concept, not a reality. See through the category to what is—grains of sand, nothing more. The paradox reveals the emptiness of concepts.",
+        "marcus": "The boundary is a matter of convention, not reality. Focus on what is—the grains themselves. The category 'heap' is a judgment, not a fact. Accept it as conventional.",
+        "sage": "The boundary is what you make it. There is no objective line. You create the category through your choice. The paradox shows that meaning is constructed.",
+        "lin": "The boundary exists in context and relationship. A heap is defined by its use and purpose, not by a fixed number. It's a matter of harmony and function.",
+        "naima": "The boundary flows. It's not fixed but dynamic. Trying to pin it down misses its nature. The heap simply is, in its changing form.",
+        "asha": "The boundary reflects practical wisdom. A heap is what serves a purpose, what has meaning in context. It's not about numbers but about function.",
+        "kofi": "The boundary exists in community understanding. A heap is what the community recognizes as such. It's a shared concept, not an individual one."
+      },
+      "unlocks_next": "stage_2"
+    },
+    {
+      "stage": 2,
+      "situation": "You think about other boundaries: when does a child become an adult? When does day become night? When does a friendship become love? When do you become wise? The boundaries seem clear, but when you look closely, they blur.",
+      "questions": [
+        "How do we navigate a world without clear boundaries?",
+        "Are categories real or constructed?",
+        "How do gradual changes affect identity?",
+        "When do you become something new?"
+      ],
+      "mentor_perspectives": {
+        "kenji": "All boundaries are empty. Categories are constructs. See through them to what is—reality itself, unmediated by concepts. The blurring reveals the truth.",
+        "marcus": "Boundaries are conventional, not absolute. Focus on what you can know and control. The categories are judgments—accept them as useful but not absolute.",
+        "sage": "Boundaries are what you create. There is no objective line. You choose where to draw it, and in choosing, you create meaning. The blurring is part of reality.",
+        "lin": "Boundaries exist in context and relationship. They're defined by function and harmony, not by fixed rules. The blurring reflects the complexity of reality.",
+        "naima": "Boundaries flow. They're not fixed but dynamic. Trying to pin them down misses their nature. They simply are, in their changing form.",
+        "asha": "Boundaries reflect practical wisdom and context. They serve a purpose. The blurring shows that reality is more complex than categories suggest.",
+        "kofi": "Boundaries exist in community understanding. They're shared concepts, not individual ones. The blurring reflects the complexity of shared meaning."
+      },
+      "unlocks_next": "stage_3"
+    },
+    {
+      "stage": 3,
+      "situation": "You realize you've been asking: when did I become who I am? When did I become wise? When did I understand? The boundaries blur. You're always becoming, never fully arrived. Yet you are who you are, in this moment.",
+      "questions": [
+        "How do you navigate identity without clear boundaries?",
+        "Are you becoming or being?",
+        "How do gradual changes define you?",
+        "What persists through gradual change?"
+      ],
+      "mentor_perspectives": {
+        "kenji": "You are always becoming, never fixed. The boundary between being and becoming is empty. See through to what is—the flow itself, not the categories.",
+        "marcus": "Focus on what you can control—your choices and character. The boundary between who you are and who you're becoming is less important than how you choose.",
+        "sage": "You are what you choose to be, moment by moment. The boundary is what you create. You're always becoming through your authentic choices.",
+        "lin": "Your identity exists in relationships and roles. The boundary is defined by your place in the community, not by fixed categories. You're always becoming in relationship.",
+        "naima": "You flow like the heap. You're always becoming, never fixed. The boundary is not real—you simply are, in your changing form.",
+        "asha": "Your identity comes from your character and virtues. These develop gradually. The boundary is less important than the direction of your growth.",
+        "kofi": "Your identity exists in relationship. You're always becoming in connection with others. The boundary is defined by your place in the community."
+      },
+      "completes_investigation": true
+    }
+  ],
+  "reflection_prompts": [
+    "How do you navigate identity without clear boundaries?",
+    "Are you becoming or being?",
+    "How do gradual changes define you?",
+    "What persists through gradual change?"
+  ],
+  "synthesis_connections": ["ship_of_theseus"],
+  "philosophical_impact": {
+    "vagueness": 10,
+    "identity": 8,
+    "categories": 8
+  }
+}
+

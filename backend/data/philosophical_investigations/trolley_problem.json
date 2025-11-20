@@ -1,0 +1,91 @@
+{
+  "investigation_id": "trolley_problem",
+  "title": "The Trolley Problem",
+  "category": "ethics",
+  "challenge_type": "ethical_dilemma",
+  "description": "A moral dilemma about action, inaction, and the value of human life",
+  "discovery_trigger": {
+    "region": "open_grasslands",
+    "observation_keywords": ["trolley", "track", "choice", "dilemma", "switch", "lever"],
+    "relationship_level": ">= 2",
+    "prerequisite_investigations": [],
+    "location_id": null,
+    "min_visit_count": null
+  },
+  "stages": [
+    {
+      "stage": 1,
+      "situation": "You come across a scenario being discussed by travelers: a runaway trolley is heading toward five people tied to the tracks. You stand by a lever that could switch the trolley to another track, where only one person is tied. Do you pull the lever?",
+      "questions": [
+        "Should you pull the lever?",
+        "Is it better to act and cause one death, or not act and allow five?",
+        "Does action make you responsible in a way inaction doesn't?",
+        "Are all lives equal in value?"
+      ],
+      "mentor_perspectives": {
+        "kenji": "The question assumes you can control outcomes. You cannot. Both paths lead to suffering. The real teaching is to see through the illusion of control and accept what is.",
+        "marcus": "Focus on what you can control: your intention and your virtue. The outcome is indifferent. Choose based on what aligns with virtue, not on calculating consequences you cannot guarantee.",
+        "sage": "There is no right answer. The choice is yours alone. What matters is that you choose authentically, taking full responsibility for your decision.",
+        "lin": "Consider your duty to the community. Five lives versus one—the greater good matters. But also consider: what does pulling the lever say about your character?",
+        "naima": "The question forces action where flow is needed. Perhaps the answer is to see beyond the binary—to find a third way, or to accept that some situations have no good solution.",
+        "asha": "Consider what a virtuous person would do. Not what maximizes outcomes, but what reflects good character. What does each choice reveal about you?",
+        "kofi": "Consider the relationships. Each person is connected to others. The choice affects communities, not just individuals. What serves the greater relationship?"
+      },
+      "unlocks_next": "stage_2"
+    },
+    {
+      "stage": 2,
+      "situation": "The scenario shifts. Now you're on a bridge. The trolley approaches five people. A large person stands next to you. If you push them onto the tracks, they'll stop the trolley and save the five, but the person will die. This is different from pulling a lever—this is direct action against a person.",
+      "questions": [
+        "Is pushing someone different from pulling a lever?",
+        "Does the means matter, or only the outcome?",
+        "What makes an action right or wrong?",
+        "Can the same outcome be right in one case and wrong in another?"
+      ],
+      "mentor_perspectives": {
+        "kenji": "Both scenarios create suffering. The distinction between action and inaction is another illusion. See through to the reality: suffering exists. Your task is to accept it, not to control it.",
+        "marcus": "The means matter. Pushing someone directly violates virtue in a way pulling a lever does not. Your character is revealed in how you act, not just what outcomes you achieve.",
+        "sage": "The difference is in your relationship to the action. Pushing is more direct, more personal. You must choose what you can authentically take responsibility for.",
+        "lin": "The means reflect on your character. Pulling a lever is different from pushing a person. Consider what each action says about who you are becoming.",
+        "naima": "The distinction is artificial. Both involve choice, both have consequences. The real question is: can you find a way that honors all involved?",
+        "asha": "The means reveal your character. A virtuous person would not directly harm an innocent person, even to save others. Virtue matters more than outcomes.",
+        "kofi": "Pushing directly violates relationship. It treats a person as a means, not an end. The lever is different—it's a mechanism, not direct harm to a person."
+      },
+      "unlocks_next": "stage_3"
+    },
+    {
+      "stage": 3,
+      "situation": "You realize you've been wrestling with this for days. In your journey, you've faced choices that felt impossible. You've had to choose between helping one person or many, between keeping a promise and doing what seemed right. The trolley problem isn't abstract—it's the structure of difficult choices.",
+      "questions": [
+        "How do you make impossible choices?",
+        "What principles guide you when outcomes conflict?",
+        "Can you live with the consequences of your choices?",
+        "What does this dilemma reveal about your values?"
+      ],
+      "mentor_perspectives": {
+        "kenji": "The dilemma itself is the teaching. There is no solution, only acceptance. See through the need to solve it to the reality: some situations have no good answer.",
+        "marcus": "Focus on virtue, not outcomes. Choose what aligns with your character. The consequences are indifferent—what matters is that you chose well.",
+        "sage": "The choice is yours. There is no external answer. You must create meaning through your authentic choice and take full responsibility.",
+        "lin": "Consider your duty and relationships. Sometimes you must choose, and the choice will be imperfect. What matters is that you choose with integrity.",
+        "naima": "The dilemma reveals the limits of binary thinking. Perhaps the answer is to see beyond either/or, to find a way that honors the complexity.",
+        "asha": "Focus on character. What would a virtuous person do? Not what maximizes outcomes, but what reflects good character. That is your guide.",
+        "kofi": "Consider relationships and community. How does your choice serve the greater good? How does it honor the connections between people?"
+      },
+      "completes_investigation": true
+    }
+  ],
+  "reflection_prompts": [
+    "How do you make impossible choices?",
+    "What principles guide you when outcomes conflict?",
+    "Can you live with the consequences of your choices?",
+    "What does this dilemma reveal about your values?"
+  ],
+  "synthesis_connections": ["conflicting_duties", "individual_vs_community"],
+  "philosophical_impact": {
+    "ethics": 12,
+    "consequentialism": 8,
+    "deontology": 8,
+    "virtue_ethics": 10
+  }
+}
+

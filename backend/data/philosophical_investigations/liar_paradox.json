@@ -1,0 +1,90 @@
+{
+  "investigation_id": "liar_paradox",
+  "title": "The Liar Paradox",
+  "category": "truth",
+  "challenge_type": "paradox",
+  "description": "A statement that cannot be true or false without contradiction",
+  "discovery_trigger": {
+    "region": "ancient_libraries",
+    "observation_keywords": ["statement", "truth", "false", "contradiction", "scroll", "text"],
+    "relationship_level": ">= 2",
+    "prerequisite_investigations": [],
+    "location_id": null,
+    "min_visit_count": null
+  },
+  "stages": [
+    {
+      "stage": 1,
+      "situation": "In an ancient library, you find a scroll with a single statement: 'This statement is false.' You read it again. If it's true, then it's false. If it's false, then it's true. Your mind begins to circle.",
+      "questions": [
+        "Is the statement true or false?",
+        "What does this say about truth itself?",
+        "Can language describe itself?",
+        "What is truth if it can contradict itself?"
+      ],
+      "mentor_perspectives": {
+        "kenji": "The paradox reveals the emptiness of concepts. Truth and falsehood are constructs. See through them to what lies beyond—reality itself, unmediated by language.",
+        "marcus": "The statement is neither true nor false in a meaningful sense. It's a linguistic trap. Focus on what you can know through reason and experience, not word games.",
+        "sage": "The paradox shows that truth is constructed, not discovered. We create meaning through our choices. The statement's truth is what you make of it.",
+        "lin": "The statement violates the harmony of language. Truth requires context and relationship. In isolation, it creates disharmony—that is its nature.",
+        "naima": "The statement flows between truth and falsehood. It is both and neither. Trying to pin it down misses its nature—it simply is, in its paradoxical form.",
+        "asha": "The statement reveals the limits of language. Truth exists in the world, not just in statements. We must look beyond words to reality.",
+        "kofi": "Truth exists in relationship and context. The statement, isolated, has no truth. It only gains meaning in connection to the world and community."
+      },
+      "unlocks_next": "stage_2"
+    },
+    {
+      "stage": 2,
+      "situation": "A librarian approaches. 'That scroll has troubled many,' they say. 'Some say it proves truth is impossible. Others say it proves we must look beyond language. What do you think?'",
+      "questions": [
+        "What does this paradox reveal about truth?",
+        "Can we know anything with certainty?",
+        "Is truth relative or absolute?",
+        "How do we navigate a world where language can deceive?"
+      ],
+      "mentor_perspectives": {
+        "kenji": "The paradox points to the emptiness of absolute truth. All statements are provisional, all knowledge conditional. See through to direct experience.",
+        "marcus": "The paradox shows the limits of language, not truth. Truth exists in the world—in what is, not in what we say about it. Focus on reality, not words.",
+        "sage": "The paradox reveals that truth is created, not found. We construct meaning. The question is: what truth will you create?",
+        "lin": "Truth requires harmony and context. The paradox shows what happens when language is disconnected from relationship and reality.",
+        "naima": "Truth flows like water. It cannot be captured in fixed statements. It exists in the dynamic relationship between statement and world.",
+        "asha": "The paradox reveals that truth is more than logical consistency. It requires connection to reality, to virtue, to what is good.",
+        "kofi": "Truth exists in community and relationship. The isolated statement has no truth. Truth emerges from shared understanding and connection."
+      },
+      "unlocks_next": "stage_3"
+    },
+    {
+      "stage": 3,
+      "situation": "You realize you've been asking mentors about truth, and each gives a different answer. Each claims their answer is true. Yet they contradict each other. Is there one truth, or many? Or none?",
+      "questions": [
+        "How do you reconcile conflicting truths?",
+        "Can multiple contradictory things all be true?",
+        "What is truth if it depends on perspective?",
+        "How do you find truth in your own life?"
+      ],
+      "mentor_perspectives": {
+        "kenji": "All perspectives are empty. Truth is beyond perspective. See through the contradictions to what is—reality itself, unmediated.",
+        "marcus": "Different perspectives reveal different aspects of truth. Focus on what you can know through reason and what serves virtue.",
+        "sage": "Truth is what you create through authentic choice. Each mentor's truth is valid for them. Yours is what you choose to make it.",
+        "lin": "Truth exists in harmony. Different perspectives can be reconciled in relationship and context. Truth is found in synthesis.",
+        "naima": "Truth flows between perspectives. It is not fixed but dynamic. Each perspective reveals a current in the same river.",
+        "asha": "Truth is connected to virtue and reality. Different perspectives may reveal different aspects, but truth itself is one.",
+        "kofi": "Truth emerges from relationship and dialogue. It is not individual but communal. We find truth together, in connection."
+      },
+      "completes_investigation": true
+    }
+  ],
+  "reflection_prompts": [
+    "What is truth to you?",
+    "How do you reconcile conflicting perspectives?",
+    "Can contradictory things both be true?",
+    "How do you find truth in your own life?"
+  ],
+  "synthesis_connections": ["paradox_of_meaning"],
+  "philosophical_impact": {
+    "truth": 12,
+    "epistemology": 10,
+    "language": 8
+  }
+}
+

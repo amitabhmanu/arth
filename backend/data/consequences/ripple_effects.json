@@ -1,0 +1,67 @@
+{
+  "templates": [
+    {
+      "id": "all_regions_affected",
+      "trigger_keywords": ["all regions", "everywhere", "all places", "universal"],
+      "effects": [
+        {
+          "region_id": "mountain_monasteries",
+          "changes": {
+            "ripple_effect": true,
+            "universal_change": true
+          }
+        },
+        {
+          "region_id": "coastal_cities",
+          "changes": {
+            "ripple_effect": true,
+            "universal_change": true
+          }
+        },
+        {
+          "region_id": "open_grasslands",
+          "changes": {
+            "ripple_effect": true,
+            "universal_change": true
+          }
+        }
+      ],
+      "visual_change": {
+        "description": "Your choice echoes across the land",
+        "visual_indicator": "ripple_marker"
+      }
+    },
+    {
+      "id": "philosophical_synthesis",
+      "trigger_keywords": ["synthesis", "unite", "combine", "bridge"],
+      "effects": [
+        {
+          "region_id": "mountain_monasteries",
+          "changes": {
+            "synthesis_connection": true,
+            "cross_tradition_awareness": true
+          }
+        },
+        {
+          "region_id": "coastal_cities",
+          "changes": {
+            "synthesis_connection": true,
+            "cross_tradition_awareness": true
+          }
+        },
+        {
+          "region_id": "open_grasslands",
+          "changes": {
+            "synthesis_connection": true,
+            "cross_tradition_awareness": true
+          }
+        }
+      ],
+      "visual_change": {
+        "description": "The traditions begin to recognize each other",
+        "visual_indicator": "synthesis_marker"
+      }
+    }
+  ]
+}
+

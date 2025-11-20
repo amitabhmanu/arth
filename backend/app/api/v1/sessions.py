@@ -54,7 +54,13 @@ async def create_session(
     current_user: User = Depends(get_current_user),
     db: AsyncSession = Depends(get_db)
 ):
-    """Create a new game session"""
+    """
+    Create a new game session
+    
+    Music generation is triggered in the background and doesn't block this response.
+    Music files will be available at /api/v1/music/{session_id}/{track_name}.wav
+    once generation completes (typically 5-10 minutes).
+    """
     service = SessionService(db)
     session = await service.create_session(
         current_user,

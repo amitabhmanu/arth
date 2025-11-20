@@ -1,0 +1,89 @@
+{
+  "crisis_id": "truth_vs_compassion",
+  "crisis_type": "value_conflict",
+  "title": "The Weight of Truth",
+  "description": "You've discovered a painful truth that will hurt someone you care about. Do you tell them, or protect them from the pain?",
+  "situation": "A close friend has been searching for their missing sibling for years. You've learned the sibling is dead, but the friend still holds hope. Telling them will shatter that hope, but keeping silent means they'll continue searching in vain.",
+  "conflicting_philosophies": [
+    {
+      "philosophy": "buddhism",
+      "mentor_id": "sage",
+      "position": "Compassion means protecting others from unnecessary suffering. Sometimes silence is the kindest truth.",
+      "reasoning": "The truth will cause immense pain, and the friend cannot change the past. Compassion requires us to consider the impact of our words."
+    },
+    {
+      "philosophy": "stoicism",
+      "mentor_id": "marcus",
+      "position": "Truth is essential, even when painful. The friend deserves to know and make their own choices.",
+      "reasoning": "Hiding the truth is a form of control. The friend has the right to know and the strength to handle it. Truth, however painful, is necessary for genuine freedom."
+    }
+  ],
+  "valid_resolutions": [
+    {
+      "approach": "integrative",
+      "description": "Tell the truth with compassion, offering support through the pain",
+      "synthesis_quality": "high",
+      "evaluation_criteria": "Balances truth-telling with emotional support, honors both values"
+    },
+    {
+      "approach": "prioritize_compassion",
+      "description": "Protect the friend from the truth, help them find closure another way",
+      "synthesis_quality": "medium",
+      "evaluation_criteria": "Shows deep compassion but may deny the friend agency"
+    },
+    {
+      "approach": "prioritize_truth",
+      "description": "Tell the truth directly, let the friend process it",
+      "synthesis_quality": "medium",
+      "evaluation_criteria": "Honors truth but may lack sufficient compassion in delivery"
+    }
+  ],
+  "trigger_conditions": {
+    "relationship_levels": {
+      "sage": ">= 3",
+      "marcus": ">= 3"
+    },
+    "choices_made": ">= 10",
+    "philosophical_alignment": {
+      "buddhism": ">= 30",
+      "stoicism": ">= 30"
+    }
+  },
+  "outcomes": {
+    "integrative": {
+      "relationship_impact": {
+        "sage": {"understanding": 5, "trust": 5},
+        "marcus": {"understanding": 5, "trust": 5}
+      },
+      "philosophical_impact": {
+        "buddhism": 3,
+        "stoicism": 3
+      },
+      "world_state_impact": {
+        "friend_closure": true,
+        "relationship_deepened": true
+      }
+    },
+    "prioritize_compassion": {
+      "relationship_impact": {
+        "sage": {"understanding": 8, "trust": 7},
+        "marcus": {"understanding": -2, "trust": -3}
+      },
+      "philosophical_impact": {
+        "buddhism": 5,
+        "stoicism": -3
+      }
+    },
+    "prioritize_truth": {
+      "relationship_impact": {
+        "sage": {"understanding": -2, "trust": -3},
+        "marcus": {"understanding": 8, "trust": 7}
+      },
+      "philosophical_impact": {
+        "buddhism": -3,
+        "stoicism": 5
+      }
+    }
+  }
+}
+

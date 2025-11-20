@@ -1,0 +1,61 @@
+.world-state-screen {
+  min-height: 100vh;
+  padding: 2rem;
+  background: #F7FAFC;
+}
+
+.world-state-screen__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+}
+
+.world-state-screen__title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #1A202C;
+  margin: 0;
+}
+
+.world-state-screen__actions {
+  display: flex;
+  gap: 1rem;
+}
+
+.world-state-screen__content {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+@media (max-width: 768px) {
+  .world-state-screen {
+    padding: 1rem;
+  }
+
+  .world-state-screen__title {
+    font-size: 1.5rem;
+  }
+
+  .world-state-screen__header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+  }
+
+  .world-state-screen__actions {
+    width: 100%;
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 480px) {
+  .world-state-screen {
+    padding: 0.5rem;
+  }
+
+  .world-state-screen__title {
+    font-size: 1.25rem;
+  }
+}
+

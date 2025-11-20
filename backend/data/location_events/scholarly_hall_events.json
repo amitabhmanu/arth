@@ -1,0 +1,20 @@
+{
+  "location_id": "scholarly_hall",
+  "events": [
+    {
+      "id": "scholarly_debate",
+      "trigger": {
+        "visit_count": 3,
+        "one_time": true
+      },
+      "title": "The Art of Debate",
+      "description": "You witness a philosophical debate where respect and order guide even the most passionate disagreements. Harmony is maintained through structure.",
+      "effects": {
+        "journal_entry": true,
+        "investigation_trigger": [],
+        "unlocks": ["scholarly_debate_participation"]
+      }
+    }
+  ]
+}
+

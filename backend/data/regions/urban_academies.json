@@ -1,0 +1,52 @@
+{
+  "id": "urban_academies",
+  "name": "Urban Academies",
+  "description": "Bustling centers of learning where scholars debate, students question, and knowledge flows through grand lecture halls and quiet study chambers. The clash of ideas creates sparks of understanding, and every corner holds a new perspective waiting to be explored.",
+  "philosophy": "rationalism",
+  "mentor_id": "alexios",
+  "culture": {
+    "values": ["knowledge", "debate", "reason", "inquiry", "dialectic"],
+    "atmosphere": "intellectual",
+    "pace": "energetic"
+  },
+  "visual_style": {
+    "primary_color": "#4A5568",
+    "secondary_color": "#718096",
+    "accent_color": "#E2E8F0",
+    "mood": "scholarly",
+    "themes": ["marble columns", "grand halls", "scrolls", "debate chambers"]
+  },
+  "locations": [
+    {
+      "id": "grand_lecture_hall",
+      "name": "Grand Lecture Hall",
+      "description": "A vast amphitheater where great minds present their ideas. The acoustics carry every word, and the tiered seats rise like steps toward understanding."
+    },
+    {
+      "id": "debate_chamber",
+      "name": "Debate Chamber",
+      "description": "A circular room where scholars engage in dialectical exchange. Ideas clash and merge, creating new insights through the friction of opposing views."
+    },
+    {
+      "id": "philosophy_library",
+      "name": "Philosophy Library",
+      "description": "Towering shelves filled with works of ancient and modern thinkers. The air smells of old paper and new ideas, and quiet corners invite deep contemplation."
+    },
+    {
+      "id": "scholar_courtyard",
+      "name": "Scholar's Courtyard",
+      "description": "An open space where students and teachers gather between classes. Conversations flow freely, and impromptu discussions arise from chance encounters."
+    },
+    {
+      "id": "dialectic_garden",
+      "name": "Dialectic Garden",
+      "description": "A peaceful garden where philosophers walk and talk. The paths form geometric patterns, and benches invite pairs to engage in Socratic dialogue."
+    }
+  ],
+  "initial_state": {
+    "mood": "intellectual",
+    "academic_attitude": "welcoming",
+    "debate_active": true
+  }
+}
+

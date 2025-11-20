@@ -10,6 +10,7 @@ export class GameState {
   private getDefaultState(): GameStateData {
     return {
       currentMentor: null,
+      currentRegion: null,
       dialogueState: {
         currentSequence: 0,
         lastMentorMessage: null,
@@ -19,6 +20,34 @@ export class GameState {
       relationships: {},
       philosophicalProfile: {},
       worldState: {},
+      timeAllocation: {
+        currentDate: new Date().toISOString().split('T')[0],
+        totalAttentionPoints: 7, // Increased from 5
+        usedAttentionPoints: 0,
+        activities: [],
+        lastReset: new Date().toISOString()
+      },
+      journalState: {
+        entries: [],
+        lastEntryDate: null,
+        totalEntries: 0,
+        categories: {}
+      },
+      insightState: {
+        insights: [],
+        lastGenerated: null,
+        unviewedCount: 0
+      },
+      synthesisState: {
+        activeCrises: [],
+        resolvedCrises: [],
+        synthesisScore: 0
+      },
+      investigationState: {
+        discovered: [],
+        available: [],
+        active: null
+      }
     };
   }
 

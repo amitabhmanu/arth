@@ -1,6 +1,8 @@
 import React, { useEffect } from 'react';
 import { useParams, useNavigate } from 'react-router-dom';
 import { useRelationshipStore } from '@/store/relationshipStore';
+import { useWisdomTip } from '@/ui/components/common/WisdomProvider';
+import { WisdomIcon } from '@/ui/components/common/WisdomIcon';
 import { RelationshipCard } from '@/ui/components/relationships/RelationshipCard';
 import { Button } from '@/ui/components/common/Button';
 import { LoadingSpinner } from '@/ui/components/common/LoadingSpinner';
@@ -15,12 +17,22 @@ export function RelationshipScreen() {
 
   const [mentors, setMentors] = React.useState<Map<string, Mentor>>(new Map());
   const [selectedMentorId, setSelectedMentorId] = React.useState<string | null>(null);
+  
+  // Wisdom tips
+  const introTip = useWisdomTip('relationships-intro');
 
   useEffect(() => {
     if (sessionId) {
       loadData();
     }
   }, [sessionId]);
+
+  // Auto-show intro tip on first visit
+  useEffect(() => {
+    if (introTip.shouldShow && introTip.tip && !introTip.isTipVisible('relationships-intro')) {
+      introTip.showTip('relationships-intro', true);
+    }
+  }, [introTip]);
 
   const loadData = async () => {
     if (!sessionId) return;
@@ -48,7 +60,8 @@ export function RelationshipScreen() {
     <div className="min-h-screen bg-gray-50">
       <header className="bg-white border-b border-gray-200 px-6 py-4 flex justify-between items-center">
         <h1 className="text-2xl font-bold text-gray-900">Your Relationships</h1>
-        <div className="flex gap-2">
+        <div className="flex gap-2 items-center">
+          <WisdomIcon tipId="relationships-intro" position="top-right" />
           {sessionId && (
             <Button variant="secondary" onClick={() => navigate(`/game/${sessionId}`)}>
               Back to Game

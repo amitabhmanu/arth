@@ -1,0 +1,71 @@
+{
+  "location_id": "grand_lecture_hall",
+  "events": [
+    {
+      "id": "lecture_on_forms",
+      "trigger": "visit",
+      "title": "Lecture on the Forms",
+      "description": "A scholar presents on the theory of forms, discussing how the material world relates to the realm of perfect ideals.",
+      "choices": [
+        {
+          "text": "Engage in the discussion",
+          "impact": {
+            "understanding": 3,
+            "insight": true
+          }
+        },
+        {
+          "text": "Observe quietly",
+          "impact": {
+            "understanding": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "debate_breakout",
+      "trigger": "visit",
+      "title": "Spontaneous Debate",
+      "description": "A heated discussion breaks out among students about the nature of reality. Different perspectives clash in the pursuit of truth.",
+      "choices": [
+        {
+          "text": "Join the debate",
+          "impact": {
+            "understanding": 4,
+            "relationship": {
+              "alexios": 2
+            }
+          }
+        },
+        {
+          "text": "Listen and learn",
+          "impact": {
+            "understanding": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "empty_hall_contemplation",
+      "trigger": "visit",
+      "title": "Empty Hall",
+      "description": "The lecture hall is empty, but the echoes of past discussions seem to linger. You find yourself contemplating the ideas that have been explored here.",
+      "choices": [
+        {
+          "text": "Sit and reflect",
+          "impact": {
+            "understanding": 2,
+            "insight": true
+          }
+        },
+        {
+          "text": "Explore the architecture",
+          "impact": {
+            "understanding": 1
+          }
+        }
+      ]
+    }
+  ]
+}
+

@@ -1,0 +1,11 @@
+{
+  "trigger": "insight_generated",
+  "template": "I've gained a new insight: {insight_text}. {reflection_content}",
+  "variables": {
+    "insight_type": "string",
+    "insight_text": "string",
+    "reflection_content": "string (LLM generated)"
+  },
+  "prompt_context": "The player has discovered a new {insight_type} insight: {insight_text}. Reflect on how this insight connects to their journey and what it means for their understanding of themselves."
+}
+

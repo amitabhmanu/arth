@@ -1,0 +1,91 @@
+{
+  "investigation_id": "free_will_determinism",
+  "title": "Free Will vs. Determinism",
+  "category": "metaphysics",
+  "challenge_type": "philosophical_question",
+  "description": "Are your choices free, or are they determined by causes beyond your control?",
+  "discovery_trigger": {
+    "region": "mountain_monasteries",
+    "observation_keywords": ["choice", "free", "determined", "cause", "fate", "destiny"],
+    "relationship_level": ">= 3",
+    "prerequisite_investigations": [],
+    "location_id": null,
+    "min_visit_count": null
+  },
+  "stages": [
+    {
+      "stage": 1,
+      "situation": "A debate rages among travelers: 'Every choice you make is caused by something—your genes, your upbringing, your experiences, your brain chemistry. How can you be free if everything is determined by prior causes?' Another responds: 'But I feel free. I choose. How can that be an illusion?'",
+      "questions": [
+        "Are your choices free or determined?",
+        "Can both be true?",
+        "Does it matter if you're free?",
+        "How do you live with this question?"
+      ],
+      "mentor_perspectives": {
+        "kenji": "Free will and determinism are both empty concepts. The question assumes a self that chooses, but there is no fixed self. See through the question to what is—the flow of causes and conditions.",
+        "marcus": "Focus on what you can control—your judgments and responses. Whether your choices are free or determined, you can still choose virtue. The question is less important than the choice itself.",
+        "sage": "You are free to create meaning. Whether your choices are determined or not, you must still choose. That is your freedom—the responsibility to create meaning through choice.",
+        "lin": "Your choices exist in relationship and context. They're shaped by your duties and relationships, but you still choose how to fulfill them. Freedom and determinism coexist in harmony.",
+        "naima": "Free will and determinism flow together. Your choices are both free and determined—they flow from causes yet you choose. The distinction is artificial.",
+        "asha": "Your choices reflect your character, which you've developed. Whether free or determined, you can still cultivate virtue. What matters is the direction of your growth.",
+        "kofi": "Your choices exist in relationship. They're shaped by your community and connections, but you still choose. Freedom and determinism coexist in the web of relationships."
+      },
+      "unlocks_next": "stage_2"
+    },
+    {
+      "stage": 2,
+      "situation": "You think about your own choices. You chose to begin this journey. But what caused that choice? Your dissatisfaction? Your curiosity? Your circumstances? Were you free, or was it determined? And does it matter?",
+      "questions": [
+        "What caused your choices?",
+        "Were you free to choose differently?",
+        "Does responsibility require freedom?",
+        "How do you live with this tension?"
+      ],
+      "mentor_perspectives": {
+        "kenji": "The question of cause is empty. Everything arises from conditions, yet there is no fixed cause. See through the question to what is—the flow of conditions, nothing more.",
+        "marcus": "Your choices are shaped by causes, but you can still choose virtue. Focus on what you can control—your responses. Whether free or determined, you can choose well.",
+        "sage": "You choose, and that is your freedom. Whether your choices are determined or not, you must take responsibility. That is the burden and gift of freedom.",
+        "lin": "Your choices are shaped by relationships and duties, but you still choose how to fulfill them. Freedom and determinism coexist—you're free within your context.",
+        "naima": "Your choices flow from causes yet you choose. The distinction between free and determined is artificial. They flow together, like water finding its way.",
+        "asha": "Your choices reflect your character, which you've developed. Whether free or determined, you can still cultivate virtue. What matters is the direction of your growth.",
+        "kofi": "Your choices are shaped by relationships, but you still choose. Freedom and determinism coexist in the web of relationships. You're free within your connections."
+      },
+      "unlocks_next": "stage_3"
+    },
+    {
+      "stage": 3,
+      "situation": "You realize the question may be unanswerable, but you still must choose. You still take responsibility. You still create meaning through your choices. Whether free or determined, the choice remains yours to make.",
+      "questions": [
+        "How do you live with this unanswerable question?",
+        "What does responsibility mean if you're not free?",
+        "How do you create meaning in uncertainty?",
+        "How do you choose authentically?"
+      ],
+      "mentor_perspectives": {
+        "kenji": "Let go of the need to answer. The question itself is empty. Focus on what is—your experience, your choices. See through the question to what matters.",
+        "marcus": "Focus on what you can control. Whether free or determined, you can choose virtue. That is what matters—your choices, not the answer to the question.",
+        "sage": "Take responsibility regardless. Whether free or determined, you must choose. That is your freedom—the responsibility to create meaning through choice.",
+        "lin": "Choose with integrity. Whether free or determined, you can still fulfill your duties and maintain relationships. That is what matters—your choices, not the answer.",
+        "naima": "Flow with your choices. Whether free or determined, you choose. The question is less important than how you engage with your choices.",
+        "asha": "Cultivate virtue. Whether free or determined, you can still develop character. That is what matters—your growth, not the answer to the question.",
+        "kofi": "Choose in relationship. Whether free or determined, you can still serve your community. That is what matters—your choices, not the answer."
+      },
+      "completes_investigation": true
+    }
+  ],
+  "reflection_prompts": [
+    "How do you live with this unanswerable question?",
+    "What does responsibility mean if you're not free?",
+    "How do you create meaning in uncertainty?",
+    "How do you choose authentically?"
+  ],
+  "synthesis_connections": ["paradox_of_choice"],
+  "philosophical_impact": {
+    "free_will": 10,
+    "determinism": 8,
+    "responsibility": 12,
+    "metaphysics": 10
+  }
+}
+

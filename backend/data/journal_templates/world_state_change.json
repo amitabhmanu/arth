@@ -1,0 +1,12 @@
+{
+  "trigger": "world_state_change",
+  "template": "The world around me has changed. {reflection_content}",
+  "variables": {
+    "region_id": "string",
+    "changes": "array",
+    "consequences": "array",
+    "reflection_content": "string (LLM generated)"
+  },
+  "prompt_context": "The world state in {region_id} has changed. The changes include: {changes}, with consequences: {consequences}. Reflect on how the player's actions have shaped the world and what responsibility they feel for these changes."
+}
+

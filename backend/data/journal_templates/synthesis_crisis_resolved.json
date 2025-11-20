@@ -1,0 +1,14 @@
+{
+  "trigger": "synthesis_crisis_resolved",
+  "template": "I faced a moment of conflict between {philosophy1} and {philosophy2}. {reflection_content}",
+  "variables": {
+    "crisis_type": "string",
+    "philosophy1": "string",
+    "philosophy2": "string",
+    "resolution_approach": "string",
+    "synthesis_score": "number",
+    "reflection_content": "string (LLM generated)"
+  },
+  "prompt_context": "The player resolved a synthesis crisis of type {crisis_type} between {philosophy1} and {philosophy2}. They chose a {resolution_approach} approach and received a synthesis score of {synthesis_score}. Reflect on how they navigated this conflict and what they learned about synthesizing different philosophical perspectives."
+}
+

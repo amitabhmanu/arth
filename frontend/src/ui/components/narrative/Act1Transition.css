@@ -1,0 +1,150 @@
+.act1-transition {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 2rem;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.act1-transition-content {
+  max-width: 800px;
+  width: 100%;
+  background: white;
+  border-radius: 12px;
+  padding: 3rem;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+  max-height: 90vh;
+  overflow-y: auto;
+}
+
+.act1-transition-celebration {
+  text-align: center;
+  margin-bottom: 3rem;
+  padding-bottom: 2rem;
+  border-bottom: 2px solid #e2e8f0;
+}
+
+.act1-transition-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #1a202c;
+  margin-bottom: 1rem;
+}
+
+.act1-transition-message {
+  font-size: 1.25rem;
+  color: #4a5568;
+  margin-bottom: 2rem;
+}
+
+.act1-transition-achievements {
+  margin-top: 2rem;
+  text-align: left;
+}
+
+.act1-transition-achievements-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #2d3748;
+  margin-bottom: 1rem;
+}
+
+.act1-transition-achievements-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.act1-transition-achievement {
+  padding: 0.75rem 1rem;
+  margin-bottom: 0.5rem;
+  background: #f7fafc;
+  border-left: 4px solid #667eea;
+  border-radius: 4px;
+  color: #2d3748;
+}
+
+.act1-transition-narrative {
+  margin-bottom: 3rem;
+  line-height: 1.8;
+}
+
+.act1-transition-intro,
+.act1-transition-reflection,
+.act1-transition-moment,
+.act1-transition-outro {
+  font-size: 1.125rem;
+  color: #2d3748;
+  margin-bottom: 1.5rem;
+}
+
+.act1-transition-moment {
+  font-weight: 600;
+  font-size: 1.25rem;
+  text-align: center;
+  color: #667eea;
+  padding: 1.5rem;
+  background: #eef2ff;
+  border-radius: 8px;
+}
+
+.act1-transition-unlocks {
+  margin-bottom: 2rem;
+  padding: 1.5rem;
+  background: #f7fafc;
+  border-radius: 8px;
+}
+
+.act1-transition-unlocks-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #2d3748;
+  margin-bottom: 1rem;
+}
+
+.act1-transition-unlocks-content {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.act1-transition-unlocks-regions,
+.act1-transition-unlocks-mentors {
+  color: #4a5568;
+}
+
+.act1-transition-unlocks-systems {
+  color: #4a5568;
+  margin-top: 0.5rem;
+}
+
+.act1-transition-unlocks-systems ul {
+  margin-top: 0.5rem;
+  padding-left: 1.5rem;
+}
+
+.act1-transition-unlocks-systems li {
+  margin-bottom: 0.25rem;
+}
+
+.act1-transition-actions {
+  display: flex;
+  justify-content: center;
+  margin-top: 2rem;
+}
+
+@media (max-width: 768px) {
+  .act1-transition {
+    padding: 1rem;
+  }
+
+  .act1-transition-content {
+    padding: 2rem 1.5rem;
+  }
+
+  .act1-transition-title {
+    font-size: 2rem;
+  }
+}
+

@@ -1,0 +1,96 @@
+{
+  "triggers": [
+    {
+      "id": "loss_of_meaning",
+      "name": "Loss of Meaning",
+      "description": "Something that gave your life meaning has been lost or revealed as empty",
+      "prompt": "You wake one morning and realize that what you thought mattered... doesn't. The work, the relationships, the goals—they all feel hollow. What was it that made you realize this?",
+      "variations": [
+        "A career achievement you worked years for feels meaningless",
+        "A relationship you thought was solid has crumbled",
+        "A belief you held dear has been challenged",
+        "You've achieved everything you wanted and feel empty",
+        "Someone you admired has disappointed you deeply"
+      ],
+      "philosophical_implications": {
+        "stoicism": "External achievements aren't true goods",
+        "buddhism": "All things are impermanent and empty of inherent meaning",
+        "existentialism": "Meaning must be created, not found"
+      }
+    },
+    {
+      "id": "impossible_choice",
+      "name": "Impossible Choice",
+      "description": "You face a decision where every option violates something you value",
+      "prompt": "You're forced to choose between two things you hold dear. No matter what you choose, something important will be lost. What impossible choice are you facing?",
+      "variations": [
+        "Family duty vs personal fulfillment",
+        "Truth vs compassion",
+        "Individual needs vs community good",
+        "Tradition vs innovation",
+        "Action vs acceptance"
+      ],
+      "philosophical_implications": {
+        "confucianism": "Duty and harmony conflict",
+        "virtue_ethics": "No clear virtuous path",
+        "ubuntu": "Individual vs community tension"
+      }
+    },
+    {
+      "id": "existential_crisis",
+      "name": "Existential Crisis",
+      "description": "You question the very foundations of your existence and purpose",
+      "prompt": "The questions that once had easy answers now have none. Why are you here? What matters? Does anything matter? What triggered this deep questioning?",
+      "variations": [
+        "A close call with mortality",
+        "Witnessing profound suffering",
+        "Realizing the scale of the universe and your smallness",
+        "Discovering a fundamental truth about reality",
+        "A moment of complete freedom with no direction"
+      ],
+      "philosophical_implications": {
+        "existentialism": "Freedom and responsibility",
+        "buddhism": "The nature of self and reality",
+        "stoicism": "What is truly in your control"
+      }
+    },
+    {
+      "id": "betrayal_of_values",
+      "name": "Betrayal of Values",
+      "description": "You've acted in a way that contradicts your deepest values",
+      "prompt": "You look back at something you did and realize it went against everything you thought you believed. What happened? How did you betray yourself?",
+      "variations": [
+        "You prioritized success over integrity",
+        "You hurt someone you care about",
+        "You stayed silent when you should have spoken",
+        "You chose comfort over principle",
+        "You followed the crowd against your conscience"
+      ],
+      "philosophical_implications": {
+        "virtue_ethics": "Character and moral development",
+        "stoicism": "Living according to nature",
+        "confucianism": "Righteousness and propriety"
+      }
+    },
+    {
+      "id": "witness_to_suffering",
+      "name": "Witness to Suffering",
+      "description": "You've encountered suffering that shakes your worldview",
+      "prompt": "You've seen something—suffering, injustice, loss—that you can't unsee. It challenges how you understand the world. What did you witness?",
+      "variations": [
+        "Systemic injustice you were blind to",
+        "Natural disaster destroying lives",
+        "Someone's preventable suffering",
+        "The randomness of tragedy",
+        "Your own powerlessness to help"
+      ],
+      "philosophical_implications": {
+        "buddhism": "The nature of suffering",
+        "ubuntu": "Interconnectedness and compassion",
+        "taoism": "Accepting what cannot be changed"
+      }
+    }
+  ],
+  "default_trigger": "loss_of_meaning"
+}
+

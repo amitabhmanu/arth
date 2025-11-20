@@ -55,7 +55,7 @@ describe('MentorCard', () => {
     );
 
     expect(screen.getByText(/Student/)).toBeInTheDocument();
-    expect(screen.getByText(/Level 2/)).toBeInTheDocument();
+    expect(screen.getByText(/Relationship Level/)).toBeInTheDocument();
   });
 
   it('should display relationship stats', () => {

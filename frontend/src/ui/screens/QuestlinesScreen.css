@@ -1,0 +1,336 @@
+.questlines-screen {
+  min-height: 100vh;
+  background: var(--bg-primary, #f5f5f5);
+  display: flex;
+  flex-direction: column;
+}
+
+.questlines-screen-header {
+  background: var(--bg-secondary, #fff);
+  border-bottom: 1px solid var(--border-color, #e0e0e0);
+  padding: 1.5rem;
+}
+
+.questlines-screen-header-content {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.questlines-screen-title {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin: 0;
+}
+
+.questlines-screen-filters {
+  display: flex;
+  gap: 1rem;
+}
+
+.questlines-screen-filter {
+  padding: 0.5rem;
+  border: 1px solid var(--border-color, #e0e0e0);
+  border-radius: 4px;
+  background: var(--bg-primary, #fff);
+  font-size: 0.9rem;
+}
+
+.questlines-screen-main {
+  flex: 1;
+  padding: 1.5rem;
+  overflow-y: auto;
+}
+
+.questlines-screen-content {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.questlines-screen-group {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.questlines-screen-group-title {
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin: 0;
+  color: var(--text-primary, #333);
+}
+
+.questlines-screen-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 1.5rem;
+}
+
+.questline-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  padding: 1rem;
+  background: var(--bg-secondary, #fff);
+  border: 2px solid var(--border-color, #e0e0e0);
+  border-radius: 8px;
+  transition: all 0.2s ease;
+  cursor: pointer;
+  outline: none;
+}
+
+.questline-card:hover,
+.questline-card:focus {
+  border-color: var(--primary-color, #4A90A4);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  transform: translateY(-2px);
+}
+
+.questline-card:active {
+  transform: translateY(0);
+}
+
+.questline-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+}
+
+.questline-card-title {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin: 0;
+  flex: 1;
+}
+
+.questline-card-type {
+  padding: 0.25rem 0.5rem;
+  border-radius: 4px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: capitalize;
+  background: var(--bg-primary, #f5f5f5);
+  color: var(--text-secondary, #666);
+}
+
+.questline-card-description {
+  font-size: 0.9rem;
+  color: var(--text-secondary, #666);
+  line-height: 1.5;
+  margin: 0;
+}
+
+.questline-card-requirement {
+  font-size: 0.85rem;
+  color: var(--text-secondary, #666);
+  font-style: italic;
+}
+
+.questline-card-beats {
+  font-size: 0.85rem;
+  color: var(--text-secondary, #666);
+}
+
+.questline-card-beats-label {
+  font-weight: 500;
+}
+
+.questlines-screen-empty {
+  text-align: center;
+  padding: 3rem;
+  color: var(--text-secondary, #666);
+}
+
+.questlines-screen-loading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+}
+
+.questlines-screen-error {
+  padding: 1rem;
+  margin: 1rem;
+}
+
+/* Questline Detail View */
+.questline-detail-view {
+  max-width: 900px;
+  margin: 0 auto;
+  background: var(--bg-secondary, #fff);
+  border-radius: 8px;
+  padding: 2rem;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.questline-detail-header {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 2rem;
+  padding-bottom: 1rem;
+  border-bottom: 2px solid var(--border-color, #e0e0e0);
+}
+
+.questline-detail-title {
+  font-size: 1.75rem;
+  font-weight: 700;
+  margin: 0;
+  color: var(--text-primary, #333);
+  flex: 1;
+}
+
+.questline-detail-content {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.questline-detail-section {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.questline-detail-section-title {
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin: 0;
+  color: var(--text-primary, #333);
+}
+
+.questline-detail-description {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--text-secondary, #666);
+  margin: 0;
+}
+
+.questline-detail-requirement {
+  font-size: 0.95rem;
+  color: var(--text-secondary, #666);
+  margin: 0;
+}
+
+.questline-detail-loading {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  padding: 2rem;
+  color: var(--text-secondary, #666);
+}
+
+.questline-detail-no-beat {
+  font-size: 0.95rem;
+  color: var(--text-secondary, #666);
+  font-style: italic;
+  margin: 0;
+}
+
+/* Beat View */
+.questline-beat-view {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  padding: 1.5rem;
+  background: var(--bg-primary, #f5f5f5);
+  border-radius: 8px;
+  border-left: 4px solid var(--primary-color, #4A90A4);
+}
+
+.questline-beat-title {
+  font-size: 1.3rem;
+  font-weight: 600;
+  margin: 0;
+  color: var(--text-primary, #333);
+}
+
+.questline-beat-description {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--text-secondary, #666);
+  margin: 0;
+}
+
+.questline-beat-dialogue {
+  padding: 1rem;
+  background: var(--bg-secondary, #fff);
+  border-radius: 6px;
+  border-left: 3px solid var(--primary-color, #4A90A4);
+  margin-top: 0.5rem;
+}
+
+.questline-beat-dialogue-text {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: var(--text-primary, #333);
+  margin: 0;
+  font-style: italic;
+}
+
+.questline-beat-choices {
+  margin-top: 1rem;
+}
+
+.questline-beat-choices-title {
+  font-size: 1rem;
+  font-weight: 600;
+  margin: 0 0 0.75rem 0;
+  color: var(--text-primary, #333);
+}
+
+.questline-beat-choices-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.questline-beat-choice {
+  padding: 0.75rem 1rem;
+  background: var(--bg-secondary, #fff);
+  border-radius: 6px;
+  border: 1px solid var(--border-color, #e0e0e0);
+  font-size: 0.95rem;
+  color: var(--text-secondary, #666);
+}
+
+/* Beats Overview */
+.questline-beats-overview {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.questline-beat-overview-item {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding: 1rem;
+  background: var(--bg-primary, #f5f5f5);
+  border-radius: 6px;
+  border-left: 3px solid var(--border-color, #e0e0e0);
+}
+
+.questline-beat-overview-title {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--text-primary, #333);
+}
+
+.questline-beat-overview-description {
+  font-size: 0.9rem;
+  color: var(--text-secondary, #666);
+  line-height: 1.5;
+}
+
+

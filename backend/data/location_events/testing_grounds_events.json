@@ -1,0 +1,29 @@
+{
+  "location_id": "testing_grounds",
+  "events": [
+    {
+      "id": "experiment_observation",
+      "trigger": "visit",
+      "title": "Observing an Experiment",
+      "description": "A maker is testing a new idea. You watch as they iterate, learning from both successes and failures.",
+      "choices": [
+        {
+          "text": "Offer to help test",
+          "impact": {
+            "understanding": 3,
+            "relationship": {
+              "river": 2
+            }
+          }
+        },
+        {
+          "text": "Take notes on the process",
+          "impact": {
+            "understanding": 2
+          }
+        }
+      ]
+    }
+  ]
+}
+

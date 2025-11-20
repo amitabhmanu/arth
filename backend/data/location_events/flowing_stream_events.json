@@ -1,0 +1,20 @@
+{
+  "location_id": "flowing_stream",
+  "events": [
+    {
+      "id": "stream_observation",
+      "trigger": {
+        "visit_count": 2,
+        "one_time": true
+      },
+      "title": "The Way of Water",
+      "description": "Watching the stream, you see how it flows around obstacles without resistance. It doesn't force its path, yet it always reaches its destination.",
+      "effects": {
+        "journal_entry": true,
+        "investigation_trigger": [],
+        "unlocks": []
+      }
+    }
+  ]
+}
+
